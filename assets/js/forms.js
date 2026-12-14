@@ -1,6 +1,17 @@
 const SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbwWaKNiZFQieppC2gC-gZFxX2j0iJX_9Jz5-lrZg-0pNRrPkuSsgxyglw49T41msoWe/exec";
 
+// Google Ads conversion: "Submit lead form" (AW-11349023827).
+// Fired once, only after a form has been sent successfully.
+function reportLeadConversion() {
+  if (typeof gtag !== "function") return;
+  gtag("event", "conversion", {
+    send_to: "AW-11349023827/uQHSCO77nfAcENO40aMq",
+    value: 1.0,
+    currency: "INR"
+  });
+}
+
 
 // CONTACT FORM
 const contactForm =
@@ -38,6 +49,7 @@ if (contactForm) {
         body: JSON.stringify(data)
       });
 
+      reportLeadConversion();
       alert("Message sent successfully!");
       contactForm.reset();
 
@@ -95,6 +107,7 @@ document.addEventListener("submit", async function (e) {
       body: JSON.stringify(data)
     });
 
+    reportLeadConversion();
     alert("Enquiry submitted successfully!");
     form.reset();
     // Any successful lead-form submission (syllabus gate, question-paper
