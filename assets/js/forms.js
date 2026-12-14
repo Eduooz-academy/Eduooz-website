@@ -1,5 +1,28 @@
 const SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbwWaKNiZFQieppC2gC-gZFxX2j0iJX_9Jz5-lrZg-0pNRrPkuSsgxyglw49T41msoWe/exec";
+  "https://script.google.com/macros/s/AKfycbwDrDVG9ACZ8jZuTpKshpEZPeluG_iFiTXkzYmfMKwetD0ybh1sc4d7d6hFDGRyPnd-/exec";
+
+// Lead context sent with every form: page, ad source (UTM / gclid, kept for the visit) and device.
+(function () {
+  try {
+    var q = new URLSearchParams(location.search);
+    ["utm_source", "utm_medium", "utm_campaign", "gclid", "fbclid"].forEach(function (k) {
+      if (q.get(k)) sessionStorage.setItem("eduooz_" + k, q.get(k));
+    });
+    if (!sessionStorage.getItem("eduooz_landing")) sessionStorage.setItem("eduooz_landing", location.href);
+  } catch (e) {}
+})();
+function leadContext() {
+  var c = { page: location.href, device: /Mobi|Android|iPhone/i.test(navigator.userAgent) ? "Mobile" : "Desktop" };
+  try {
+    ["utm_source", "utm_medium", "utm_campaign", "gclid", "fbclid", "landing"].forEach(function (k) {
+      var v = sessionStorage.getItem("eduooz_" + k);
+      if (v) c[k] = v;
+    });
+    if (!c.utm_source && c.gclid) c.utm_source = "google-ads";
+    if (!c.utm_source && document.referrer && document.referrer.indexOf(location.host) < 0) c.utm_source = new URL(document.referrer).hostname;
+  } catch (e) {}
+  return c;
+}
 
 // Google Ads conversion: "Submit lead form" (AW-11349023827).
 // Fired once, only after a form has been sent successfully.
@@ -38,6 +61,7 @@ if (contactForm) {
       subject: contactForm.elements["subject"].value.trim(),
       message: contactForm.elements["message"].value.trim()
     };
+    Object.assign(data, leadContext());
 
     try {
       await fetch(SCRIPT_URL, {
@@ -96,6 +120,7 @@ document.addEventListener("submit", async function (e) {
   ["source", "paperTitle", "paperYear"].forEach(function (key) {
     if (form.elements[key]) data[key] = form.elements[key].value;
   });
+  Object.assign(data, leadContext());
 
   try {
     await fetch(SCRIPT_URL, {
