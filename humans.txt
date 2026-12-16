@@ -3,10 +3,10 @@
 Eduooz International Academy
 Healthcare exam coaching academy — Nursing, Pharmacy, and Lab Technology
 Location: Trivandrum, Kerala, India
-Site: https://www.eduooz.com
+Site: https://eduooz.com
 
 /* SITE */
 
 Language: English
 Doctype: HTML5
-Software: GSAP, Lenis, Three.js, Chart.js, Font Awesome
+Software: Next.js, Sanity, Cloudflare Pages, GSAP

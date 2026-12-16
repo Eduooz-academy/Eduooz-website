@@ -632,6 +632,43 @@ document.addEventListener("DOMContentLoaded", () => {
     0,
   );
 
+  // Phase 1.2: gentle zoom in / zoom out on the phone once it has landed
+  seqTl.to(
+    ".hero-mockup-img",
+    {
+      scale: 1.05,
+      duration: 2.2,
+      ease: "sine.inOut",
+      yoyo: true,
+      repeat: -1,
+      force3D: true,
+    },
+    1.5,
+  );
+
+  // Phase 1.3: fast 360° turntable spin (around the vertical axis) of the phone whenever the visitor scrolls
+  // while the hero is on screen (one spin per scroll burst; re-arms after a pause)
+  (function () {
+    const phone = document.querySelector(".hero-mockup-img");
+    if (!phone || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let spinning = false, idle = null, armed = true;
+    function inView() {
+      const r = phone.getBoundingClientRect();
+      return r.bottom > 80 && r.top < window.innerHeight - 80;
+    }
+    window.addEventListener("scroll", function () {
+      clearTimeout(idle);
+      idle = setTimeout(function () { armed = true; }, 900);
+      if (!armed || spinning || !inView()) return;
+      armed = false; spinning = true;
+      gsap.fromTo(phone, { rotationY: 0, transformPerspective: 1100 }, {
+        rotationY: -360, duration: 2.8, ease: "expo.inOut", force3D: true,
+        transformPerspective: 1100,
+        onComplete: function () { gsap.set(phone, { rotationY: 0 }); spinning = false; }
+      });
+    }, { passive: true });
+  })();
+
   // Phase 1.5: Reveal app download buttons
   seqTl.to(
     ".download-label, .app-download-buttons",
@@ -715,7 +752,7 @@ document.addEventListener("DOMContentLoaded", () => {
     proxy,
     {
       angle: Math.PI * 2,
-      duration: 30,
+      duration: 16,
       repeat: -1,
       ease: "none",
       onUpdate: () => {
@@ -1047,91 +1084,6 @@ document.addEventListener("DOMContentLoaded", () => {
       renderer.setSize(container.clientWidth, container.clientHeight);
     });
   })();
-
-  // --- 6. GSAP Hybrid About Section Reveal ---
-
-  gsap.set(".g-about-wrapper", { autoAlpha: 1 });
-  gsap.set(".g-about-up", { autoAlpha: 1 });
-
-  // The Timeline for the section entrance
-  const aboutTl = gsap.timeline({
-    scrollTrigger: {
-      trigger: ".about-hybrid-premium",
-      start: "top 75%",
-      toggleActions: "play none none reverse",
-    },
-  });
-
-  // Form the Massive Glass Card
-  aboutTl
-    .from(".g-about-wrapper", {
-      scale: 0.95,
-      opacity: 0,
-      y: 40,
-      duration: 0.8,
-      ease: "power4.out",
-      force3D: true,
-    })
-    // Fade in text elements, milestones & CTAs
-    .from(
-      ".g-about-up",
-      {
-        y: 20,
-        opacity: 0,
-        filter: "blur(10px)",
-        duration: 0.6,
-        stagger: 0.05,
-        ease: "power3.out",
-        clearProps: "filter",
-      },
-      "-=0.4",
-    )
-    // Reveal staggered image stack inside the card
-    .from(
-      ".stack-main",
-      {
-        scale: 0.9,
-        opacity: 0,
-        x: -20,
-        duration: 0.7,
-        ease: "power4.out",
-      },
-      "-=0.4",
-    )
-    .from(
-      ".stack-accent",
-      {
-        scale: 0.9,
-        opacity: 0,
-        y: 20,
-        duration: 0.6,
-        ease: "power3.out",
-      },
-      "-=0.5",
-    )
-    // Fade in the orbital ring & badges
-    .from(
-      [".orbital-ring", ".year-badge", ".rotating-badge"],
-      {
-        scale: 0.8,
-        opacity: 0,
-        duration: 0.6,
-        stagger: 0.1,
-        ease: "back.out(1.5)",
-        force3D: true,
-      },
-      "-=0.4",
-    );
-
-  // Independent Parallax effect for the main image (vanilla rAF, see parallax.js)
-  if (window.EduoozParallax) {
-    window.EduoozParallax.init({
-      selector: ".stack-main img",
-      clipSelector: ".stack-main",
-      wrap: true,
-      strength: 0.12,
-    });
-  }
 
   // --- 6. GSAP Why Eduooz Reveal & Stacking ---
   gsap.set(".g-why-reveal", { autoAlpha: 1 });
@@ -1487,7 +1439,9 @@ document.addEventListener("DOMContentLoaded", () => {
   // The user can edit these URLs later to populate each tab!
   // --- Category-Specific YouTube Playlists ---
   // --- Category-Specific YouTube Playlists (Real Titles) ---
-  const nursingPlaylist = [
+  // Master Class videos come from Sanity (window.__masterClasses, injected at build time); the lists below are the fallback.
+  const __mcPick = (k, fb) => (window.__masterClasses ? window.__masterClasses[k] || [] : fb);
+  const nursingPlaylist = __mcPick("Nursing", [
     {
       img: "https://img.youtube.com/vi/E1X1RFFt138/maxresdefault.jpg",
       url: "https://youtu.be/E1X1RFFt138?si=0TrAngTwP8UsTbqw",
@@ -1568,9 +1522,9 @@ document.addEventListener("DOMContentLoaded", () => {
       stats: "Eduooz - Nurses Learning Hub",
       duration: "18:24",
     },
-  ];
+  ]);
 
-  const pharmacistPlaylist = [
+  const pharmacistPlaylist = __mcPick("Pharmacist", [
     {
       img: "https://img.youtube.com/vi/Gab0IJ_-8tQ/maxresdefault.jpg",
       url: "https://youtu.be/Gab0IJ_-8tQ?si=ly1hZz50CT5Cm1sJ",
@@ -1651,9 +1605,9 @@ document.addEventListener("DOMContentLoaded", () => {
       stats: "Eduooz Academy - Pharmacist PSC Coaching",
       duration: "11:55",
     },
-  ];
+  ]);
 
-  const labTechPlaylist = [
+  const labTechPlaylist = __mcPick("Lab Technician", [
     {
       img: "https://img.youtube.com/vi/ZqHuz3kBS-4/maxresdefault.jpg",
       url: "https://youtu.be/ZqHuz3kBS-4?si=8KR8BPVrxqIx5LVT",
@@ -1734,9 +1688,9 @@ document.addEventListener("DOMContentLoaded", () => {
       stats: "Eduooz MLT Academy",
       duration: "02:22",
     },
-  ];
+  ]);
 
-  const germanPlaylist = [
+  const germanPlaylist = __mcPick("German Language", [
     {
       img: "https://img.youtube.com/vi/yHO54z55JkA/maxresdefault.jpg",
       url: "https://youtu.be/yHO54z55JkA?si=KRMANjBEh_WBdrRO",
@@ -1761,7 +1715,7 @@ document.addEventListener("DOMContentLoaded", () => {
       stats: "Eduooz - Nurses Learning Hub",
       duration: "11:25",
     },
-  ];
+  ]);
 
   // "All" tab shows a curated mix from every category (interleaved dynamically)
   const allPlaylist = [];
@@ -1785,6 +1739,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Lab Technician": labTechPlaylist,
     "German Language": germanPlaylist,
   };
+  window.__ytData = ytCategoryData;
 
   // --- Dynamic Playlist Card Renderer ---
   function renderPlaylistCards(playlist) {
@@ -2101,75 +2056,6 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   }
-  // --- 7. GSAP Z-Axis Spatial Scroll (Why Eduooz) ---
-  let mmSpatial = gsap.matchMedia();
-
-  // Pin + scrub scroll-jacking is desktop/tablet only: on phones this fights
-  // native touch/momentum scrolling (feels "stuck") and can leave cards
-  // mid-transition (overlapping). Below 769px the cards render as a normal
-  // static stacked list instead (see index.css mobile media query).
-  mmSpatial.add("(min-width: 769px)", () => {
-    // Shortened scroll: each card transition = ~1 screen height of scroll
-    const spatialTl = gsap.timeline({
-      scrollTrigger: {
-        trigger: ".why-spatial-section",
-        pin: true,
-        scrub: 0.8,
-        start: "top top",
-        end: "+=200%", // 3 transitions across 2 screen heights = snappy
-      },
-    });
-
-    // The Fly-Through Sequence
-    // Transition 1: Card 1 leaves, Card 2 enters
-    spatialTl
-      .to(".z-card-1", {
-        scale: 1.8,
-        opacity: 0,
-        filter: "blur(15px)",
-        duration: 1,
-      })
-      .fromTo(
-        ".z-card-2",
-        { scale: 0.4, opacity: 0, filter: "blur(15px)" },
-        { scale: 1, opacity: 1, filter: "blur(0px)", duration: 1 },
-        "<",
-      );
-
-    // Transition 2: Card 2 leaves, Card 3 enters
-    spatialTl
-      .to(".z-card-2", {
-        scale: 1.8,
-        opacity: 0,
-        filter: "blur(15px)",
-        duration: 1,
-      })
-      .fromTo(
-        ".z-card-3",
-        { scale: 0.4, opacity: 0, filter: "blur(15px)" },
-        { scale: 1, opacity: 1, filter: "blur(0px)", duration: 1 },
-        "<",
-      );
-
-    // Transition 3: Card 3 leaves, Card 4 enters
-    spatialTl
-      .to(".z-card-3", {
-        scale: 1.8,
-        opacity: 0,
-        filter: "blur(15px)",
-        duration: 1,
-      })
-      .fromTo(
-        ".z-card-4",
-        { scale: 0.4, opacity: 0, filter: "blur(15px)" },
-        { scale: 1, opacity: 1, filter: "blur(0px)", duration: 1 },
-        "<",
-      );
-
-    // Hold Card 4 briefly to prevent instant unpin
-    spatialTl.to(".z-card-4", { scale: 1.02, duration: 0.3 });
-  });
-
   // --- 8. Three.js: Enhanced Background Astrolabe (Gyroscope) ---
   const gyroContainer = document.getElementById("gyro-canvas");
   if (gyroContainer) {
@@ -2448,7 +2334,6 @@ document.addEventListener("DOMContentLoaded", () => {
       if (index === wrappers.length - 1) return; // Skip last card
 
       const panel = wrapper.querySelector(".card-glass-panel");
-      const imageEl = wrapper.querySelector(".liquid-image-mask");
       const nextWrapper = wrappers[index + 1];
 
       gsap.to(panel, {
@@ -2458,8 +2343,8 @@ document.addEventListener("DOMContentLoaded", () => {
         opacity: 0.4,
         ease: "none", // Linear ease is perfectly smooth for scroll scrubs
         scrollTrigger: {
-          trigger: imageEl,
-          start: "top 35%", // Start when the top of the image hits the middle-bottom of screen
+          trigger: panel,
+          start: "bottom 55%", // Start when the bottom of the card reaches the middle of the screen
           endTrigger: nextWrapper,
           end: "top 25%", // Spread out the animation until the next card reaches the top
           scrub: 1.5, // High smoothing factor
@@ -2467,6 +2352,100 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   });
+
+  // Course cards: the round photo detaches and floats up/fades away BEFORE the card's own
+  // push-back/blur animation starts (all 3 cards)
+  (function () {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const wr = gsap.utils.toArray(".card-sticky-wrapper");
+    if (!wr.length) return;
+    const mm = gsap.matchMedia();
+    function detach(trig, start, end, dist) {
+      wr.forEach(function (wrapper, i) {
+        const circle = wrapper.querySelector(".course-circle");
+        if (!circle) return;
+        gsap.set(circle, { xPercent: -50, yPercent: -50 });
+        const last = i === wr.length - 1;
+        const tr = trig(wrapper, wr[i + 1], last);
+        gsap.to(circle, {
+          y: -dist, opacity: 0, scale: 0.75, ease: "none", force3D: true,
+          scrollTrigger: { trigger: tr.el, start: tr.start || start, end: tr.end || end, scrub: 0.6 },
+        });
+      });
+    }
+    mm.add("(min-width: 1025px)", function () {
+      detach(function (w, next, last) {
+        return last
+          ? { el: w, start: "bottom 45%", end: "bottom 25%" }
+          : { el: next, start: "top 105%", end: "top 85%" };
+      }, "", "", 150);
+    });
+    mm.add("(max-width: 1024px)", function () {
+      detach(function (w) {
+        return { el: w, start: "top 22%", end: "top 2%" };
+      }, "", "", 130);
+    });
+  })();
+
+  // Light "rise up" reveal for Success Stories, First Rank Holders and the 2000+ rank wall
+  (function () {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    function rise(targets, trigger, stagger) {
+      var els = gsap.utils.toArray(targets);
+      if (!els.length) return;
+      gsap.from(els, {
+        y: 38, opacity: 0, duration: 0.9, ease: "power2.out", stagger: stagger || 0, force3D: true,
+        scrollTrigger: { trigger: trigger, start: "top 88%", once: true },
+        clearProps: "transform,opacity",
+      });
+    }
+    rise("#stories .ss-wrap", "#stories .ss-wrap");
+    rise("#rank-holders .ss-wrap", "#rank-holders .ss-wrap");
+    rise("#rank-2000 .rk-row", "#rank-2000 .rk-rows", 0.18);
+  })();
+
+  // First Rank Holders: gentle auto-drift, left <-> right (ping-pong). Pauses on touch/hover/drag,
+  // resumes after a short idle, and only runs while the section is on screen.
+  (function () {
+    var sc = document.getElementById("rhScroller");
+    if (!sc || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    sc.classList.add("rh-auto");
+    var pos = sc.scrollLeft, dir = 1, last = 0, visible = false, paused = false, idle = null;
+    var SPEED = 38; // px per second
+    function pause() { paused = true; clearTimeout(idle); }
+    function resumeSoon() {
+      clearTimeout(idle);
+      idle = setTimeout(function () { pos = sc.scrollLeft; paused = false; }, 2200);
+    }
+    ["pointerdown", "touchstart", "wheel", "focusin"].forEach(function (ev) {
+      sc.addEventListener(ev, function () { pause(); }, { passive: true });
+    });
+    ["pointerup", "pointercancel", "touchend", "focusout"].forEach(function (ev) {
+      sc.addEventListener(ev, resumeSoon, { passive: true });
+    });
+    sc.addEventListener("mouseenter", pause);
+    sc.addEventListener("mouseleave", resumeSoon);
+    [".rh-prev", ".rh-next"].forEach(function (q) {
+      var b = document.querySelector(q);
+      if (b) b.addEventListener("click", function () { pause(); resumeSoon(); });
+    });
+    new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }, { threshold: 0.2 }).observe(sc);
+    function tick(t) {
+      var dt = last ? Math.min(t - last, 60) : 16;
+      last = t;
+      if (visible && !paused && !document.hidden) {
+        var max = sc.scrollWidth - sc.clientWidth;
+        if (max > 4) {
+          pos += dir * SPEED * dt / 1000;
+          if (pos >= max) { pos = max; dir = -1; }
+          if (pos <= 0) { pos = 0; dir = 1; }
+          sc.scrollLeft = pos;
+        }
+      }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  })();
 
   // --- 9. GSAP Cinematic Footer Reveal ---
   function initFooterAnimation() {
@@ -2559,17 +2538,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // --- 9. GSAP Cinematic Infinite Drag Faculty Carousel ---
 
-  gsap.set(".g-fac-reveal", { autoAlpha: 1 });
-  gsap.from(".g-fac-reveal", {
-    scrollTrigger: { trigger: ".faculty-filmstrip-section", start: "top 75%" },
-    y: 40,
-    opacity: 0,
-    filter: "blur(10px)",
-    duration: 1.2,
-    stagger: 0.15,
-    ease: "power3.out",
-    clearProps: "filter",
-  });
+  if (document.querySelector(".faculty-filmstrip-section")) {
+    gsap.set(".g-fac-reveal", { autoAlpha: 1 });
+    gsap.from(".g-fac-reveal", {
+      scrollTrigger: { trigger: ".faculty-filmstrip-section", start: "top 75%" },
+      y: 40,
+      opacity: 0,
+      filter: "blur(10px)",
+      duration: 1.2,
+      stagger: 0.15,
+      ease: "power3.out",
+      clearProps: "filter",
+    });
+  }
 
   const track = document.getElementById("faculty-track");
   const wrapper = document.querySelector(".filmstrip-track-wrapper");
@@ -3265,6 +3246,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   // --- 13. Redesigned Impact Stats Section: Premium Interactions ---
 
+  if (document.querySelector(".impact-stats-section")) {
   // Header reveal
   gsap.from(
     ".impact-header .frost-pill-dark, .impact-header .impact-title, .impact-header .impact-subtitle",
@@ -3335,6 +3317,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     },
   });
+  }
 
   // Animated counters for itiles
   document.querySelectorAll(".itile-counter").forEach((counter) => {
@@ -3392,48 +3375,729 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Achievers spotlight: horizontal image carousel with dots
+  // Achievers spotlight: looping image carousel (works with any number of slides).
+  // Slides are stacked; the current one sits at 0 and the others wait off to the right.
+  // Auto-play, dots and finger/mouse swipes all wrap around: ... 3 -> 1 -> 2 -> 3 ...
   (function initAchieverCarousel() {
     var track = document.getElementById("achieverTrack");
     var dotsEl = document.getElementById("achieverDots");
     if (!track || !dotsEl) return;
 
-    var slides = track.querySelectorAll(".achiever-slide");
-    if (slides.length < 2) return;
+    var slides = Array.prototype.slice.call(
+      track.querySelectorAll(".achiever-slide"),
+    );
+    var N = slides.length;
+    if (N < 2) return;
 
+    var viewport = track.parentElement;
+    var EASE = "transform 0.7s cubic-bezier(0.65, 0, 0.35, 1)";
     var current = 0;
+    var busy = false;
     var autoplayTimer = null;
+    var W = 1;
 
+    function width() {
+      W = viewport.getBoundingClientRect().width || 1;
+      return W;
+    }
+
+    function put(el, px, animate) {
+      el.style.transition = animate ? EASE : "none";
+      el.style.transform = "translate3d(" + px + "px,0,0)";
+    }
+
+    // Resting layout: current slide visible at 0, the rest parked off to the right
+    function layout() {
+      width();
+      slides.forEach(function (el, i) {
+        put(el, i === current ? 0 : W, false);
+        el.style.visibility = i === current ? "visible" : "hidden";
+      });
+    }
+
+    slides.forEach(function (el) {
+      el.style.willChange = "transform";
+    });
+    track.style.transform = "none";
+    layout();
+    window.addEventListener("resize", function () {
+      if (!busy && !dragging) layout();
+    });
+
+    // Dots
     slides.forEach(function (_, i) {
       var dot = document.createElement("button");
       dot.className = "achiever-dot" + (i === 0 ? " active" : "");
       dot.setAttribute("aria-label", "Go to slide " + (i + 1));
       dot.addEventListener("click", function () {
-        goToSlide(i);
+        if (i === current) return;
+        slideTo(i, i > current ? 1 : -1);
         restartAutoplay();
       });
       dotsEl.appendChild(dot);
     });
-
     var dots = dotsEl.querySelectorAll(".achiever-dot");
 
-    function goToSlide(index) {
-      current = index;
-      track.style.transform = "translateX(-" + current * 100 + "%)";
+    function setActiveDot(idx) {
       dots.forEach(function (dot, i) {
-        dot.classList.toggle("active", i === current);
+        dot.classList.toggle("active", i === idx);
       });
     }
 
+    // dir = +1: new slide comes in from the right; -1: from the left
+    function slideTo(target, dir, fromDrag) {
+      if (busy || target === current) return;
+      busy = true;
+      var out = slides[current];
+      var inc = slides[target];
+      width();
+      if (!fromDrag) {
+        put(inc, dir * W, false);
+        inc.style.visibility = "visible";
+        void inc.offsetWidth; // flush so the animation starts from the parked spot
+      }
+      put(out, -dir * W, true);
+      put(inc, 0, true);
+      setActiveDot(target);
+      window.setTimeout(function () {
+        current = target;
+        layout();
+        busy = false;
+      }, 720);
+    }
+
     function nextSlide() {
-      goToSlide((current + 1) % slides.length);
+      slideTo((current + 1) % N, 1);
     }
 
     function restartAutoplay() {
       if (autoplayTimer) window.clearInterval(autoplayTimer);
       autoplayTimer = window.setInterval(nextSlide, 4500);
     }
-
     restartAutoplay();
+
+    // ---- Swipe / drag (touch + mouse). Wraps around in both directions. ----
+    var startX = 0,
+      startY = 0,
+      deltaX = 0,
+      startTime = 0,
+      dragging = false,
+      locked = null, // "x" once it is clearly a horizontal swipe
+      dragDir = 0,
+      dragTarget = -1;
+
+    function onDown(e) {
+      if (busy) return;
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      dragging = true;
+      locked = null;
+      dragDir = 0;
+      dragTarget = -1;
+      startX = e.clientX;
+      startY = e.clientY;
+      deltaX = 0;
+      startTime = Date.now();
+      if (autoplayTimer) window.clearInterval(autoplayTimer);
+    }
+
+    function onMove(e) {
+      if (!dragging) return;
+      var dx = e.clientX - startX;
+      var dy = e.clientY - startY;
+      if (locked === null && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) {
+        locked = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+        if (locked === "x") {
+          try {
+            viewport.setPointerCapture(e.pointerId);
+          } catch (err) {}
+        }
+      }
+      if (locked !== "x") return;
+      deltaX = dx;
+      var dir = dx < 0 ? 1 : -1;
+      if (dir !== dragDir) {
+        // Direction changed: park the previous incoming slide, bring in the right one
+        if (dragTarget >= 0) {
+          slides[dragTarget].style.visibility = "hidden";
+          put(slides[dragTarget], W, false);
+        }
+        dragDir = dir;
+        dragTarget = (current + dir + N) % N;
+        slides[dragTarget].style.visibility = "visible";
+      }
+      put(slides[current], dx, false);
+      put(slides[dragTarget], dragDir * W + dx, false);
+    }
+
+    function onUp() {
+      if (!dragging) return;
+      dragging = false;
+      if (locked === "x" && dragTarget >= 0) {
+        var elapsed = Math.max(Date.now() - startTime, 1);
+        var fast = Math.abs(deltaX) / elapsed > 0.4; // quick flick
+        var far = Math.abs(deltaX) > W * 0.2;
+        if (fast || far) {
+          slideTo(dragTarget, dragDir, true);
+        } else {
+          // Not far enough: glide back to where it was
+          busy = true;
+          var back = dragTarget;
+          var dir = dragDir;
+          put(slides[current], 0, true);
+          put(slides[back], dir * W, true);
+          window.setTimeout(function () {
+            layout();
+            busy = false;
+          }, 720);
+        }
+      }
+      locked = null;
+      dragDir = 0;
+      dragTarget = -1;
+      restartAutoplay();
+    }
+
+    viewport.style.touchAction = "pan-y";
+    viewport.style.cursor = "grab";
+    viewport.addEventListener("pointerdown", onDown);
+    viewport.addEventListener("pointermove", onMove);
+    viewport.addEventListener("pointerup", onUp);
+    viewport.addEventListener("pointercancel", onUp);
+    viewport.addEventListener("pointerleave", function (e) {
+      if (e.pointerType === "mouse") onUp();
+    });
+    track.addEventListener("dragstart", function (e) {
+      e.preventDefault();
+    });
+  })();
+
+  // ---- Pop-up reel player (portrait, big on screen, close button) shared by GCC videos and success stories ----
+  (function initReelModal() {
+    var modal = null;
+    function close() {
+      if (!modal) return;
+      modal.classList.remove("is-open");
+      var f = modal.querySelector("iframe"); if (f) f.remove();
+      document.documentElement.classList.remove("gv-modal-lock");
+      document.dispatchEvent(new Event("reel:close"));
+    }
+    window.__openReel = function (id, title) {
+      if (!modal) {
+        modal = document.createElement("div");
+        modal.className = "gv-modal";
+        modal.setAttribute("role", "dialog"); modal.setAttribute("aria-modal", "true"); modal.setAttribute("aria-label", "Video");
+        modal.innerHTML = '<div class="gv-modal-box"><button type="button" class="gv-modal-close" aria-label="Close video"><i class="fa-solid fa-xmark"></i></button><div class="gv-modal-frame"></div></div>';
+        document.body.appendChild(modal);
+        modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest(".gv-modal-close")) close(); });
+        document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+      }
+      modal.querySelector(".gv-modal-frame").innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="' + String(title || "Video").replace(/"/g, "") + '"></iframe>';
+      modal.classList.add("is-open");
+      document.documentElement.classList.add("gv-modal-lock");
+      document.dispatchEvent(new Event("reel:open"));
+    };
+  })();
+
+  // ---- Student Success Stories: phone-frame reel scroller ----
+  (function initSuccessStories() {
+    var scroller = document.getElementById("ssScroller");
+    if (!scroller) return;
+    var cards = Array.prototype.slice.call(scroller.querySelectorAll(".ss-card"));
+    var playing = null;
+
+    function mediaOf(card) {
+      return card.querySelector(".ss-media");
+    }
+
+    function stop(card) {
+      if (!card) return;
+      var media = mediaOf(card);
+      var v = media.querySelector("video");
+      if (v) v.pause();
+      var f = media.querySelector("iframe");
+      if (f) f.remove(); // back to the poster; the next tap restarts it
+      card.classList.remove("is-playing");
+      if (playing === card) playing = null;
+    }
+
+    function start(card) {
+      var src = card.getAttribute("data-src");
+      var yt = card.getAttribute("data-yt");
+      if (!src && !yt) return; // placeholder card: nothing to play yet
+      if (yt && window.__openReel) { window.__openReel(yt, card.getAttribute("data-name")); return; }
+      if (playing && playing !== card) stop(playing);
+      var media = mediaOf(card);
+      if (yt) {
+        if (!media.querySelector("iframe")) {
+          var f = document.createElement("iframe");
+          f.src =
+            "https://www.youtube-nocookie.com/embed/" +
+            encodeURIComponent(yt) +
+            "?autoplay=1&playsinline=1&rel=0&modestbranding=1&loop=1&playlist=" +
+            encodeURIComponent(yt);
+          f.allow = "autoplay; encrypted-media; picture-in-picture";
+          f.setAttribute("allowfullscreen", "");
+          f.title = card.getAttribute("data-name") || "Student story";
+          media.appendChild(f);
+        }
+      } else {
+        var v = media.querySelector("video");
+        if (!v) {
+          v = document.createElement("video");
+          v.playsInline = true;
+          v.loop = true;
+          v.preload = "metadata";
+          v.src = src;
+          media.appendChild(v);
+        }
+        var pr = v.play();
+        if (pr && pr.catch) pr.catch(function () {});
+      }
+      card.classList.add("is-playing");
+      playing = card;
+    }
+
+    // Posters
+    cards.forEach(function (card) {
+      var poster = card.getAttribute("data-poster");
+      if (poster) mediaOf(card).style.backgroundImage = 'url("' + poster + '")';
+      var screen = card.querySelector(".ss-screen");
+      screen.addEventListener("click", function () {
+        if (scroller.__moved) return; // it was a drag, not a tap
+        if (card.classList.contains("is-playing")) {
+          var v = mediaOf(card).querySelector("video");
+          if (v && !v.paused) {
+            v.pause();
+            card.classList.remove("is-playing");
+          } else if (v) {
+            v.play();
+            card.classList.add("is-playing");
+          } else {
+            stop(card);
+          }
+        } else {
+          start(card);
+        }
+      });
+      screen.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          screen.click();
+        }
+      });
+    });
+
+    // Stop a video when it scrolls mostly out of view
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (en) {
+            if (!en.isIntersecting && en.target.classList.contains("is-playing")) {
+              stop(en.target);
+            }
+          });
+        },
+        { root: scroller, threshold: 0.3 },
+      );
+      cards.forEach(function (c) {
+        io.observe(c);
+      });
+    }
+
+    // Mouse drag-to-scroll (touch already scrolls natively)
+    var down = false,
+      sx = 0,
+      sl = 0;
+    scroller.addEventListener("pointerdown", function (e) {
+      if (e.pointerType !== "mouse" || e.button !== 0) return;
+      down = true;
+      scroller.__moved = false;
+      sx = e.clientX;
+      sl = scroller.scrollLeft;
+    });
+    window.addEventListener("pointermove", function (e) {
+      if (!down) return;
+      var dx = e.clientX - sx;
+      if (Math.abs(dx) > 5) {
+        scroller.__moved = true;
+        scroller.classList.add("is-dragging");
+      }
+      if (scroller.__moved) scroller.scrollLeft = sl - dx;
+    });
+    function endDrag() {
+      if (!down) return;
+      down = false;
+      scroller.classList.remove("is-dragging");
+      window.setTimeout(function () {
+        scroller.__moved = false;
+      }, 0);
+    }
+    window.addEventListener("pointerup", endDrag);
+    window.addEventListener("pointercancel", endDrag);
+    scroller.addEventListener("dragstart", function (e) {
+      e.preventDefault();
+    });
+
+    // Arrow buttons (desktop)
+    function step(dir) {
+      var c = cards[0];
+      var w = c ? c.getBoundingClientRect().width + 22 : 300;
+      scroller.scrollBy({ left: dir * w * 2, behavior: "smooth" });
+    }
+    var prev = document.querySelector(".ss-prev");
+    var next = document.querySelector(".ss-next");
+    if (prev) prev.addEventListener("click", function () { step(-1); });
+    if (next) next.addEventListener("click", function () { step(1); });
+  })();
+
+  // ---- First Rank Holders: drag + arrows ----
+  (function initRankHolders() {
+    var sc = document.getElementById("rhScroller");
+    if (!sc) return;
+    sc.querySelectorAll(".rh-img").forEach(function (im) {
+      var s = im.getAttribute("src");
+      if (s) { im.hidden = false; var p = im.parentNode.querySelector(".rh-ph"); if (p) p.style.display = "none"; }
+    });
+    var down = false, sx = 0, sl = 0;
+    sc.addEventListener("pointerdown", function (e) { if (e.pointerType !== "mouse") return; down = true; sx = e.clientX; sl = sc.scrollLeft; });
+    window.addEventListener("pointermove", function (e) { if (!down) return; var dx = e.clientX - sx; if (Math.abs(dx) > 5) sc.classList.add("is-dragging"); if (sc.classList.contains("is-dragging")) sc.scrollLeft = sl - dx; });
+    function end() { down = false; sc.classList.remove("is-dragging"); }
+    window.addEventListener("pointerup", end); window.addEventListener("pointercancel", end);
+    sc.addEventListener("dragstart", function (e) { e.preventDefault(); });
+    function step(d) { var c = sc.querySelector(".rh-card"); sc.scrollBy({ left: d * (c.getBoundingClientRect().width + 22) * 2, behavior: "smooth" }); }
+    var p = document.querySelector(".rh-prev"), n = document.querySelector(".rh-next");
+    if (p) p.addEventListener("click", function () { step(-1); });
+    if (n) n.addEventListener("click", function () { step(1); });
+  })();
+
+  // ---- 2000+ rank marquee (clone cards for a seamless loop) + GCC drag scroll ----
+  (function initRankMarqueeAndGcc() {
+    document.querySelectorAll(".rk-track").forEach(function (t) {
+      Array.prototype.slice.call(t.children).forEach(function (c) { t.appendChild(c.cloneNode(true)); });
+    });
+    document.querySelectorAll(".rk-img, .gc-img").forEach(function (im) {
+      if (im.getAttribute("src")) { im.hidden = false; var p = im.parentNode.querySelector(".rk-ph, i"); if (p) p.style.display = "none"; }
+    });
+    var sc = document.getElementById("gcScroller");
+    if (!sc) return;
+    var down = false, sx = 0, sl = 0;
+    sc.addEventListener("pointerdown", function (e) { if (e.pointerType !== "mouse") return; down = true; sx = e.clientX; sl = sc.scrollLeft; });
+    window.addEventListener("pointermove", function (e) { if (!down) return; var dx = e.clientX - sx; if (Math.abs(dx) > 5) sc.classList.add("is-dragging"); if (sc.classList.contains("is-dragging")) sc.scrollLeft = sl - dx; });
+    function end() { down = false; sc.classList.remove("is-dragging"); }
+    window.addEventListener("pointerup", end); window.addEventListener("pointercancel", end);
+    sc.addEventListener("dragstart", function (e) { e.preventDefault(); });
+  })();
+
+  // ---- Success formula: drag + arrows ----
+  (function initFormulaScroller() {
+    var sc = document.getElementById("zsScroller");
+    if (!sc) return;
+    var down = false, sx = 0, sl = 0;
+    sc.addEventListener("pointerdown", function (e) { if (e.pointerType !== "mouse") return; down = true; sx = e.clientX; sl = sc.scrollLeft; });
+    window.addEventListener("pointermove", function (e) { if (!down) return; var dx = e.clientX - sx; if (Math.abs(dx) > 5) sc.classList.add("is-dragging"); if (sc.classList.contains("is-dragging")) sc.scrollLeft = sl - dx; });
+    function end() { down = false; sc.classList.remove("is-dragging"); }
+    window.addEventListener("pointerup", end); window.addEventListener("pointercancel", end);
+    sc.addEventListener("dragstart", function (e) { e.preventDefault(); });
+    function step(d) { var c = sc.querySelector(".zs-card"); sc.scrollBy({ left: d * (c.getBoundingClientRect().width + 24) * 2, behavior: "smooth" }); }
+    var p = document.querySelector(".zs-prev"), n = document.querySelector(".zs-next");
+    if (p) p.addEventListener("click", function () { step(-1); });
+    if (n) n.addEventListener("click", function () { step(1); });
+  })();
+
+  // ---- Results showcase: crystal-glass zoom in/out + floating photo bubbles ----
+  (function initCrystalStage() {
+    var stage = document.getElementById("achievers");
+    if (!stage || typeof gsap === "undefined") return;
+    var steps = gsap.utils.toArray(".cs-step", stage);
+    var bubbles = gsap.utils.toArray(".cs-bubble", stage);
+    bubbles.forEach(function (b) {
+      var im = b.querySelector(".cs-bimg");
+      if (im && im.getAttribute("src")) { im.hidden = false; var ic = b.querySelector("i"); if (ic) ic.style.display = "none"; }
+    });
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var slots = [[30,34],[70,30],[18,58],[82,60],[46,20],[56,84],[38,72],[64,54],[24,40],[76,46]];
+    function place() {
+      var small = stage.clientWidth < 600;
+      var order = gsap.utils.shuffle(slots.slice());
+      bubbles.forEach(function (b, i) {
+        var s = order[i % order.length];
+        var size = gsap.utils.random(small ? 54 : 76, small ? 92 : 132, 1);
+        gsap.set(b, { left: s[0] + "%", top: s[1] + "%", width: size, height: size, xPercent: -50, yPercent: -50, scale: 0, opacity: 0 });
+      });
+    }
+    var tl = gsap.timeline({ repeat: -1, paused: true });
+    steps.forEach(function (step, i) {
+      var t = i * 4.6;
+      tl.call(place, null, t);
+      tl.fromTo(step, { scale: 0.45, opacity: 0, filter: "blur(22px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 1.3, ease: "power3.out" }, t);
+      tl.to(step, { scale: 1.12, duration: 1.6, ease: "none" }, t + 1.3);
+      tl.to(step, { scale: 1.9, opacity: 0, filter: "blur(18px)", duration: 1.1, ease: "power2.in" }, t + 2.9);
+      var group = bubbles.slice(0, 7);
+      tl.to(group, { scale: 1, opacity: 1, duration: 0.9, ease: "back.out(1.6)", stagger: 0.12 }, t + 0.4);
+      tl.to(group, { y: "-=18", duration: 2.2, ease: "sine.inOut" }, t + 0.6);
+      tl.to(group, { scale: 0.4, opacity: 0, duration: 0.8, ease: "power1.in", stagger: 0.06 }, t + 3.2);
+      tl.set(group, { y: 0 }, t + 4.5);
+    });
+    tl.to({}, { duration: 0.2 });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) { es[0].isIntersecting ? tl.play() : tl.pause(); }, { threshold: 0.15 }).observe(stage);
+    } else tl.play();
+  })();
+
+  // ---- Course exam chips: built from the header Courses menu (single source of truth) ----
+  // Add a course page to components/header.html and its chip appears here automatically.
+  (function initCourseChips() {
+    var VIS = 6;
+    function render() {
+      var cards = document.querySelectorAll("#header-container a.course-card");
+      if (!cards.length) return;
+      document.querySelectorAll(".stack-courses-section .course-chips[data-category]").forEach(function (wrap) {
+        var cat = wrap.getAttribute("data-category");
+        var items = [], seen = {};
+        cards.forEach(function (a) {
+          var href = a.getAttribute("href") || "";
+          if (href.indexOf("courses/" + cat + "/") !== 0 || seen[href]) return;
+          seen[href] = 1;
+          var sp = a.querySelector("span");
+          items.push({ href: href, label: (sp ? sp.textContent : a.textContent).replace(/\s+/g, " ").trim() });
+        });
+        if (!items.length) return;
+        var open = wrap.classList.contains("expanded");
+        wrap.innerHTML = "";
+        items.forEach(function (it, i) {
+          var a = document.createElement("a");
+          a.className = "course-chip" + (i >= VIS ? " chip-extra" : "");
+          a.href = it.href;
+          a.textContent = it.label;
+          wrap.appendChild(a);
+        });
+        if (items.length > VIS) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "course-chip chip-toggle";
+          b.setAttribute("data-more", "+" + (items.length - VIS) + " more");
+          b.textContent = open ? "Show less" : "+" + (items.length - VIS) + " more";
+          wrap.appendChild(b);
+        }
+      });
+    }
+    // One delegated click handler so re-rendered buttons keep working
+    document.querySelector(".stack-courses-section") && document.querySelector(".stack-courses-section").addEventListener("click", function (e) {
+      var btn = e.target.closest && e.target.closest(".chip-toggle");
+      if (!btn) return;
+      var wrap = btn.closest(".course-chips");
+      var open = wrap.classList.toggle("expanded");
+      btn.textContent = open ? "Show less" : btn.getAttribute("data-more");
+    });
+    if (document.querySelector("#header-container a.course-card")) render();
+    window.addEventListener("headerLoaded", render);
   })();
 });
+
+
+/* Testimonials coverflow carousel */
+(function () {
+  function init() {
+    var root = document.getElementById("tcCarousel");
+    if (!root) return;
+    var viewport = root.querySelector(".tc-viewport");
+    var cards = Array.prototype.slice.call(root.querySelectorAll(".test-card"));
+    var n = cards.length;
+    if (!n) return;
+    var active = 0;
+
+    function offset(i) {
+      var d = (i - active) % n;
+      if (d > n / 2) d -= n;
+      if (d < -n / 2) d += n;
+      return d;
+    }
+    function layout() {
+      var w = cards[0].offsetWidth;
+      var h = 0;
+      cards.forEach(function (c) { h = Math.max(h, c.offsetHeight); });
+      viewport.style.height = Math.round(h * 1.12 + 20) + "px";
+      var gap = w * (window.innerWidth <= 768 ? 0.74 : 0.82);
+      cards.forEach(function (c, i) {
+        var d = offset(i);
+        var ad = Math.abs(d);
+        var x = 0, s = 1, o = 1, z = 3;
+        if (ad === 0) { s = 1.08; }
+        else if (ad === 1) { x = d * gap; s = 0.84; o = 0.6; z = 2; }
+        else { x = (d > 0 ? 1 : -1) * gap * 1.4; s = 0.7; o = 0; z = 1; }
+        c.style.transform = "translate(calc(-50% + " + x + "px), -50%) scale(" + s + ")";
+        c.style.opacity = o;
+        c.style.zIndex = z;
+        c.classList.toggle("is-center", ad === 0);
+        c.classList.toggle("is-side", ad === 1);
+        c.setAttribute("aria-hidden", ad > 1 ? "true" : "false");
+      });
+    }
+    function go(step) { active = (active + step + n) % n; layout(); }
+    root.querySelector(".tc-prev").addEventListener("click", function () { go(-1); });
+    root.querySelector(".tc-next").addEventListener("click", function () { go(1); });
+    cards.forEach(function (c, i) {
+      c.addEventListener("click", function () {
+        if (moved) return;
+        var d = offset(i);
+        if (Math.abs(d) === 1) go(d);
+      });
+    });
+    root.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") go(1);
+      if (e.key === "ArrowLeft") go(-1);
+    });
+
+    var startX = 0, startY = 0, dragging = false, moved = false, fired = false;
+    viewport.addEventListener("pointerdown", function (e) {
+      dragging = true; moved = false; fired = false;
+      startX = e.clientX; startY = e.clientY;
+      viewport.classList.add("is-drag");
+    });
+    viewport.addEventListener("pointermove", function (e) {
+      if (!dragging || fired) return;
+      var dx = e.clientX - startX;
+      if (Math.abs(dx) > 8) moved = true;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(e.clientY - startY)) {
+        fired = true;
+        go(dx < 0 ? 1 : -1);
+      }
+    });
+    function end() {
+      dragging = false;
+      viewport.classList.remove("is-drag");
+      setTimeout(function () { moved = false; }, 0);
+    }
+    viewport.addEventListener("pointerup", end);
+    viewport.addEventListener("pointercancel", end);
+    viewport.addEventListener("pointerleave", end);
+
+    var wheelLock = false;
+    viewport.addEventListener("wheel", function (e) {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY) || Math.abs(e.deltaX) < 20) return;
+      e.preventDefault();
+      if (wheelLock) return;
+      wheelLock = true;
+      go(e.deltaX > 0 ? 1 : -1);
+      setTimeout(function () { wheelLock = false; }, 450);
+    }, { passive: false });
+
+    // Auto-slide: gentle pace, pauses while the visitor interacts or the section is off-screen
+    var AUTO_MS = 875, timer = null, visible = false, hovering = false;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() {
+      stop();
+      if (reduce || !visible || hovering || dragging) return;
+      timer = setInterval(function () { go(1); }, AUTO_MS);
+    }
+    root.addEventListener("mouseenter", function () { hovering = true; stop(); });
+    root.addEventListener("mouseleave", function () { hovering = false; start(); });
+    root.addEventListener("focusin", function () { hovering = true; stop(); });
+    root.addEventListener("focusout", function () { hovering = false; start(); });
+    viewport.addEventListener("pointerdown", stop);
+    viewport.addEventListener("pointerup", function () { setTimeout(start, 2500); });
+    viewport.addEventListener("pointercancel", function () { setTimeout(start, 2500); });
+    root.querySelector(".tc-prev").addEventListener("click", function () { stop(); setTimeout(start, 2500); });
+    root.querySelector(".tc-next").addEventListener("click", function () { stop(); setTimeout(start, 2500); });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) { visible = es[0].isIntersecting; visible ? start() : stop(); }, { threshold: 0.3 }).observe(root);
+    } else { visible = true; start(); }
+
+    window.addEventListener("resize", layout);
+    window.addEventListener("load", layout);
+    layout();
+    setTimeout(layout, 600);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+
+/* GCC winner round videos: drag + auto-scroll loop */
+(function () {
+  var vp = document.getElementById("gvViewport"), track = document.getElementById("gvTrack");
+  if (!vp || !track) return;
+  var originals = Array.prototype.slice.call(track.children);
+  originals.forEach(function (n) { var c = n.cloneNode(true); c.setAttribute("aria-hidden", "true"); track.appendChild(c); });
+  var half = 0, pos = 0, dragging = false, startX = 0, startPos = 0, moved = false, paused = false, visible = false;
+  var SPEED = 0.45, reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function measure() { half = track.scrollWidth / 2 + parseFloat(getComputedStyle(track).gap || 0) / 2; }
+  function wrap() { if (half && pos >= half) pos -= half; if (pos < 0) pos += half; }
+  function apply() { vp.scrollLeft = pos; }
+  measure(); window.addEventListener("resize", measure); window.addEventListener("load", measure);
+  vp.addEventListener("pointerdown", function (e) { dragging = true; moved = false; startX = e.clientX; startPos = pos; vp.classList.add("is-dragging"); try { vp.setPointerCapture(e.pointerId); } catch (x) {} });
+  vp.addEventListener("pointermove", function (e) { if (!dragging) return; var dx = e.clientX - startX; if (Math.abs(dx) > 5) moved = true; pos = startPos - dx; wrap(); apply(); });
+  function end() { dragging = false; vp.classList.remove("is-dragging"); }
+  vp.addEventListener("pointerup", end); vp.addEventListener("pointercancel", end);
+  vp.addEventListener("mouseenter", function () { paused = true; }); vp.addEventListener("mouseleave", function () { paused = false; });
+  vp.addEventListener("wheel", function (e) { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) { pos += e.deltaX; wrap(); apply(); e.preventDefault(); } }, { passive: false });
+  track.addEventListener("click", function (e) {
+    if (moved) { moved = false; return; }
+    var hit = document.elementFromPoint(e.clientX, e.clientY) || e.target; var item = hit.closest && hit.closest(".gv-item"); if (!item) return; // pointer capture on the viewport retargets clicks, so find the card under the cursor
+    var id = item.getAttribute("data-yt"); if (!id) return;
+    if (window.__openReel) window.__openReel(id, (item.querySelector("figcaption") || {}).textContent);
+  });
+
+  // Pop-up player lives in window.__openReel (defined above); pause the auto-scroll while it is open
+  document.addEventListener("reel:open", function () { paused = true; });
+  document.addEventListener("reel:close", function () { paused = false; });
+  if ("IntersectionObserver" in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }, { threshold: 0.2 }).observe(vp); else visible = true;
+  function tick() { if (!reduce && visible && !paused && !dragging && !track.querySelector("iframe")) { pos += SPEED; wrap(); apply(); } requestAnimationFrame(tick); }
+  requestAnimationFrame(tick);
+})();
+
+/* Master Classes: coverflow video carousel (centre card + two behind), auto-slide + drag */
+(function () {
+  var root = document.getElementById("vcCarousel");
+  if (!root) return;
+  var vp = root.querySelector(".vc-viewport"), track = root.querySelector(".vc-track");
+  var items = [], cards = [], cur = 0, visible = false, hold = false, down = false, sx = 0, dx = 0, downTarget = null;
+  var AUTO_MS = 2000, reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function esc(s) { return String(s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function ytId(u) { var m = (u || "").match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/); return m ? m[1] : ""; }
+  function face(it) { return '<img alt="' + esc(it.title) + '" decoding="async" data-src="' + esc(it.img) + '"><span class="vc-shade"></span><span class="vc-play"><i class="fa-solid fa-play"></i></span><span class="vc-title">' + esc(it.title) + "</span>"; }
+  function unplay() { cards.forEach(function (c, i) { if (c.classList.contains("is-playing")) { c.classList.remove("is-playing"); c.innerHTML = face(items[i]); } }); hold = false; }
+  function layout() {
+    var n = cards.length; if (!n) return;
+    var w = cards[0].offsetWidth || 600, gap = w * 0.62;
+    cards.forEach(function (c, i) {
+      var off = i - cur; if (off > n / 2) off -= n; if (off < -n / 2) off += n;
+      var a = Math.abs(off), s = a === 0 ? 1 : a === 1 ? 0.78 : 0.6, op = a === 0 ? 1 : a === 1 ? 0.7 : 0;
+      c.style.transform = "translate(-50%,-50%) translateX(" + (off * gap) + "px) scale(" + s + ")";
+      c.style.opacity = op; c.style.zIndex = 10 - a; c.style.pointerEvents = a > 1 ? "none" : "auto";
+      c.classList.toggle("is-center", a === 0); c._off = off;
+      if (a <= 2) { var im = c.querySelector("img"); if (im && !im.getAttribute("src")) { im.onerror = function () { this.onerror = null; this.src = this.src.replace("maxresdefault", "hqdefault"); }; im.src = im.getAttribute("data-src"); } }
+    });
+  }
+  function go(step) { var n = cards.length; if (!n) return; unplay(); cur = ((cur + step) % n + n) % n; layout(); }
+  function build(cat) {
+    var d = window.__ytData || {}; items = d[cat] || d.All || [];
+    track.innerHTML = ""; cur = 0; hold = false;
+    cards = items.map(function (it) { var c = document.createElement("div"); c.className = "vc-card"; c.innerHTML = face(it); track.appendChild(c); return c; });
+    layout();
+  }
+  function play(card) {
+    var it = items[cards.indexOf(card)]; var id = it && ytId(it.url); if (!id) { if (it && it.url) window.open(it.url, "_blank", "noopener"); return; }
+    card.classList.add("is-playing");
+    card.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="' + esc(it.title) + '"></iframe>';
+    hold = true;
+  }
+  vp.addEventListener("pointerdown", function (e) { down = true; sx = e.clientX; dx = 0; downTarget = e.target; });
+  window.addEventListener("pointermove", function (e) { if (down) dx = e.clientX - sx; });
+  window.addEventListener("pointerup", function () {
+    if (!down) return; down = false;
+    if (Math.abs(dx) > 40) { go(dx < 0 ? 1 : -1); return; }
+    if (Math.abs(dx) > 6 || !downTarget) return;
+    var c = downTarget.closest && downTarget.closest(".vc-card"); if (!c || c.classList.contains("is-playing")) return;
+    if (c._off === 0) play(c); else go(c._off);
+  });
+  root.querySelector(".vc-prev").addEventListener("click", function () { go(-1); });
+  root.querySelector(".vc-next").addEventListener("click", function () { go(1); });
+  root.addEventListener("keydown", function (e) { if (e.key === "ArrowLeft") go(-1); if (e.key === "ArrowRight") go(1); });
+  root.addEventListener("mouseenter", function () { root._hover = true; }); root.addEventListener("mouseleave", function () { root._hover = false; });
+  document.querySelectorAll(".yt-tab").forEach(function (t) { t.addEventListener("click", function () { setTimeout(function () { build(t.innerText.trim()); }, 0); }); });
+  window.addEventListener("resize", layout);
+  if ("IntersectionObserver" in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }, { threshold: 0.3 }).observe(root); else visible = true;
+  setInterval(function () { if (!reduce && visible && !hold && !down && !root._hover) go(1); }, AUTO_MS);
+  (function init(n) { if (window.__ytData) { build("All"); } else if (n < 60) { setTimeout(function () { init(n + 1); }, 250); } })(0);
+})();

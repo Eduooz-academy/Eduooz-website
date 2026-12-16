@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /components/mock-test-questions/
 
 Sitemap: https://eduooz.com/sitemap.xml

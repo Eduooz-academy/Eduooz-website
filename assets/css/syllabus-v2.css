@@ -1,0 +1,82 @@
+/* Official Exam Syllabus v2: segmented tabs that fit on phones, numbered topic grid, no stagger animation */
+.syl2 .syllabus-tabs-nav {
+  display: grid !important; grid-template-columns: repeat(var(--tabs, 3), minmax(0, 1fr)); gap: 6px;
+  width: 100%; max-width: 760px; margin: 0 auto; padding: 6px; overflow: visible !important;
+  border-radius: 20px; background: #f1eaff; border: 1px solid rgba(91, 33, 182, .1); box-shadow: inset 0 1px 2px rgba(91, 33, 182, .06);
+}
+.syl2 .syl-scroll-progress { display: none !important; }
+.syl2 .syl-tab {
+  display: flex !important; align-items: center; justify-content: center; gap: 9px; min-width: 0; width: 100%;
+  padding: 12px 10px !important; margin: 0 !important; border-radius: 15px !important; border: 0 !important;
+  background: transparent !important; box-shadow: none !important; color: #5b21b6 !important; white-space: normal;
+  font-size: .95rem; font-weight: 700; line-height: 1.2; text-align: center; transition: background .25s ease, color .25s ease, box-shadow .25s ease;
+}
+.syl2 .syl-tab::after { display: none !important; }
+.syl2 .syl-tab-icon {
+  width: 32px; height: 32px; flex: none; border-radius: 10px; display: grid !important; place-items: center;
+  background: #fff !important; color: #7c3aed !important; font-size: .9rem; box-shadow: none !important;
+}
+.syl2 .syl-tab.active { background: linear-gradient(100deg, #5b21b6, #a21caf) !important; color: #fff !important; box-shadow: 0 10px 22px rgba(91, 33, 182, .3) !important; }
+.syl2 .syl-tab.active .syl-tab-icon { background: rgba(255, 255, 255, .2) !important; color: #fff !important; }
+
+.syl2 .syl-panel, .syl2 .syl-panel.entering, .syl2 .syl-panel *, .syl2 .syllabus-list li {
+  animation: none !important; transition-delay: 0s !important;
+}
+.syl2 .syllabus-list li { opacity: 1 !important; transform: none !important; }
+.syl2 .syl-panel-inner {
+  margin-top: 26px; padding: 26px 28px 30px; border-radius: 26px; background: #fff;
+  border: 1px solid rgba(91, 33, 182, .1); box-shadow: 0 24px 60px rgba(91, 33, 182, .1);
+}
+.syl2 .syl-panel.active .syl-panel-inner { animation: syl2In .35s ease both !important; }
+@keyframes syl2In { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.syl2-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid rgba(91, 33, 182, .08); }
+.syl2-head h3 { margin: 0; font-size: 1.2rem; font-weight: 800; color: #1b1235; display: flex; align-items: center; gap: 10px; }
+.syl2-head h3 i { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; color: #fff; font-size: .95rem; background: linear-gradient(135deg, #7c3aed, #c026d3); }
+.syl2-count { flex: none; padding: 6px 12px; border-radius: 999px; font-size: .8rem; font-weight: 800; color: #5b21b6; background: #f3edff; }
+
+.syl2-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; counter-reset: syl; }
+.syl2-grid li {
+  counter-increment: syl; display: flex; align-items: center; gap: 12px; min-width: 0;
+  padding: 12px 14px; border-radius: 14px; background: #faf7ff; border: 1px solid rgba(91, 33, 182, .07);
+  font-size: .93rem; font-weight: 600; line-height: 1.35; color: #2a1f4d; transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.syl2-grid li::before {
+  content: counter(syl, decimal-leading-zero); flex: none; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center;
+  font-size: .74rem; font-weight: 800; color: #6d28d9; background: #fff; border: 1px solid rgba(91, 33, 182, .12);
+}
+.syl2-grid li:hover { background: #fff; border-color: rgba(124, 58, 237, .3); transform: translateY(-1px); }
+.syl2-grid li i { display: none; }
+.syl2-grid li.syl2-sub { grid-column: 1 / -1; counter-increment: none; background: none; border: 0; padding: 10px 2px 2px; font-size: .78rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #7c3aed; }
+.syl2-grid li.syl2-sub::before { display: none; }
+.syl2-grid li.syl2-more-hidden { display: none; }
+.syl2-more {
+  display: flex; align-items: center; justify-content: center; gap: 8px; margin: 16px auto 0; padding: 10px 20px; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: .88rem; font-weight: 800; color: #5b21b6; background: #f3edff; border: 1px solid rgba(91, 33, 182, .15);
+}
+.syl2-more:hover { background: #ebe2ff; }
+.syl2-more i { transition: transform .3s ease; }
+.syl2-more.open i { transform: rotate(180deg); }
+
+@media (max-width: 1024px) { .syl2-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .syl2 .syllabus-tabs-nav { gap: 4px; padding: 5px; border-radius: 16px; }
+  .syl2 .syl-tab { flex-direction: column; gap: 5px; padding: 9px 4px !important; font-size: .74rem; border-radius: 12px !important; }
+  .syl2 .syl-tab-icon { width: 28px; height: 28px; border-radius: 8px; font-size: .8rem; }
+  .syl2 .syl-panel-inner { margin-top: 18px; padding: 18px 14px 22px; border-radius: 20px; }
+  .syl2-head h3 { font-size: 1.02rem; } .syl2-head h3 i { width: 32px; height: 32px; }
+  .syl2-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .syl2-grid li { padding: 10px 12px; font-size: .88rem; }
+}
+.syl2 .syl-panel.active { opacity: 1 !important; transform: none !important; visibility: visible !important; }
+
+.syl2-intro { max-width: 820px; margin: 12px auto 26px; font-size: .97rem; line-height: 1.7; color: #2d433f; }
+@media (max-width: 640px) { .syl2-intro { font-size: .9rem; } }
+
+/* Many tabs: wrap into rows instead of squeezing (6+ subject syllabuses) */
+.syl2 .syllabus-tabs-nav:has(.syl-tab:nth-child(7)) { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.syl2 .syllabus-tabs-nav:has(.syl-tab:nth-child(7)) .syl-tab { font-size: .84rem; flex-direction: column; gap: 6px; }
+@media (max-width: 640px) {
+  .syl2 .syllabus-tabs-nav:has(.syl-tab:nth-child(4)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .syl2 .syllabus-tabs-nav:has(.syl-tab:nth-child(7)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .syl2 .syllabus-tabs-nav:has(.syl-tab:nth-child(4)) .syl-tab { font-size: .72rem; padding: 10px 6px !important; }
+}

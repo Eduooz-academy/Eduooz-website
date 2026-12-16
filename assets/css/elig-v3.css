@@ -1,0 +1,132 @@
+/* Eligibility & Age v3: requirement cards + age ruler + dark "Am I eligible?" checker.
+   Works with elig-v2.js (same elig2-* hooks). */
+.elig3 {
+  padding: 80px 0 90px;
+  background:
+    radial-gradient(520px 360px at 96% 6%, rgba(167, 139, 250, .16), transparent 70%),
+    radial-gradient(480px 360px at 2% 96%, rgba(34, 211, 238, .12), transparent 70%),
+    linear-gradient(180deg, #f8f5ff 0%, #ffffff 100%);
+}
+.elig3 .elig-section-head { margin-bottom: 30px; }
+.elig3-lead { max-width: 640px; margin: 12px auto 0; color: #4b4668; font-size: 1rem; line-height: 1.65; }
+.elig3 .elig2-sub { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 1.15rem; font-weight: 900; color: #1b1235; }
+.elig3 .elig2-sub i { width: 34px; height: 34px; border-radius: 11px; display: grid; place-items: center; font-size: .9rem; color: #fff; background: linear-gradient(135deg, #7c3aed, #c026d3); }
+
+/* ---- requirement cards ---- */
+.elig3-req { max-width: 1100px; margin: 0 auto; }
+.elig3-req-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.elig3-count { padding: 6px 12px; border-radius: 999px; font-size: .8rem; font-weight: 800; color: #065f46; background: #d1fae5; }
+.elig3-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start; }
+.elig3 .elig2-acc { border-radius: 20px; background: rgba(255, 255, 255, .85); border: 1px solid rgba(91, 33, 182, .1); box-shadow: 0 8px 22px rgba(91, 33, 182, .06); overflow: hidden;
+  opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s ease, border-color .3s, box-shadow .3s; transition-delay: calc(var(--i, 0) * 80ms), calc(var(--i, 0) * 80ms), 0s, 0s; }
+.elig3.in .elig2-acc { opacity: 1; transform: none; }
+.elig3 .elig2-acc:hover { border-color: rgba(124, 58, 237, .3); box-shadow: 0 14px 30px rgba(91, 33, 182, .12); }
+.elig3 .elig2-acc[open] { border-color: rgba(124, 58, 237, .4); background: #faf7ff; }
+.elig3 .elig2-acc summary { list-style: none; display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 14px 14px 14px 16px; cursor: pointer; }
+.elig3 .elig2-acc summary::-webkit-details-marker { display: none; }
+.elig3 .elig2-acc-ic { position: relative; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-size: 1.05rem; color: #6d28d9; background: #f1eaff; }
+.elig3 .elig2-acc-tick { position: absolute; display: none; }
+.elig3 .elig2-acc-ic::after { content: "\2713"; position: absolute; right: -5px; bottom: -5px; width: 18px; height: 18px; border-radius: 50%; display: grid; place-items: center; font-size: .65rem; font-weight: 900; color: #fff; background: #10b981; box-shadow: 0 0 0 2px #fff;
+  transform: scale(0); transition: transform .4s cubic-bezier(.2, 1.4, .4, 1); transition-delay: calc(var(--i, 0) * 120ms + 400ms); }
+.elig3.in .elig2-acc-ic::after { transform: scale(1); }
+.elig3 .elig2-acc-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.elig3 .elig2-acc-title { font-size: .95rem; font-weight: 800; color: #1b1235; line-height: 1.3; }
+.elig3-key { align-self: flex-start; font-size: .78rem; font-weight: 700; color: #5b21b6; }
+.elig3 .elig2-acc-chev { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: .72rem; color: #6d28d9; background: rgba(167, 139, 250, .18); transition: transform .3s ease; }
+.elig3 .elig2-acc[open] .elig2-acc-chev { transform: rotate(180deg); }
+.elig3 .elig2-acc-body { overflow: hidden; }
+.elig3 .elig2-acc-body p { margin: 0; padding: 0 16px 16px; font-size: .88rem; line-height: 1.6; color: #4b4668; }
+.elig3 .elig2-acc-body strong { color: #1b1235; }
+
+/* ---- age ruler + checker layout ---- */
+.elig3-age { max-width: 1100px; margin: 40px auto 0; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.elig3-ruler-card { padding: 24px 22px 20px; border-radius: 28px; background: #fff; border: 1px solid rgba(91, 33, 182, .1); box-shadow: 0 16px 40px rgba(91, 33, 182, .08); }
+.elig3-hint { margin: 8px 0 16px; font-size: .86rem; color: #6b6585; }
+.elig3-axis { position: relative; height: 18px; margin: 0 0 8px 0; margin-left: var(--lab, 38%); border-bottom: 1px dashed rgba(91, 33, 182, .2); }
+.elig3-axis span { position: absolute; left: calc((var(--a) - var(--lo, 18)) / var(--span, 22) * 100%); transform: translateX(-50%); font-size: .7rem; font-weight: 800; color: #8b7fb0; }
+.elig3-axis span:first-child { transform: none; }
+.elig3-axis span:last-child { transform: translateX(-100%); }
+.elig3 .elig2-ladder { --lab: 38%; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.elig3-ruler-card { --lab: 38%; }
+.elig3 .elig2-row { position: relative; display: grid; grid-template-columns: var(--lab) minmax(0, 1fr); align-items: center; padding: 8px 8px 8px 6px; border-radius: 14px; cursor: pointer; transition: background .25s ease; }
+.elig3 .elig2-row:hover { background: #f8f5ff; }
+.elig3 .elig2-row.on { background: #f1eaff; box-shadow: inset 0 0 0 1px rgba(124, 58, 237, .35); }
+.elig3 .elig2-row-ic, .elig3 .elig2-row-age { display: none; }
+.elig3 .elig2-row-main { display: contents; }
+.elig3 .elig2-row-name { padding-right: 10px; font-size: .84rem; font-weight: 700; color: #1b1235; line-height: 1.3; }
+.elig3 .elig2-bar { position: relative; height: 26px; border-radius: 999px; background: rgba(91, 33, 182, .06); }
+.elig3 .elig2-bar > span { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 999px; background: linear-gradient(90deg, #c4b5fd, #7c3aed); transition: width 1s cubic-bezier(.22, .8, .3, 1); transition-delay: calc(var(--i, 0) * 90ms); }
+.elig3 .elig2-ladder.in .elig2-bar > span { width: calc((var(--age) - var(--lo, 18)) / var(--span, 22) * 100%); }
+.elig3 .elig2-row.on .elig2-bar > span { background: linear-gradient(90deg, #a78bfa, #c026d3); }
+.elig3 .elig2-row.varies .elig2-bar > span { background: repeating-linear-gradient(135deg, #e9e3ff 0 8px, #ddd6fe 8px 16px); }
+.elig3-max { position: absolute; top: 50%; left: calc((var(--age) - var(--lo, 18)) / var(--span, 22) * 100%); transform: translate(-100%, -50%) scale(.6); min-width: 26px; height: 22px; padding: 0 6px; margin-left: -2px; border-radius: 999px; display: grid; place-items: center; font-size: .72rem; font-weight: 900; color: #4c1d95; background: #fff; box-shadow: 0 2px 6px rgba(91, 33, 182, .2); opacity: 0;
+  transition: opacity .4s ease, transform .4s ease; transition-delay: calc(var(--i, 0) * 90ms + 700ms); }
+.elig3 .elig2-ladder.in .elig3-max { opacity: 1; transform: translate(-100%, -50%) scale(1); }
+.elig3 .elig2-row.varies .elig3-max { content: "?"; }
+.elig3 .elig2-row-note { grid-column: 1 / -1; margin: 0; max-height: 0; overflow: hidden; font-size: .8rem; line-height: 1.5; color: #4b4668; transition: max-height .35s ease, margin .35s ease; }
+.elig3 .elig2-row.on .elig2-row-note { max-height: 90px; margin-top: 8px; }
+
+/* ---- checker card ---- */
+.elig3-check { position: relative; padding: 24px 22px; border-radius: 28px; color: #fff; overflow: hidden;
+  background: radial-gradient(120% 70% at 100% 0%, rgba(192, 38, 211, .35), transparent 60%), linear-gradient(160deg, #1b1235 0%, #2e1065 60%, #4c1d95 100%);
+  box-shadow: 0 26px 60px rgba(27, 18, 53, .3); }
+.elig3-check-head { text-align: center; }
+.elig3-badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-size: .74rem; font-weight: 800; color: #1b1235; background: #fde68a; }
+.elig3-check-head h3 { margin: 10px 0 0; font-size: 1.35rem; font-weight: 900; color: #fff; }
+.elig3 .elig2-dial { width: 190px; height: 190px; margin: 18px auto; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 18px; text-align: center;
+  background: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, .16), rgba(255, 255, 255, .04)); border: 1px solid rgba(255, 255, 255, .18); box-shadow: 0 0 0 10px rgba(167, 139, 250, .1), inset 0 0 30px rgba(167, 139, 250, .2); transition: box-shadow .4s ease, background .4s ease; }
+.elig3 .elig2-dial-ic { font-size: 1.9rem; color: #c4b5fd; }
+.elig3 .elig2-dial-title { font-size: 1rem; font-weight: 900; color: #fff; line-height: 1.25; }
+.elig3 .elig2-dial-sub { font-size: .74rem; color: rgba(233, 227, 255, .75); line-height: 1.35; }
+.elig3 .elig2-dial.ok { background: radial-gradient(circle at 50% 35%, rgba(16, 185, 129, .45), rgba(16, 185, 129, .12)); border-color: rgba(110, 231, 183, .6); box-shadow: 0 0 0 10px rgba(16, 185, 129, .18), 0 0 40px rgba(16, 185, 129, .35); }
+.elig3 .elig2-dial.ok .elig2-dial-ic { color: #6ee7b7; }
+.elig3 .elig2-dial.no { background: radial-gradient(circle at 50% 35%, rgba(244, 63, 94, .4), rgba(244, 63, 94, .1)); border-color: rgba(253, 164, 175, .55); box-shadow: 0 0 0 10px rgba(244, 63, 94, .15); }
+.elig3 .elig2-dial.no .elig2-dial-ic { color: #fda4af; }
+.elig3 .elig2-dial.info { background: radial-gradient(circle at 50% 35%, rgba(245, 158, 11, .4), rgba(245, 158, 11, .1)); border-color: rgba(253, 230, 138, .55); }
+.elig3 .elig2-dial.info .elig2-dial-ic { color: #fde68a; }
+.elig3 .elig2-dial.pop { animation: elig3Pop .5s cubic-bezier(.2, 1.3, .35, 1) both; }
+@keyframes elig3Pop { 0% { transform: scale(.85); } 100% { transform: scale(1); } }
+.elig3 .elig2-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.elig3 .elig2-f { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.elig3 .elig2-f-wide { grid-column: 1 / -1; }
+.elig3 .elig2-f > span { font-size: .74rem; font-weight: 800; letter-spacing: .03em; color: #c4b5fd; }
+.elig3 .elig2-f input, .elig3 .elig2-f select { width: 100%; box-sizing: border-box; height: 46px; padding: 0 14px; border-radius: 14px; font: inherit; font-size: .92rem; color: #fff;
+  background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .18); outline: none; transition: border-color .2s, background .2s; color-scheme: dark; }
+.elig3 .elig2-f select option { color: #1b1235; }
+.elig3 .elig2-f input::placeholder { color: rgba(233, 227, 255, .45); }
+.elig3 .elig2-f input:focus, .elig3 .elig2-f select:focus { border-color: #a78bfa; background: rgba(255, 255, 255, .12); }
+.elig3 .elig2-f.bad input, .elig3 .elig2-f.bad select { border-color: #fb7185; }
+.elig3 .elig2-submit { width: 100%; height: 52px; margin-top: 14px; border: 0; border-radius: 16px; font: inherit; font-size: 1rem; font-weight: 800; color: #1b1235; cursor: pointer;
+  background: linear-gradient(135deg, #fde68a, #fbbf24); box-shadow: 0 12px 26px rgba(251, 191, 36, .35); transition: transform .2s ease, box-shadow .2s ease; }
+.elig3 .elig2-submit:hover { transform: translateY(-2px); box-shadow: 0 16px 32px rgba(251, 191, 36, .45); }
+.elig3 .elig2-submit:disabled { opacity: .7; cursor: wait; transform: none; }
+.elig3 .elig2-submit i { margin-right: 6px; }
+.elig3 .elig2-form-err { display: block; min-height: 0; margin-top: 8px; font-size: .82rem; font-weight: 700; color: #fda4af; text-align: center; }
+.elig3 .elig2-out { margin-top: 14px; padding: 14px 16px; border-radius: 16px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .15); }
+.elig3 .elig2-out.ok { border-color: rgba(110, 231, 183, .5); }
+.elig3 .elig2-out.no { border-color: rgba(253, 164, 175, .5); }
+.elig3 .elig2-out ul { margin: 0 0 10px; padding-left: 18px; font-size: .86rem; line-height: 1.55; color: #e9e3ff; }
+.elig3 .elig2-out-cta { display: inline-block; font-size: .86rem; font-weight: 800; color: #6ee7b7; text-decoration: none; }
+
+@media (max-width: 960px) {
+  .elig3-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .elig3-age { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .elig3 { padding: 56px 0 64px; }
+  .elig3-lead { font-size: .92rem; }
+  .elig3-grid { grid-template-columns: 1fr; gap: 8px; }
+  .elig3 .elig2-acc summary { grid-template-columns: 40px minmax(0, 1fr) auto; padding: 12px; gap: 10px; }
+  .elig3 .elig2-acc-ic { width: 40px; height: 40px; font-size: .95rem; }
+  .elig3-age { margin-top: 30px; gap: 16px; }
+  .elig3-ruler-card, .elig3-check { padding: 20px 14px 16px; border-radius: 24px; }
+  .elig3-ruler-card, .elig3 .elig2-ladder { --lab: 42%; }
+  .elig3 .elig2-row-name { font-size: .78rem; }
+  .elig3 .elig2-bar { height: 22px; }
+  .elig3-check-head h3 { font-size: 1.15rem; }
+  .elig3 .elig2-dial { width: 160px; height: 160px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .elig3 .elig2-acc { opacity: 1; transform: none; transition: none; }
+  .elig3 .elig2-bar > span, .elig3-max { transition: none; }
+}

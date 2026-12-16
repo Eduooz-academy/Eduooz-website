@@ -5795,13 +5795,13 @@ gsap.from(".g-test-reveal", {
     {
       icon: "fa-check-circle",
       title: "Mock Test Completed!",
-      sub: "Score: 178/200 Â· Rank Top 5%",
+      sub: "Score: 82/100 · Rank Top 5%",
       color: "#10b981",
     },
     {
       icon: "fa-arrow-trend-up",
       title: "Your Rank Improved!",
-      sub: "Up 24 positions â†’ AIR 42",
+      sub: "Up 24 positions → AIR 42",
       color: "#06b6d4",
     },
     {
@@ -5813,7 +5813,7 @@ gsap.from(".g-test-reveal", {
     {
       icon: "fa-video",
       title: "Live Class Starts in 15 Minutes",
-      sub: "Pharmacology Â· Prof. Shine Stephen",
+      sub: "Pharmacology · Mr. Shine Stephen",
       color: "#f59e0b",
     },
   ];
@@ -5851,9 +5851,9 @@ gsap.from(".g-test-reveal", {
     }, 2000);
   }
 
-  /* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  /* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€─
            3. 3D TILT (phone frame only, not wrapper)
-        â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+        â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€─ */
   var phoneScene = document.getElementById("pasPhoneScene");
   var phoneWrapper = document.getElementById("pasPhoneWrapper");
   var phoneFrame = document.getElementById("pasPhoneFrame");
@@ -5922,7 +5922,7 @@ gsap.from(".g-test-reveal", {
     });
   }
 
-  /*  3b. MOUSE EFFECTS: spotlight Â· rim light Â· scale lift */
+  /*  3b. MOUSE EFFECTS: spotlight · rim light · scale lift */
   (function () {
     if (!phoneScene || !phoneFrame || prefersReduced) return;
 
@@ -5988,7 +5988,7 @@ gsap.from(".g-test-reveal", {
         "rgba(167,139,250,0.2) 45%," +
         "transparent 70%)";
 
-      /* rim glow â€” directional */
+      /* rim glow — directional */
       var mag = Math.sqrt(cRimX * cRimX + cRimY * cRimY);
       var opa = Math.min(mag * 0.65, 0.75).toFixed(2);
       var ox = (cRimX * 10).toFixed(1);
@@ -6016,7 +6016,7 @@ gsap.from(".g-test-reveal", {
       else efxRaf = null;
     }
 
-    /* mousemove â€” update targets */
+    /* mousemove — update targets */
     phoneScene.addEventListener("mousemove", function (e) {
       var fr = phoneFrame.getBoundingClientRect();
       var nx = (e.clientX - fr.left) / fr.width;
@@ -6044,7 +6044,7 @@ gsap.from(".g-test-reveal", {
       if (!efxRaf) efxRaf = requestAnimationFrame(efxTick);
     });
 
-    /* mouseleave â€” hide effects, spring back */
+    /* mouseleave — hide effects, spring back */
     phoneScene.addEventListener("mouseleave", function () {
       isOver = false;
       spotlight.style.opacity = "0";
@@ -6069,7 +6069,7 @@ gsap.from(".g-test-reveal", {
     });
   })();
 
-  /* 4. FEATURE CARD â†’ SWITCH SCREEN */
+  /* 4. FEATURE CARD → SWITCH SCREEN */
   var featureCards = Array.prototype.slice.call(
     document.querySelectorAll(".pas-feature-card"),
   );
@@ -6088,7 +6088,7 @@ gsap.from(".g-test-reveal", {
     });
   });
 
-  /* 5. INTERSECTION OBSERVER â€” entrance + stats  */
+  /* 5. INTERSECTION OBSERVER — entrance + stats  */
   var statsAnimated = false;
 
   function animateStats() {
@@ -6183,9 +6183,9 @@ gsap.from(".g-test-reveal", {
   var pasSection = document.querySelector(".pas-section");
   if (pasSection) sectionObserver.observe(pasSection);
 
-  /* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  /* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€─
            6. BOOTSTRAP
-        â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+        â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€─ */
   function init() {
     if (!slides.length) return;
 
@@ -6255,6 +6255,15 @@ gsap.from(".g-test-reveal", {
 
     goTo(0);
     startTimer();
+
+    /* hook for the mobile auto-spotlight (hero-spotlight.js) */
+    window.__vfc = {
+      goTo: function (i) { goTo(i); startTimer(); },
+      hold: function (h) { isHovered = !!h; if (progressFill) progressFill.classList.toggle("vfc-paused", !!h); },
+      count: function () { return slides.length; },
+      current: function () { return current; },
+    };
+    document.dispatchEvent(new Event("vfc:ready"));
   }
 
   function goTo(idx) {
@@ -6274,7 +6283,7 @@ gsap.from(".g-test-reveal", {
   function resetProgress() {
     if (!progressFill) return;
     progressFill.classList.remove("vfc-animating", "vfc-paused");
-    void progressFill.offsetWidth; /* force reflow â€” restarts CSS animation */
+    void progressFill.offsetWidth; /* force reflow — restarts CSS animation */
     progressFill.classList.add("vfc-animating");
     if (isHovered) progressFill.classList.add("vfc-paused");
   }
@@ -6348,7 +6357,7 @@ gsap.from(".g-test-reveal", {
            SCROLL-LOCK ENGINE
            Wheel events are intercepted while the sticky section
            is in the viewport. ONLY the left (Eligibility) column
-           scrolls as a vertical carousel â€” the right column is a
+           scrolls as a vertical carousel — the right column is a
            static reference panel showing all cards at once.
 
            Page scroll resumes only when:
@@ -6361,7 +6370,7 @@ gsap.from(".g-test-reveal", {
 
     if (!scene || !leftPane) return;
 
-    /* Skip on touch/mobile â€” CSS resets the sticky layout there */
+    /* Skip on touch/mobile — CSS resets the sticky layout there */
     var mq = window.matchMedia("(max-width: 767px)");
     if (mq.matches) return;
     mq.addEventListener("change", function (e) {
@@ -6382,7 +6391,7 @@ gsap.from(".g-test-reveal", {
 
     function leftAtEdge(goingDown) {
       var max = leftPane.scrollHeight - leftPane.clientHeight;
-      if (max <= 1) return true; /* not scrollable â€” treat as done */
+      if (max <= 1) return true; /* not scrollable — treat as done */
       return goingDown
         ? leftPane.scrollTop >= max - 4
         : leftPane.scrollTop <= 4;

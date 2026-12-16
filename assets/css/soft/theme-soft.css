@@ -1,0 +1,7 @@
+/* Soft theme (preview for AIIMS NORCET): navy headings, slate text, warm yellow main CTAs */
+body { color: #3f4863; }
+.section-title, .snb-q, .fl-name, h2.section-title { color: #0e1633; }
+.course-cta-group .btn-liquid-cyan, .btn-form-submit, .prep2-cta, .snb-go {
+  background: linear-gradient(135deg, #ffd96a, #ffc93d) !important; background-image: linear-gradient(135deg, #ffd96a, #ffc93d) !important;
+  color: #0e1633 !important; border-color: transparent !important; box-shadow: 0 10px 24px rgba(255, 193, 61, .35) !important; }
+.course-cta-group .btn-liquid-cyan:hover, .btn-form-submit:hover, .prep2-cta:hover { box-shadow: 0 14px 30px rgba(255, 193, 61, .45) !important; }

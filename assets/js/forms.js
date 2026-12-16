@@ -1,70 +1,62 @@
-const SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbwDrDVG9ACZ8jZuTpKshpEZPeluG_iFiTXkzYmfMKwetD0ybh1sc4d7d6hFDGRyPnd-/exec";
-
-// Lead context sent with every form: page, ad source (UTM / gclid, kept for the visit) and device.
-(function () {
+// Website forms send leads to the "Eduooz Website Leads" Apps Script (eduoozwebsite@gmail.com),
+// which saves them to the department sheets and the matching NeoDove campaign.
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwDrDVG9ACZ8jZuTpKshpEZPeluG_iFiTXkzYmfMKwetD0ybh1sc4d7d6hFDGRyPnd-/exec";
+function stagingSend(url, opts) {
+  // Adds the page address and ad-click details, then sends the lead to the leads script.
   try {
-    var q = new URLSearchParams(location.search);
-    ["utm_source", "utm_medium", "utm_campaign", "gclid", "fbclid"].forEach(function (k) {
-      if (q.get(k)) sessionStorage.setItem("eduooz_" + k, q.get(k));
-    });
-    if (!sessionStorage.getItem("eduooz_landing")) sessionStorage.setItem("eduooz_landing", location.href);
+    var d = JSON.parse(opts.body);
+    if (!d.page) d.page = location.pathname;
+    var t = window.eduoozTrack ? window.eduoozTrack() : {};
+    Object.keys(t).forEach(function (k) { if (!d[k]) d[k] = t[k]; });
+    opts.body = JSON.stringify(d);
   } catch (e) {}
-})();
-function leadContext() {
-  var c = { page: location.href, device: /Mobi|Android|iPhone/i.test(navigator.userAgent) ? "Mobile" : "Desktop" };
-  try {
-    ["utm_source", "utm_medium", "utm_campaign", "gclid", "fbclid", "landing"].forEach(function (k) {
-      var v = sessionStorage.getItem("eduooz_" + k);
-      if (v) c[k] = v;
-    });
-    if (!c.utm_source && c.gclid) c.utm_source = "google-ads";
-    if (!c.utm_source && document.referrer && document.referrer.indexOf(location.host) < 0) c.utm_source = new URL(document.referrer).hostname;
-  } catch (e) {}
-  return c;
-}
-
-// Google Ads conversion: "Submit lead form" (AW-11349023827).
-// Fired once, only after a form has been sent successfully.
-function reportLeadConversion() {
-  if (typeof gtag !== "function") return;
-  gtag("event", "conversion", {
-    send_to: "AW-11349023827/uQHSCO77nfAcENO40aMq",
-    value: 1.0,
-    currency: "INR"
+  return fetch(url, opts).then(function (r) {
+    try { if (window.eduoozConversion) window.eduoozConversion(JSON.parse(opts.body)); } catch (e) {}
+    return r;
   });
 }
 
 
-// CONTACT FORM
+// CONTACT FORM (contact.html). Sends formType "contact" plus the course the visitor picked, so the
+// leads script can route it to the Nursing, Pharmacy or MLT campaign (empty = General).
 const contactForm =
   document.getElementById("contactForm");
 
 if (contactForm) {
+  const status = document.getElementById("contactStatus");
+  const say = function (msg, ok) {
+    if (status) { status.textContent = msg; status.className = "ct-status " + (ok ? "ok" : "bad"); }
+    else if (msg) { alert(msg); }
+  };
+  contactForm.addEventListener("input", function (e) { e.target.classList.remove("ct-err"); });
   contactForm.addEventListener("submit", async function (e) {
     e.preventDefault();
+    const el = contactForm.elements;
+    const missing = ["name", "phone", "email", "state", "message"].filter(function (k) { return el[k] && !el[k].value.trim(); });
+    missing.forEach(function (k) { el[k].classList.add("ct-err"); });
+    if (missing.length) { say("Please fill in the fields marked *.", false); el[missing[0]].focus(); return; }
+    if (el["phone"].value.replace(/\D/g, "").length < 10) { el["phone"].classList.add("ct-err"); say("Please enter a 10-digit phone number.", false); el["phone"].focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el["email"].value.trim())) { el["email"].classList.add("ct-err"); say("Please check the email address.", false); el["email"].focus(); return; }
 
-    const button =
-      contactForm.querySelector('button[type="submit"]');
-
-    const originalText = button.textContent;
-
+    const button = contactForm.querySelector('button[type="submit"]');
+    const originalHTML = button.innerHTML;
     button.disabled = true;
     button.textContent = "Sending...";
 
     const data = {
       formType: "contact",
-      name: contactForm.elements["name"].value.trim(),
-      email: contactForm.elements["email"].value.trim(),
-      phone: contactForm.elements["phone"].value.trim(),
-      state:contactForm.elements["state"].value.trim(),
-      subject: contactForm.elements["subject"].value.trim(),
-      message: contactForm.elements["message"].value.trim()
+      name: el["name"].value.trim(),
+      email: el["email"].value.trim(),
+      phone: el["phone"].value.trim(),
+      state: el["state"].value.trim(),
+      department: el["department"] ? el["department"].value : "",
+      subject: el["subject"] ? el["subject"].value.trim() : "",
+      message: el["message"].value.trim(),
+      page: location.pathname
     };
-    Object.assign(data, leadContext());
 
     try {
-      await fetch(SCRIPT_URL, {
+      await stagingSend(SCRIPT_URL, {
         method: "POST",
         mode: "no-cors",
         headers: {
@@ -72,24 +64,19 @@ if (contactForm) {
         },
         body: JSON.stringify(data)
       });
-
-      reportLeadConversion();
-      alert("Message sent successfully!");
+      say("Thank you! Your message has reached the Eduooz team. We will call you back soon.", true);
       contactForm.reset();
-
     } catch (error) {
       console.error(error);
-      alert("Something went wrong. Please try again.");
-
+      say("Something went wrong. Please call or WhatsApp +91 81118 50054.", false);
     } finally {
       button.disabled = false;
-      button.textContent = originalText;
+      button.innerHTML = originalHTML;
     }
   });
 }
 
 
-// ALL LEAD / ENQUIRY FORMS
 // Delegated on document (not a one-time querySelectorAll) because the
 // enquiry popup form is injected later via fetch by components.js, after
 // this script has already run.
@@ -120,10 +107,9 @@ document.addEventListener("submit", async function (e) {
   ["source", "paperTitle", "paperYear"].forEach(function (key) {
     if (form.elements[key]) data[key] = form.elements[key].value;
   });
-  Object.assign(data, leadContext());
 
   try {
-    await fetch(SCRIPT_URL, {
+    await stagingSend(SCRIPT_URL, {
       method: "POST",
       mode: "no-cors",
       headers: {
@@ -132,8 +118,7 @@ document.addEventListener("submit", async function (e) {
       body: JSON.stringify(data)
     });
 
-    reportLeadConversion();
-    alert("Enquiry submitted successfully!");
+    alert("Thank you! Our team will contact you soon. Your free demo class will reach you on WhatsApp.");
     form.reset();
     // Any successful lead-form submission (syllabus gate, question-paper
     // gate, mock-test gate, or the plain enquiry section form) counts as

@@ -1,0 +1,1560 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+7:I[97367,["$2"],"OutletBoundary"]
+8:"$Sreact.suspense"
+a:"ViewportBoundary"
+b:I[97367,["$2"],"$a"]
+d:"MetadataBoundary"
+e:I[97367,["$2"],"$d"]
+10:I[68027,["$2"],"default",1]
+5:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lb",null,{"children":"$Lc"}],["$","$Le",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$8",null,{"name":"Next.Metadata","children":"$Lf"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$10",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"xUK1yuMTE8sQv2Sk1UPGU"}
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1b:I[27201,["$2"],"IconMark"]
+:HL["https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap","style"]
+:HL["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap","style"]
+:HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css","style"]
+:HL["/assets/css/global-heading-system.css","style"]
+:HL["/assets/css/faq-enquiry.css","style"]
+:HL["/assets/css/index.css","style"]
+:HL["/assets/css/header-footer.css","style"]
+11:Ta5f,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are the fees for Eduooz courses?","acceptedAnswer":{"@type":"Answer","text":"Fees depend on the course and batch, such as Staff Nurse, NORCET or RRB. Call or WhatsApp +91 81118 50054 for the current fee and any offer."}},{"@type":"Question","name":"Do you offer RRB Nursing Superintendent coaching, and can I join online?","acceptedAnswer":{"@type":"Answer","text":"Yes. We have a dedicated RRB Nursing Superintendent course with live classes, recorded sessions, syllabus coverage and mock tests, all through our app."}},{"@type":"Question","name":"Do you have RRB Pharmacist and RRB Lab Technician coaching?","acceptedAnswer":{"@type":"Answer","text":"Yes, both are separate courses. They cover the full syllabus, practice questions and mock exams, taught live and available as recordings."}},{"@type":"Question","name":"Which Kerala exams for nurses do you train for?","acceptedAnswer":{"@type":"Answer","text":"Kerala DHS and DME Staff Nurse, IMS, Homeo, LSGD, Nursing Tutor, Treatment Organiser and more. Each one has its own batch."}},{"@type":"Question","name":"Do you offer JPHN (Junior Public Health Nurse) coaching?","acceptedAnswer":{"@type":"Answer","text":"Yes. We have separate JPHN courses for the DHS and DME exams."}},{"@type":"Question","name":"Do you coach for NORCET and other central government nursing exams?","acceptedAnswer":{"@type":"Answer","text":"Yes: AIIMS NORCET, ESIC, JIPMER, DSSSB, MNS, RRB, PGIMER, SSC Staff Nurse and others. Students from Kerala can join online."}},{"@type":"Question","name":"Do you train for Drug Inspector and other pharmacist exams?","acceptedAnswer":{"@type":"Answer","text":"Yes. We cover Kerala PSC Drug Inspector and Drug Analyst, UPSC Drug Inspector, DHS/DME Pharmacist, LSGD, AIIMS CRE and GPAT."}},{"@type":"Question","name":"Do you prepare students for GCC exams like DHA, HAAD and Prometric?","acceptedAnswer":{"@type":"Answer","text":"Yes. Nursing: DHA, HAAD, Saudi, Qatar, Kuwait, Oman and Sharjah. Pharmacy: DHA, HAAD, MOH, Qatar, Saudi and Bahrain."}},{"@type":"Question","name":"Where is Eduooz, and can I study from home?","acceptedAnswer":{"@type":"Answer","text":"We are at Chakkai, Thiruvananthapuram 695024. You can also study fully online through the Eduooz app, with live classes and recordings. If you miss a live class, the recording is on your dashboard."}},{"@type":"Question","name":"Are Eduooz's reviews genuine?","acceptedAnswer":{"@type":"Answer","text":"Yes. Eduooz has a 4.8 rating on Google with over 780 reviews, and you can read all of them on our Google listing."}}]}6:[[["$","link","https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap",{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap","precedence":"default"}],["$","link","https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap",{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap","precedence":"default"}],["$","link","https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",{"rel":"stylesheet","href":"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css","precedence":"default"}],["$","link","/assets/css/global-heading-system.css",{"rel":"stylesheet","href":"/assets/css/global-heading-system.css","precedence":"default"}],["$","link","/assets/css/faq-enquiry.css",{"rel":"stylesheet","href":"/assets/css/faq-enquiry.css","precedence":"default"}],["$","link","/assets/css/index.css",{"rel":"stylesheet","href":"/assets/css/index.css","precedence":"default"}],["$","link","/assets/css/header-footer.css",{"rel":"stylesheet","href":"/assets/css/header-footer.css","precedence":"default"}]],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"@media (min-width: 1024px) {\n        .achievers-spotlight-section {\n          padding-left: 10px !important;\n          padding-right: 10px !important;\n        }\n\n        .achievers-spotlight-section .achiever-slider-container {\n          max-width: none !important;\n          width: 100% !important;\n          box-sizing: border-box !important;\n          margin: 0 auto !important;\n        }\n      }\n    "}}],[["$","script","https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js",{"src":"https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js","defer":true}],["$","script","https://unpkg.com/three@0.160.0/build/three.min.js",{"src":"https://unpkg.com/three@0.160.0/build/three.min.js","defer":true}],["$","script","https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js",{"src":"https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js","defer":true}]],[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"@id\":\"https://eduooz.com/#localbusiness\",\"name\":\"Eduooz International Academy\",\"url\":\"https://eduooz.com/\",\"description\":\"Nursing, Pharmacy and Lab Technician exam coaching institute in Kerala.\",\"telephone\":\"+91-8111850054\",\"hasMap\":\"https://www.google.com/maps?cid=15114455133583813309\",\"sameAs\":[\"https://www.google.com/maps?cid=15114455133583813309\"],\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"2nd Floor, Terminal Plaza, Bypass Road, Chakkai\",\"addressLocality\":\"Thiruvananthapuram\",\"addressRegion\":\"Kerala\",\"postalCode\":\"695024\",\"addressCountry\":\"IN\"}}"}}],["$","script","1",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Eduooz International Academy\",\"url\":\"https://eduooz.com/\"}"}}],["$","script","2",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$11"}}]],"$L12",false,"$L13",["$L14","$L15","$L16","$L17","$L18","$L19","$L1a"]]
+9:null
+f:[["$","title","0",{"children":"Best Nursing, Pharmacy & Lab Coaching | Eduooz Kerala"}],["$","meta","1",{"name":"description","content":"Kerala's trusted coaching academy for Nursing, Pharmacy & Lab Technician exams. Learn with live classes, mock tests, expert mentorship and free demo classes."}],["$","link","2",{"rel":"canonical","href":"https://eduooz.com/"}],["$","link","3",{"rel":"icon","href":"https://eduooz.com/assets/images/favicon.ico"}],["$","$L1b","4",{}]]
+1c:T15893,
+    <!-- Google Tag Manager (noscript) -->
+    
+    <!-- End Google Tag Manager (noscript) -->
+
+    <div class="site-wrapper">
+      <div id="header-container"></div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <div class="hero-wrapper">
+      <div class="hero-grid-architecture">
+        <div class="grid-plane"></div>
+        <div class="grid-glow-points"></div>
+        <div class="hero-rings" aria-hidden="true"><span class="hr-ring hr-r1"></span><span class="hr-ring hr-r2"></span><span class="hr-ring hr-r3"></span><span class="hr-ring hr-r4"></span><span class="hr-ring hr-r5"></span><span class="hr-ring hr-r6"></span><span class="hr-ring hr-r7"></span></div>
+        <div class="traveling-lines">
+          <div
+            class="t-line t-line-h"
+            style="top: 20%; --c: var(--brand-cyan); animation-duration: 7s"
+          ></div>
+          <div
+            class="t-line t-line-h"
+            style="
+              top: 45%;
+              --c: var(--brand-purple);
+              animation-duration: 9s;
+              animation-delay: 2s;
+            "
+          ></div>
+          <div
+            class="t-line t-line-h"
+            style="
+              top: 75%;
+              --c: var(--brand-magenta);
+              animation-duration: 6s;
+              animation-delay: 4s;
+            "
+          ></div>
+
+          <div
+            class="t-line t-line-v"
+            style="left: 15%; --c: var(--brand-purple); animation-duration: 8s"
+          ></div>
+          <div
+            class="t-line t-line-v"
+            style="
+              left: 45%;
+              --c: var(--brand-cyan);
+              animation-duration: 10s;
+              animation-delay: 3s;
+            "
+          ></div>
+          <div
+            class="t-line t-line-v"
+            style="
+              left: 80%;
+              --c: var(--brand-magenta);
+              animation-duration: 7s;
+              animation-delay: 1s;
+            "
+          ></div>
+        </div>
+      </div>
+
+      <div class="hero-blur-overlay"></div>
+
+      <section
+        class="container hero-premium position-relative"
+        style="z-index: 5"
+      >
+        <!-- <div class="position-relative"> -->
+        <div class="row align-items-center mt-5">
+          <!-- Left Hemisphere: Core Hero Text -->
+          <div class="col-md-6 col-lg-7">
+            <div class="hero-text-zone">
+              <div class="glass-pill g-reveal">
+                <div class="glowing-dot"></div>
+                <span>Rank 1 Coaching Ecosystem</span>
+              </div>
+
+              <h1 class="hero-title g-reveal">
+                Nursing, Pharmacy &amp; Lab Technician Coaching
+                <span class="text-gradient-fluid">in Kerala.</span>
+              </h1>
+
+              <p class="hero-subtitle g-reveal">India's most advanced coaching platform for Nurses, Pharmacists, and Lab Technicians. Secure your future in Central, State, or International healthcare.</p>
+
+              <div class="cta-cluster g-reveal">
+                <a href="contact.html" class="btn-liquid-primary">Contact Us</a>
+                <a href="#media" class="btn-glass-outline">Watch Demo
+                  <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left: 5px; font-size: 0.85em"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Hemisphere: Dynamic Smartphone Interface -->
+          <div class="col-md-6 col-lg-5">
+            <div class="hero-visual-zone" style="flex-direction: column">
+              <img
+                src="assets/images/mockup.webp"
+                alt="Eduooz App"
+                class="hero-mockup-img"
+                width="1024"
+                height="1536"
+                fetchpriority="high"
+              />
+
+              <p
+                class="download-label"
+                style="
+                  font-size: 0.85rem;
+                  color: rgba(255, 255, 255, 0.6);
+                  margin-top: -1rem;
+                  margin-bottom: 12px;
+                  font-weight: 500;
+                  letter-spacing: 0.5px;
+                  z-index: 30;
+                  opacity: 0;
+                  transform: translateY(20px);
+                "
+              >
+                Download the App
+              </p>
+              <div class="app-download-buttons">
+                <a
+                  href="#"
+                  class="store-badge-btn"
+                  aria-disabled="true"
+                  tabindex="-1"
+                  title="iOS app coming soon"
+                  style="opacity: 0.5; pointer-events: none"
+                >
+                  <i class="fa-brands fa-apple store-badge-icon"></i>
+                  <span class="store-badge-text">
+                    <span class="store-badge-brand">App Store</span>
+                  </span>
+                </a>
+                <a
+                  href="https://clpdiy.page.link/vedH"
+                  target="_blank"
+                  rel="noopener"
+                  class="store-badge-btn"
+                >
+                  <i class="fa-brands fa-google-play store-badge-icon"></i>
+                  <span class="store-badge-text">
+                    <span class="store-badge-brand">Google Play</span>
+                  </span>
+                </a>
+              </div>
+
+              <div class="orbit-container" id="master-orbit">
+                <!-- <div class="orbit-ring-path"></div> -->
+
+                <a
+                  href="courses/nursing.html"
+                  class="orbit-node"
+                  id="node-nursing"
+                >
+                  <div class="node-icon">
+                    <i class="fa-solid fa-stethoscope"></i>
+                  </div>
+                  <span class="node-label">Nursing</span>
+                </a>
+
+                <a
+                  href="courses/pharmacy.html"
+                  class="orbit-node"
+                  id="node-pharma"
+                >
+                  <div class="node-icon">
+                    <i class="fa-solid fa-capsules"></i>
+                  </div>
+                  <span class="node-label">Pharmacist</span>
+                </a>
+
+                <a href="courses/mlt.html" class="orbit-node" id="node-lab">
+                  <div class="node-icon">
+                    <i class="fa-solid fa-microscope"></i>
+                  </div>
+                  <span class="node-label">Lab Tech</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- </div> -->
+      </section>
+    </div>
+
+    <!-- Background COLOR MESH -->
+    <!-- <div class="color-mesh">
+        <div class="blob purple-blob"></div>
+        <div class="blob cyan-blob"></div>
+        <div class="blob magenta-blob"></div>
+    </div> -->
+
+    <!-- COUNTER SECTION -->
+    <section class="theme-blend-zone">
+      <div class="trust-glass-panel">
+        <div class="panel-sweep"></div>
+        <div class="stat-block">
+          <!-- <div class="stat-icon-wrap"><i class="fa-solid fa-graduation-cap text-cyan"></i></div> -->
+          <h3 class="stat-number">
+            <span class="counter" data-target="15000">0</span>+
+          </h3>
+          <p class="stat-label">Students Trained</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block">
+          <!-- <div class="stat-icon-wrap"><i class="fa-solid fa-trophy text-purple"></i></div> -->
+          <h3 class="stat-number">
+            <span class="counter" data-target="2000">0</span>+
+          </h3>
+          <p class="stat-label">Rank Holders</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block">
+          <!-- <div class="stat-icon-wrap"><i class="fa-solid fa-chalkboard-user text-magenta"></i></div> -->
+          <h3 class="stat-number">
+            <span class="counter" data-target="50">0</span>+
+          </h3>
+          <p class="stat-label">Expert Faculty</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block">
+          <!-- <div class="stat-icon-wrap"><i class="fa-solid fa-chart-line text-cyan"></i></div> -->
+          <h3 class="stat-number">
+            <span class="counter" data-target="95">0</span>%
+          </h3>
+          <p class="stat-label">Success Rate</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS SHOWCASE: crystal-glass zoom stats with floating rank-holder photo bubbles.
+         To use real photos, put image paths in the .cs-bimg src attributes (remove hidden). -->
+    <section class="crystal-stage" id="achievers" aria-label="Eduooz results">
+      <div class="cs-glow cs-glow-1"></div>
+      <div class="cs-glow cs-glow-2"></div>
+      <div class="cs-bubbles"><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span><span class="cs-bubble"><img class="cs-bimg" src="" alt="" hidden /><i class="fa-solid fa-user"></i></span></div>
+      <div class="cs-steps">
+        <div class="cs-step"><div class="cs-num">17+</div><div class="cs-label">First Ranks</div><div class="cs-sub">In just the last 2 years</div></div>
+        <div class="cs-step"><div class="cs-num">2000+</div><div class="cs-label">Rank Holders</div><div class="cs-sub">Trained at Eduooz International Academy</div></div>
+        <div class="cs-step"><div class="cs-num">500+</div><div class="cs-label">GCC Winners</div><div class="cs-sub">Nursing, Pharmacy &amp; MLT</div></div>
+      </div>
+    </section>
+
+    <!-- COURSES SECTION -->
+    <section class="stack-courses-section" id="courses">
+      <div class="text-center">
+        <div class="section-label">
+          <span class="label-dot"></span> Elite Pathways
+        </div>
+        <h2 class="section-title">
+          Master Your <span class="text-gradient">Discipline.</span>
+        </h2>
+      </div>
+
+      <div class="stack-cards-wrapper">
+        <div class="card-sticky-wrapper">
+          <div class="card-glass-panel">
+            <div class="panel-left">
+              <div class="course-circle"><img src="/assets/images/Nursing Coaching.png" alt="Nursing" loading="lazy" decoding="async" /></div>
+              <span class="bg-watermark">01</span>
+              <div class="course-title-wrap">
+                <div class="course-badge">
+                  <i class="fa-solid fa-user-nurse"></i>
+                </div>
+                <h3>Nursing Coaching</h3>
+              </div>
+              <div class="course-chips" data-category="nursing"><a class="course-chip" href="courses/nursing/central/aiims-norcet.html">AIIMS NORCET</a><a class="course-chip" href="courses/nursing/central/dsssb-nursing-officer.html">DSSSB Nursing Officer</a><a class="course-chip" href="courses/nursing/central/esic-nursing-officer.html">ESIC Nursing Officer</a><a class="course-chip" href="courses/nursing/central/jipmer-nursing-officer.html">JIPMER Nursing Officer</a><a class="course-chip" href="courses/nursing/central/military-nursing-service-mns.html">Military Nursing (MNS)</a><a class="course-chip" href="courses/nursing/central/nvs-school-nurse.html">NVS School Nurse</a><a class="course-chip chip-extra" href="courses/nursing/central/pgimer-nursing.html">PGIMER</a><a class="course-chip chip-extra" href="courses/nursing/central/rcc-nursing.html">RCC</a><a class="course-chip chip-extra" href="courses/nursing/central/rml-nursing.html">RML</a><a class="course-chip chip-extra" href="courses/nursing/central/rrb-nursing-superintendent.html">RRB Nursing Superintendent</a><a class="course-chip chip-extra" href="courses/nursing/central/sgpgims-nursing.html">SGPGIMS</a><a class="course-chip chip-extra" href="courses/nursing/central/sree-chitra-nursing.html">Sree Chitra</a><a class="course-chip chip-extra" href="courses/nursing/central/ssc-staff-nurse.html">SSC Staff Nurse</a><a class="course-chip chip-extra" href="courses/nursing/kerala/apn.html">APN</a><a class="course-chip chip-extra" href="courses/nursing/kerala/dhs-nursing.html">DHS Nursing</a><a class="course-chip chip-extra" href="courses/nursing/kerala/dme-nursing.html">DME Nursing</a><a class="course-chip chip-extra" href="courses/nursing/kerala/homeo-nursing.html">Homeo</a><a class="course-chip chip-extra" href="courses/nursing/kerala/ims-staff-nurse.html">IMS Staff Nurse</a><a class="course-chip chip-extra" href="courses/nursing/kerala/jphn-dhs.html">JPHN DHS</a><a class="course-chip chip-extra" href="courses/nursing/kerala/jphn-dme.html">JPHN DME</a><a class="course-chip chip-extra" href="courses/nursing/kerala/lsgd-nursing.html">LSGD</a><a class="course-chip chip-extra" href="courses/nursing/kerala/msc-nursing-entrance.html">MSc Nursing Entrance</a><a class="course-chip chip-extra" href="courses/nursing/kerala/nursing-tutor.html">Nursing Tutor</a><a class="course-chip chip-extra" href="courses/nursing/kerala/treatment-organiser.html">Treatment Organiser</a><a class="course-chip chip-extra" href="courses/nursing/gcc/dha-nursing-prometric.html">DHA Nursing (Dubai)</a><a class="course-chip chip-extra" href="courses/nursing/gcc/haad-nursing-pearson-vue.html">HAAD Nursing (Abu Dhabi)</a><a class="course-chip chip-extra" href="courses/nursing/gcc/kuwait-nursing-prometric.html">Kuwait Nursing</a><a class="course-chip chip-extra" href="courses/nursing/gcc/oman-nursing-pearson-vue.html">Oman (OMSB) Nursing</a><a class="course-chip chip-extra" href="courses/nursing/gcc/qatar-nursing-prometric.html">Qatar Nursing</a><a class="course-chip chip-extra" href="courses/nursing/gcc/saudi-nursing-prometric.html">Saudi Nursing</a><a class="course-chip chip-extra" href="courses/nursing/gcc/sharjah-nursing-prometric.html">Sharjah Nursing</a><button type="button" class="course-chip chip-toggle" data-more="+25 more">+25 more</button></div>
+              <p class="course-desc">
+                Complete syllabus coverage, daily mock exams, and personalized mentorship designed to secure central and state government nursing roles. Learn directly from top rank holders.
+              </p>
+
+              <div class="course-features">
+                <span><i class="fa-solid fa-circle-check"></i> 500+ Hours Live Classes</span>
+                <span><i class="fa-solid fa-circle-check"></i> 50+ Mock Exams</span>
+              </div>
+
+              <a
+                href="courses/nursing.html"
+                class="btn-course-luxury btn-liquid-purple"
+                >Learn More
+                <i class="fa-solid fa-arrow-right" style="margin-left: 8px"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-sticky-wrapper mt-neg-50">
+          <div class="card-glass-panel">
+            <div class="panel-left">
+              <div class="course-circle"><img src="./assets/images/Pharmacist Coaching.webp" alt="Pharmacist" loading="lazy" decoding="async" /></div>
+              <span class="bg-watermark">02</span>
+              <div class="course-title-wrap">
+                <div class="course-badge">
+                  <i class="fa-solid fa-pills"></i>
+                </div>
+                <h3>Pharmacist Coaching</h3>
+              </div>
+              <div class="course-chips" data-category="pharmacy"><a class="course-chip" href="courses/pharmacy/kerala/app-pharmacist.html">APP</a><a class="course-chip" href="courses/pharmacy/kerala/dhs-dme-pharmacist.html">DHS / DME Pharmacist</a><a class="course-chip" href="courses/pharmacy/kerala/drug-analyst.html">Drug Analyst</a><a class="course-chip" href="courses/pharmacy/kerala/drug-inspector.html">Drug Inspector</a><a class="course-chip" href="courses/pharmacy/kerala/guruvayoor-devaswom-pharmacist.html">Guruvayoor Devaswom</a><a class="course-chip" href="courses/pharmacy/kerala/lsgd-pharmacist.html">LSGD Pharmacist</a><a class="course-chip chip-extra" href="courses/pharmacy/kerala/oil-palm-pharmacist.html">Oil Palm Pharmacist</a><a class="course-chip chip-extra" href="courses/pharmacy/central/aiims-cre-pharmacist.html">AIIMS CRE</a><a class="course-chip chip-extra" href="courses/pharmacy/central/gpat.html">GPAT</a><a class="course-chip chip-extra" href="courses/pharmacy/central/rrb-pharmacist.html">RRB Pharmacist</a><a class="course-chip chip-extra" href="courses/pharmacy/central/upsc-drug-inspector.html">UPSC Drug Inspector</a><a class="course-chip chip-extra" href="courses/pharmacy/central/vssc-pharmacist.html">VSSC Pharmacist</a><a class="course-chip chip-extra" href="courses/pharmacy/gcc/bahrain-pharmacy-prometric.html">Bahrain Pharmacy</a><a class="course-chip chip-extra" href="courses/pharmacy/gcc/dha-pharmacy-prometric.html">DHA Pharmacy (Dubai)</a><a class="course-chip chip-extra" href="courses/pharmacy/gcc/moh-pharmacy-prometric.html">MOH Pharmacy</a><a class="course-chip chip-extra" href="courses/pharmacy/gcc/qatar-pharmacy-prometric.html">Qatar Pharmacy</a><a class="course-chip chip-extra" href="courses/pharmacy/gcc/haad-pharmacy-pearson-vue.html">HAAD Pharmacy (Abu Dhabi)</a><a class="course-chip chip-extra" href="courses/pharmacy/gcc/oman-pharmacy-pearson-vue.html">Oman Pharmacy</a><a class="course-chip chip-extra" href="courses/pharmacy/gcc/saudi-pharmacy-pearson-vue.html">Saudi Pharmacy</a><button type="button" class="course-chip chip-toggle" data-more="+13 more">+13 more</button></div>
+              <p class="course-desc">
+                Advanced strategies and comprehensive study materials tailored specifically for competitive pharmacist examinations. Achieve mastery over high-yield topics.
+              </p>
+
+              <div class="course-features">
+                <span><i class="fa-solid fa-circle-check"></i> Advanced Study Material</span>
+                <span><i class="fa-solid fa-circle-check"></i> Rank-focused Strategy</span>
+              </div>
+
+              <a
+                href="courses/pharmacy.html"
+                class="btn-course-luxury btn-liquid-purple"
+                >Learn More
+                <i class="fa-solid fa-arrow-right" style="margin-left: 8px"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-sticky-wrapper mt-neg-50">
+          <div class="card-glass-panel">
+            <div class="panel-left">
+              <div class="course-circle"><img src="/assets/images/Lab Technician Coaching.png" alt="Lab Technician" loading="lazy" decoding="async" /></div>
+              <span class="bg-watermark">03</span>
+              <div class="course-title-wrap">
+                <div class="course-badge">
+                  <i class="fa-solid fa-microscope"></i>
+                </div>
+                <h3>Lab Technician</h3>
+              </div>
+              <div class="course-chips" data-category="mlt"><a class="course-chip" href="courses/mlt/kerala/dhs-lab-technician.html">DHS Lab Technician</a><a class="course-chip" href="courses/mlt/kerala/ims-homeo-lab-technician.html">IMS Homeo</a><a class="course-chip" href="courses/mlt/kerala/ims-ayurveda-lab-technician.html">IMS Ayurveda</a><a class="course-chip" href="courses/mlt/kerala/ims-oilpalm-lab-technician.html">IMS Oil Palm</a><a class="course-chip" href="courses/mlt/kerala/jla-lab-technician.html">JLA</a><a class="course-chip" href="courses/mlt/central/cre-lab-technician.html">CRE</a><a class="course-chip chip-extra" href="courses/mlt/central/rrb-lab-technician.html">RRB Lab Technician</a><button type="button" class="course-chip chip-toggle" data-more="+1 more">+1 more</button></div>
+              <p class="course-desc">
+                Expert-led practical theory sessions and rigorous testing formats designed to give you the competitive edge in precision-focused healthcare roles.
+              </p>
+
+              <div class="course-features">
+                <span><i class="fa-solid fa-circle-check"></i> Practical Theory Integration</span>
+                <span><i class="fa-solid fa-circle-check"></i> 1-on-1 Mentorship</span>
+              </div>
+
+              <a
+                href="courses/mlt.html"
+                class="btn-course-luxury btn-liquid-purple"
+                >Learn More
+                <i class="fa-solid fa-arrow-right" style="margin-left: 8px"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Scrolling Marquee -->
+    <div class="about-marquee-strip">
+      <div class="marquee-track">
+        <span>EXCELLENCE</span><span class="marquee-dot">?</span>
+        <span>PRECISION COACHING</span><span class="marquee-dot">?</span>
+        <span>RANK 1 RESULTS</span><span class="marquee-dot">?</span>
+        <span>GLOBAL HEALTHCARE</span><span class="marquee-dot">?</span>
+        <span>NURSING</span><span class="marquee-dot">?</span>
+        <span>PHARMACIST</span><span class="marquee-dot">?</span>
+        <span>LAB TECHNICIAN</span><span class="marquee-dot">?</span>
+        <span>EXCELLENCE</span><span class="marquee-dot">?</span>
+        <span>PRECISION COACHING</span><span class="marquee-dot">?</span>
+        <span>RANK 1 RESULTS</span><span class="marquee-dot">?</span>
+        <span>GLOBAL HEALTHCARE</span><span class="marquee-dot">?</span>
+        <span>NURSING</span><span class="marquee-dot">?</span>
+        <span>PHARMACIST</span><span class="marquee-dot">?</span>
+        <span>LAB TECHNICIAN</span><span class="marquee-dot">?</span>
+      </div>
+    </div>
+
+    <!-- STUDENT SUCCESS STORIES -->
+    <!--
+      HOW TO ADD A VIDEO: on any card below, add one of these attributes:
+        data-src="assets/videos/priya.mp4"   (a portrait MP4 file, under 25 MB)
+        data-yt="YOUTUBE_VIDEO_ID"           (a YouTube Short or video id)
+      Optional: data-poster="assets/images/priya-cover.webp", and change
+      data-name / data-role and the caption text. Copy a whole <article> to add more.
+    -->
+    <section class="ss-section" id="stories">
+      <div class="ss-head text-center">
+        <div class="section-label">
+          <span class="label-dot"></span> Student Success Stories &amp; Feedback
+        </div>
+        <h2 class="section-title">
+          Real Students. Real <span class="text-gradient">Results.</span>
+        </h2>
+        <p class="ss-intro">
+          Hear from Eduooz students who cracked Kerala PSC, NORCET, DHA and
+          Prometric exams. Real nursing, pharmacy and lab technician success
+          stories from Kerala's trusted coaching academy.
+        </p>
+      </div>
+
+      <div class="ss-wrap">
+        <button class="ss-nav ss-prev" type="button" aria-label="Previous stories">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="ss-scroller" id="ssScroller" tabindex="0" aria-label="Student success story videos">
+          <div class="ss-track">
+
+            <article class="ss-card" data-name="Adithya Satheesh" data-role="DHA Winner" data-yt="CEOVYwhiHq0" data-poster="https://img.youtube.com/vi/CEOVYwhiHq0/hqdefault.jpg">
+              <div class="ss-phone">
+                <div class="ss-screen" role="button" tabindex="0" aria-label="Play Adithya Satheesh">
+                  <div class="ss-media"></div>
+                  <button class="ss-play" type="button" tabindex="-1" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"/></svg>
+                  </button>
+                  <div class="ss-caption">
+                    <strong>Adithya Satheesh</strong>
+                    <span>DHA Winner</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="ss-card" data-name="Student Story" data-role="RRB Nursing Exam" data-yt="iRqy_sV9nd0" data-poster="https://img.youtube.com/vi/iRqy_sV9nd0/hqdefault.jpg">
+              <div class="ss-phone">
+                <div class="ss-screen" role="button" tabindex="0" aria-label="Play Student Story">
+                  <div class="ss-media"></div>
+                  <button class="ss-play" type="button" tabindex="-1" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"/></svg>
+                  </button>
+                  <div class="ss-caption">
+                    <strong>Student Story</strong>
+                    <span>RRB Nursing Exam</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="ss-card" data-name="Student Story " data-role="APN" data-yt="M7p78aB8UuM" data-poster="https://img.youtube.com/vi/M7p78aB8UuM/hqdefault.jpg">
+              <div class="ss-phone">
+                <div class="ss-screen" role="button" tabindex="0" aria-label="Play Student Story ">
+                  <div class="ss-media"></div>
+                  <button class="ss-play" type="button" tabindex="-1" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"/></svg>
+                  </button>
+                  <div class="ss-caption">
+                    <strong>Student Story </strong>
+                    <span>APN</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="ss-card" data-name="Sabitha" data-role="Oman Pearson vue" data-yt="K2HgJj0ejao" data-poster="https://img.youtube.com/vi/K2HgJj0ejao/hqdefault.jpg">
+              <div class="ss-phone">
+                <div class="ss-screen" role="button" tabindex="0" aria-label="Play Sabitha">
+                  <div class="ss-media"></div>
+                  <button class="ss-play" type="button" tabindex="-1" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"/></svg>
+                  </button>
+                  <div class="ss-caption">
+                    <strong>Sabitha</strong>
+                    <span>Oman Pearson vue</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="ss-card" data-name="Irin" data-role="GCC Exam" data-yt="q_BhE7x4KMU" data-poster="https://img.youtube.com/vi/q_BhE7x4KMU/hqdefault.jpg">
+              <div class="ss-phone">
+                <div class="ss-screen" role="button" tabindex="0" aria-label="Play Irin">
+                  <div class="ss-media"></div>
+                  <button class="ss-play" type="button" tabindex="-1" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"/></svg>
+                  </button>
+                  <div class="ss-caption">
+                    <strong>Irin</strong>
+                    <span>GCC Exam</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="ss-card" data-name="Namitha" data-role="GCC Exam" data-yt="ANdwCOri7M8" data-poster="https://img.youtube.com/vi/ANdwCOri7M8/hqdefault.jpg">
+              <div class="ss-phone">
+                <div class="ss-screen" role="button" tabindex="0" aria-label="Play Namitha">
+                  <div class="ss-media"></div>
+                  <button class="ss-play" type="button" tabindex="-1" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"/></svg>
+                  </button>
+                  <div class="ss-caption">
+                    <strong>Namitha</strong>
+                    <span>GCC Exam</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="ss-card" data-name="Shifana NS" data-role="GCC Exam" data-yt="qeS2fyPktf4" data-poster="https://img.youtube.com/vi/qeS2fyPktf4/hqdefault.jpg">
+              <div class="ss-phone">
+                <div class="ss-screen" role="button" tabindex="0" aria-label="Play Shifana NS">
+                  <div class="ss-media"></div>
+                  <button class="ss-play" type="button" tabindex="-1" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"/></svg>
+                  </button>
+                  <div class="ss-caption">
+                    <strong>Shifana NS</strong>
+                    <span>GCC Exam</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="ss-card" data-name="Shabas" data-role="DHA Winner" data-yt="GR23xO74Ut0" data-poster="https://img.youtube.com/vi/GR23xO74Ut0/hqdefault.jpg">
+              <div class="ss-phone">
+                <div class="ss-screen" role="button" tabindex="0" aria-label="Play Shabas">
+                  <div class="ss-media"></div>
+                  <button class="ss-play" type="button" tabindex="-1" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14z"/></svg>
+                  </button>
+                  <div class="ss-caption">
+                    <strong>Shabas</strong>
+                    <span>DHA Winner</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <button class="ss-nav ss-next" type="button" aria-label="Next stories">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+      <div class="ss-more">
+        <a href="success-stories.html" class="btn-course-luxury btn-liquid-purple">View Success Stories &amp; Feedback <i class="fa-solid fa-arrow-right" style="margin-left: 8px"></i></a>
+      </div>
+    </section>
+
+    <!-- FIRST RANK HOLDERS. To add a person: copy one <article class="rh-card">,
+         set the <img> src + alt (and remove the hidden attribute), then edit name, exam and details. -->
+    <section class="rh-section" id="rank-holders">
+      <div class="ss-head text-center">
+        <div class="section-label"><span class="label-dot"></span> First Rank Holders</div>
+        <h2 class="section-title">17+ First Ranks in <span class="text-gradient">Just 2 Years.</span></h2>
+        <p class="ss-intro">
+          In the last two years, Eduooz students have secured 17+ first ranks in Kerala PSC and other
+          government exams. Meet the toppers who trusted our coaching and turned their preparation into results.
+        </p>
+      </div>
+      <div class="ss-wrap">
+        <button class="ss-nav rh-prev" type="button" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="rh-scroller" id="rhScroller" tabindex="0" aria-label="First rank holders">
+          <div class="rh-track">
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/914a289f3f9ee38a71d6761d30bf04b5a4dd8004-960x1280.jpg?w=400&auto=format" alt="DIVYA MA" loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">DIVYA MA</h3>
+            <p class="rh-exam">JPHN </p>
+            <p class="rh-detail">Year · Details</p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/835e7268895a0cf451601527096b09c510bf28d2-146x195.png?w=400&auto=format" alt="Jeeshma Rocky" loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank </span></div>
+            <h3 class="rh-name">Jeeshma Rocky</h3>
+            <p class="rh-exam">OMAN PEARSON VUE</p>
+            <p class="rh-detail">Year · Details</p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/06b30680df8c87a23776d0f5e0d19300fb7ce52a-995x1280.jpg?w=400&auto=format" alt="Shifana N S" loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">Shifana N S</h3>
+            <p class="rh-exam"> JPHN </p>
+            <p class="rh-detail">Year · Details</p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/118ed062c633b36941eae865cc814bc1b4be652d-1048x1600.jpg?w=400&auto=format" alt="Anithamol KN" loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">Anithamol KN</h3>
+            <p class="rh-exam">JPHN  </p>
+            <p class="rh-detail">Year · Details</p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/d632e57a4aa0fac268dd295fa8f3b88af57da1e9-576x1280.jpg?w=400&auto=format" alt="SIMI.P" loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">SIMI.P</h3>
+            <p class="rh-exam"> NCA JPHN HN </p>
+            <p class="rh-detail">Year · Details</p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="" alt="" hidden /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">Arya MT Nair</h3>
+            <p class="rh-exam">JPHN DHS </p>
+            <p class="rh-detail">Year · Details</p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/c403768a309eeb2d200f4e45d36374421832d6f2-803x876.jpg?w=400&auto=format" alt="NITHYA.K " loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">NITHYA.K </h3>
+            <p class="rh-exam">JPHN DHS </p>
+            <p class="rh-detail">Year · Details</p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/c177ada6df0ae00a6cf9bc19e1bcbf0578db3373-225x169.png?w=400&auto=format" alt="Jesna S N" loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">Jesna S N</h3>
+            <p class="rh-exam">QATAR PROMETRIC</p>
+            <p class="rh-detail">Year · Details</p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/65a04ea534f346f580ccb4915756f938e7ef3050-1187x1326.jpg?w=400&auto=format" alt="PRIYA" loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">PRIYA</h3>
+            <p class="rh-exam">JPHN NCA</p>
+            <p class="rh-detail"></p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="" alt="" hidden /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">shimsi</h3>
+            <p class="rh-exam">Pharmacy</p>
+            <p class="rh-detail"></p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/136411eded1880157958a02f8cee557e23805e1f-751x1280.jpg?w=400&auto=format" alt="SUSHA GEORGE" loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">SUSHA GEORGE</h3>
+            <p class="rh-exam">IMS 2025</p>
+            <p class="rh-detail"></p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="" alt="" hidden /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">DIVYA MA</h3>
+            <p class="rh-exam">JPHN </p>
+            <p class="rh-detail"></p>
+          </article>
+
+          <article class="rh-card">
+            <div class="rh-photo"><img class="rh-img" src="https://cdn.sanity.io/images/lr5aghwz/production/feebf2b89f620421287c86b4f81d7a6c60814d26-113x172.png?w=400&auto=format" alt="Anithamol KN" loading="lazy" /><i class="fa-solid fa-user rh-ph"></i><span class="rh-badge">Rank 1</span></div>
+            <h3 class="rh-name">Anithamol KN</h3>
+            <p class="rh-exam">JPHN </p>
+            <p class="rh-detail"></p>
+          </article>
+          </div>
+        </div>
+        <button class="ss-nav rh-next" type="button" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <!-- 2000+ RANK HOLDERS. To add a person: copy one <article class="rk-card"> into a row,
+         set the <img> src + alt (remove hidden), edit rank number, name and exam. -->
+    <section class="rk-section" id="rank-2000">
+      <div class="ss-head text-center">
+        <div class="section-label"><span class="label-dot"></span> Rank Holders</div>
+        <h2 class="section-title">2000+ Rank Holders in <span class="text-gradient">Eduooz International Academy.</span></h2>
+        <p class="ss-intro">From Kerala PSC to central and GCC exams, over 2000 of our students have reached the top of the rank list. Every name here started exactly where you are today.</p>
+      </div>
+      <div class="rk-rows">
+<div class="rk-row"><div class="rk-track"><article class="rk-card"><div class="rk-arch"><img class="rk-img" src="" alt="" hidden /><i class="fa-solid fa-user rk-ph"></i><span class="rk-rank">#<b>1</b></span></div><div class="rk-plate"><h3>PRIYA</h3><p>JPHN &middot; Year</p></div></article><article class="rk-card"><div class="rk-arch"><img class="rk-img" src="https://cdn.sanity.io/images/lr5aghwz/production/3b83b3c053db928dc01c12aefbc97cfe0db62258-2304x4096.jpg?w=400&auto=format" alt="Ansha k" loading="lazy" /><i class="fa-solid fa-user rk-ph"></i><span class="rk-rank">#<b>17</b></span></div><div class="rk-plate"><h3>Ansha k</h3><p>JPHN/IMS &middot; 2026</p></div></article><article class="rk-card"><div class="rk-arch"><img class="rk-img" src="https://cdn.sanity.io/images/lr5aghwz/production/d08c0d22b65310cd30a751992cf8a44f13cee3e5-2795x2110.jpg?w=400&auto=format" alt="Anju S" loading="lazy" /><i class="fa-solid fa-user rk-ph"></i><span class="rk-rank">#<b>6</b></span></div><div class="rk-plate"><h3>Anju S</h3><p>JPHN/IMS &middot; Year</p></div></article><article class="rk-card"><div class="rk-arch"><img class="rk-img" src="https://cdn.sanity.io/images/lr5aghwz/production/6e2fcb9528544b12c35cf86fed9add6ef3330de3-1080x2408.jpg?w=400&auto=format" alt="Anju k" loading="lazy" /><i class="fa-solid fa-user rk-ph"></i><span class="rk-rank">#<b>4</b></span></div><div class="rk-plate"><h3>Anju k</h3><p>JPHN/IMS &middot; 2025-2026</p></div></article></div></div>
+<div class="rk-row rk-rev"><div class="rk-track"><article class="rk-card"><div class="rk-arch"><img class="rk-img" src="" alt="" hidden /><i class="fa-solid fa-user rk-ph"></i><span class="rk-rank">#<b>1</b></span></div><div class="rk-plate"><h3>NADIYA</h3><p>INC PHD &middot; Year</p></div></article><article class="rk-card"><div class="rk-arch"><img class="rk-img" src="" alt="" hidden /><i class="fa-solid fa-user rk-ph"></i><span class="rk-rank">#<b>1</b></span></div><div class="rk-plate"><h3>ALWIN ISSAC</h3><p>INC PHD &middot; Year</p></div></article><article class="rk-card"><div class="rk-arch"><img class="rk-img" src="https://cdn.sanity.io/images/lr5aghwz/production/018ac66af72e361510d1f28ff594d3f4d91b06bb-147x196.png?w=400&auto=format" alt="Hasna Muhammed" loading="lazy" /><i class="fa-solid fa-user rk-ph"></i><span class="rk-rank">#<b>1</b></span></div><div class="rk-plate"><h3>Hasna Muhammed</h3><p>DHA &middot; Year</p></div></article></div></div>
+      </div>
+    </section>
+
+    <!-- 500+ GCC WINNERS. To add a testimonial: copy one <article class="gc-pass">, set the photo src, name, exam, country, quote and year. -->
+    <section class="gc-section" id="gcc-winners">
+      <div class="ss-head text-center">
+        <div class="section-label"><span class="label-dot"></span> GCC Winners</div>
+        <h2 class="section-title">500+ GCC <span class="text-gradient">Winners.</span></h2>
+        <p class="ss-intro">DHA, HAAD, MOH, Prometric and more, across Nursing, Pharmacy and MLT. Our students are now working across the Gulf, and we back every one of them with a complete preparation system.</p>
+      </div>
+      <div class="gc-perks"><div class="gc-perk"><i class="fa-solid fa-shield-halved"></i><span>100% Sure Pass Rate</span></div><div class="gc-perk"><i class="fa-solid fa-circle-check"></i><span>100% Guaranteed Questions</span></div><div class="gc-perk"><i class="fa-solid fa-bolt"></i><span>Free Crash Course</span></div><div class="gc-perk"><i class="fa-solid fa-database"></i><span>Free Question Bank Access</span></div></div>
+      <div class="ss-wrap">
+        <div class="gc-scroller" id="gcScroller" tabindex="0" aria-label="GCC winner testimonials">
+          <div class="gc-track">
+          <article class="gc-pass">
+            <div class="gc-top"><span class="gc-tag">GCC WINNER</span><span class="gc-route">Kerala <i class="fa-solid fa-plane"></i> Gulf</span></div>
+            <div class="gc-who"><div class="gc-av"><img class="gc-img" src="" alt="" hidden /><i class="fa-solid fa-user"></i></div><div><h3>Madhura N M</h3><p>DHA Exam &middot; Dubai</p></div></div>
+            <p class="gc-quote">&ldquo;I cleared my DHA exam within just one month of preparation. All the credit goes to Eduooz Academy for their excellent training and support.&rdquo;</p>
+            <div class="gc-tear"></div>
+            <div class="gc-foot"><span>2026</span><span class="gc-stamp">PASSED</span></div>
+          </article>
+          <article class="gc-pass">
+            <div class="gc-top"><span class="gc-tag">GCC WINNER</span><span class="gc-route">Kerala <i class="fa-solid fa-plane"></i> Gulf</span></div>
+            <div class="gc-who"><div class="gc-av"><img class="gc-img" src="" alt="" hidden /><i class="fa-solid fa-user"></i></div><div><h3>Devika Babu</h3><p>DHA &middot; Kuwait</p></div></div>
+            <p class="gc-quote">&ldquo;I successfully cleared my Kuwait Prometric exam. The mock tests and crash course gave me the confidence and time-management skills I needed.&rdquo;</p>
+            <div class="gc-tear"></div>
+            <div class="gc-foot"><span>2026</span><span class="gc-stamp">PASSED</span></div>
+          </article>
+          <article class="gc-pass">
+            <div class="gc-top"><span class="gc-tag">GCC WINNER</span><span class="gc-route">Kerala <i class="fa-solid fa-plane"></i> Gulf</span></div>
+            <div class="gc-who"><div class="gc-av"><img class="gc-img" src="" alt="" hidden /><i class="fa-solid fa-user"></i></div><div><h3>Umamaheshwary Ganeshan</h3><p>SAUDI PROMETRIC &middot; Saudi Arabia</p></div></div>
+            <p class="gc-quote">&ldquo;Classes were well-structured, mock tests were exam-focused and explanations were clear. Highly recommend Eduooz for Prometric preparation.&rdquo;</p>
+            <div class="gc-tear"></div>
+            <div class="gc-foot"><span>2026</span><span class="gc-stamp">PASSED</span></div>
+          </article>
+          <article class="gc-pass">
+            <div class="gc-top"><span class="gc-tag">GCC WINNER</span><span class="gc-route">Kerala <i class="fa-solid fa-plane"></i> Gulf</span></div>
+            <div class="gc-who"><div class="gc-av"><img class="gc-img" src="" alt="" hidden /><i class="fa-solid fa-user"></i></div><div><h3>Priya V M</h3><p>DHA &middot; Saudi Arabia</p></div></div>
+            <p class="gc-quote">&ldquo;Classes, study materials and mock tests helped me prepare confidently and pass the exam. Thankful for the constant encouragement and guidance.&rdquo;</p>
+            <div class="gc-tear"></div>
+            <div class="gc-foot"><span>2026</span><span class="gc-stamp">PASSED</span></div>
+          </article>
+          <article class="gc-pass">
+            <div class="gc-top"><span class="gc-tag">GCC WINNER</span><span class="gc-route">Kerala <i class="fa-solid fa-plane"></i> Gulf</span></div>
+            <div class="gc-who"><div class="gc-av"><img class="gc-img" src="" alt="" hidden /><i class="fa-solid fa-user"></i></div><div><h3>Jayalakshmi VS</h3><p>Prometric Exam &middot; Qatar</p></div></div>
+            <p class="gc-quote">&ldquo;I am a Qatar Prometric winner. Eduooz provides excellent classes with well-qualified and supportive tutors. Very satisfied with the coaching.&rdquo;</p>
+            <div class="gc-tear"></div>
+            <div class="gc-foot"><span>2026</span><span class="gc-stamp">PASSED</span></div>
+          </article>
+          <article class="gc-pass">
+            <div class="gc-top"><span class="gc-tag">GCC WINNER</span><span class="gc-route">Kerala <i class="fa-solid fa-plane"></i> Gulf</span></div>
+            <div class="gc-who"><div class="gc-av"><img class="gc-img" src="" alt="" hidden /><i class="fa-solid fa-user"></i></div><div><h3>Ashitha </h3><p>HAAD Exam &middot; Abu Dhabi</p></div></div>
+            <p class="gc-quote">&ldquo;The online coaching was well-structured and the mock tests were highly exam-oriented. Detailed explanations of questions really helped me.&rdquo;</p>
+            <div class="gc-tear"></div>
+            <div class="gc-foot"><span>2026</span><span class="gc-stamp">PASSED</span></div>
+          </article>
+          
+          
+          
+          
+          
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GCC WINNER VIDEOS. To add a video: set data-yt="YOUTUBE_ID" on a .gv-item (leave empty for the placeholder). Edit the figcaption for the title. -->
+    <section class="gv-section" id="gcc-videos" aria-label="GCC winner videos">
+      <div class="gv-viewport" id="gvViewport"><div class="gv-track" id="gvTrack"><figure class="gv-item" data-yt="CEOVYwhiHq0"><div class="gv-circle" style="background:url(https://img.youtube.com/vi/CEOVYwhiHq0/hqdefault.jpg) center/cover"><i class="fa-solid fa-play gv-play"></i></div><figcaption>DHA Winner</figcaption></figure><figure class="gv-item" data-yt="DavGLD7g2HI"><div class="gv-circle" style="background:url(https://img.youtube.com/vi/DavGLD7g2HI/hqdefault.jpg) center/cover"><i class="fa-solid fa-play gv-play"></i></div><figcaption>JPHN Winner</figcaption></figure><figure class="gv-item" data-yt="qbpQDJTWHEc"><div class="gv-circle" style="background:url(https://img.youtube.com/vi/qbpQDJTWHEc/hqdefault.jpg) center/cover"><i class="fa-solid fa-play gv-play"></i></div><figcaption>DHA Winner</figcaption></figure><figure class="gv-item" data-yt="FoC4TQxJENg"><div class="gv-circle" style="background:url(https://img.youtube.com/vi/FoC4TQxJENg/hqdefault.jpg) center/cover"><i class="fa-solid fa-play gv-play"></i></div><figcaption>Kuwait Prometric Winner</figcaption></figure><figure class="gv-item" data-yt="-YyLEigHEC8"><div class="gv-circle" style="background:url(https://img.youtube.com/vi/-YyLEigHEC8/hqdefault.jpg) center/cover"><i class="fa-solid fa-play gv-play"></i></div><figcaption>Saudi Prometric Winner</figcaption></figure><figure class="gv-item" data-yt="sdBPcvmLQCQ"><div class="gv-circle" style="background:url(https://img.youtube.com/vi/sdBPcvmLQCQ/hqdefault.jpg) center/cover"><i class="fa-solid fa-play gv-play"></i></div><figcaption>Qatar Prometric Winner</figcaption></figure></div></div>
+    </section>
+
+    <!-- <section class="why-premium-section" id="why-us">
+        <div class="why-ambient-glow">
+            <div class="glow-orb orb-left"></div>
+            <div class="glow-orb orb-right"></div>
+        </div>
+
+        <div class="why-container">
+            
+            <div class="why-sticky-sidebar">
+                <div class="about-eyebrow g-about-up">
+                            <span class="purple-line"></span> The Eduooz Story
+                        </div>
+                
+                <h2 class="why-title g-why-reveal">
+                    Engineered for <br>
+                    <span class="text-gradient-purple">Absolute Success.</span>
+                </h2>
+                
+                <p class="why-subtitle g-why-reveal">
+                    We don’t just teach; we provide a fully integrated coaching ecosystem. Discover why thousands of healthcare professionals trust us with their careers.
+                </p>
+                
+                <div class="cta-wrapper g-why-reveal">
+                    <a href="#results" class="btn-liquid-purple ">View Student Success</a>
+                </div>
+            </div>
+
+            <div class="why-cards-stack">
+                
+                <div class="why-glass-card spotlight-card">
+                    <div class="card-spotlight"></div>
+                    <div class="card-inner-border"></div>
+                    <div class="card-content">
+                        <div class="icon-cube"><i class="fa-solid fa-book-open"></i></div>
+                        <h3 class="card-title">Structured Syllabus</h3>
+                        <p class="card-text">Meticulously crafted curriculum aligned perfectly with the latest central and state government exam patterns. Study smart, with high-yield topics prioritized.</p>
+                    </div>
+                </div>
+
+                <div class="why-glass-card spotlight-card">
+                    <div class="card-spotlight"></div>
+                    <div class="card-inner-border"></div>
+                    <div class="card-content">
+                        <div class="icon-cube">?????</div>
+                        <h3 class="card-title">Experienced Faculty</h3>
+                        <p class="card-text">Learn directly from professionals who have successfully cracked these exact exams. Our instructors bring unparalleled insider strategies and practical knowledge.</p>
+                    </div>
+                </div>
+
+                <div class="why-glass-card spotlight-card">
+                    <div class="card-spotlight"></div>
+                    <div class="card-inner-border"></div>
+                    <div class="card-content">
+                        <div class="icon-cube">??</div>
+                        <h3 class="card-title">Advanced Mock Tests</h3>
+                        <p class="card-text">Simulate the real exam environment with our high-frequency test series. Gain an edge with deep performance tracking, customized evaluations, and rank analysis.</p>
+                    </div>
+                </div>
+
+                <div class="why-glass-card spotlight-card">
+                    <div class="card-spotlight"></div>
+                    <div class="card-inner-border"></div>
+                    <div class="card-content">
+                        <div class="icon-cube"><i class="fa-solid fa-handshake"></i></div>
+                        <h3 class="card-title">Personal Guidance</h3>
+                        <p class="card-text">Benefit from 1-on-1 mentorship, intensive doubt-clearing sessions, and dedicated career counseling for lucrative opportunities in India and abroad.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section> -->
+
+    <!-- WHY US SECTION -->
+    <section class="why-spatial-section mt-5" id="why-us-2">
+      <div class="spatial-sticky-container">
+        <div id="gyro-canvas"></div>
+
+        <div class="spatial-header mt-5">
+          <div class="section-label">
+            <span class="label-dot"></span> Our Success Formula
+          </div>
+          <h2 class="section-title">
+            Engineered for <br />
+            <span class="text-gradient">Absolute Success.</span>
+          </h2>
+        </div>
+
+        <div class="ss-wrap zs-wrap">
+          <button class="ss-nav zs-prev" type="button" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="zs-scroller" id="zsScroller" tabindex="0" aria-label="Our success formula">
+            <div class="zs-track">
+
+            <article class="zs-card" data-num="01">
+              <div class="icon-sphere-large"><i class="fa-solid fa-sun"></i></div>
+              <h3>Wake Up with Eduooz</h3>
+              <p>Start your day with us. Live classes run every morning from 5 AM to 6 AM, so you learn while the world is still quiet and focused.</p>
+            </article>
+
+            <article class="zs-card" data-num="02">
+              <div class="icon-sphere-large"><i class="fa-solid fa-book-open"></i></div>
+              <h3>In-Depth Theory Classes</h3>
+              <p>Complete theory classes that cover every topic in detail, from the basics to exam level, taught by faculty who know the exam pattern.</p>
+            </article>
+
+            <article class="zs-card" data-num="03">
+              <div class="icon-sphere-large"><i class="fa-solid fa-circle-play"></i></div>
+              <h3>Recorded Classes, Anytime Anywhere</h3>
+              <p>Made for working professionals. Watch recorded classes at any time and from any place, and learn at your own pace.</p>
+            </article>
+
+            <article class="zs-card" data-num="04">
+              <div class="icon-sphere-large"><i class="fa-solid fa-tower-broadcast"></i></div>
+              <h3>PCC Series: Live Every Night</h3>
+              <p>A live session every night at 8 PM on the questions that can be asked in the exam (PCC). Missed it? The recording is always available.</p>
+            </article>
+
+            <article class="zs-card" data-num="05">
+              <div class="icon-sphere-large"><i class="fa-solid fa-list-check"></i></div>
+              <h3>25,000+ Practice Questions</h3>
+              <p>More than 25,000 practice question sets for every exam, plus mock tests to help you build speed and accuracy.</p>
+            </article>
+
+            <article class="zs-card" data-num="06">
+              <div class="icon-sphere-large"><i class="fa-solid fa-person-running"></i></div>
+              <h3>Mega Marathon Before Every Exam</h3>
+              <p>A mega marathon session before every exam, packed with the questions most likely to be asked, so your final revision is sharp.</p>
+            </article>
+
+            <article class="zs-card" data-num="07">
+              <div class="icon-sphere-large"><i class="fa-solid fa-user-tie"></i></div>
+              <h3>Free Mock Interview</h3>
+              <p>For students who have qualified in the written exam: a free mock interview at the Eduooz Academy studio, set up to give you the real feel of the interview board.</p>
+            </article>
+
+            
+
+            
+
+            
+
+            
+
+            
+
+            
+            </div>
+          </div>
+          <button class="ss-nav zs-next" type="button" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- YT VIDEO SECTION -->
+    <section class="video-luxury-section" id="media">
+      <div class="section-header-vid text-center">
+        <div class="section-label">
+          <span class="label-dot"></span> Masterclasses & Insights
+        </div>
+        <h2 class="section-title">
+          The Eduooz <span class="text-gradient">Master Classes.</span>
+        </h2>
+
+        <div class="yt-category-tabs g-vid-reveal">
+          <a href="#" class="yt-tab active">All</a>
+          <a href="#" class="yt-tab">Nursing</a>
+          <a href="#" class="yt-tab">Pharmacist</a>
+          <a href="#" class="yt-tab">Lab Technician</a>
+        </div>
+      </div>
+
+      <div class="vc-carousel" id="vcCarousel" tabindex="0" aria-roledescription="carousel" aria-label="Eduooz master class videos">
+        <button class="vc-arrow vc-prev" type="button" aria-label="Previous video"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="vc-viewport"><div class="vc-track"></div></div>
+        <button class="vc-arrow vc-next" type="button" aria-label="Next video"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+
+      <div class="video-ecosystem g-vid-reveal">
+        <div class="main-video-portal" id="main-portal">
+          <div class="magnetic-play-cursor">
+            <div class="play-triangle"></div>
+          </div>
+
+          <div class="video-glass-frame">
+            <img
+              src=""
+              alt="Main Video Thumbnail"
+              class="active-video-bg"
+              id="active-vid-img" loading="lazy" decoding="async" />
+            <div class="video-glass-overlay"></div>
+
+            <div class="active-video-meta">
+              <a
+                href="#"
+                class="vid-badge yt-badge"
+                target="_blank"
+                rel="noopener"
+                ><i class="fa-brands fa-youtube"></i> Watch on YouTube</a
+              >
+              <h3 id="active-vid-title"></h3>
+              <p id="active-vid-desc"></p>
+              <div class="vid-stats" id="active-vid-stats"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="playlist-viewport">
+          <div class="playlist-track">
+            <!-- Cards are dynamically generated by JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- SECTION 14: FACULTY SHOWCASE CAROUSEL -->
+    <section class="fac-showcase-section" id="faculty">
+      <div class="fac-ambient">
+        <div class="fac-blob-1"></div>
+        <div class="fac-blob-2"></div>
+        <div class="fac-particles" id="fac-particles"></div>
+      </div>
+      <div class="container">
+        <div class="text-center g-place-reveal">
+          <div class="section-label">
+            <span class="label-dot"></span> Meet Your Mentors
+          </div>
+          <h2 class="section-title">
+            Learn from the Experts Behind<br /><span class="text-gradient"
+              >Thousands of Success Stories.</span
+            >
+          </h2>
+          <p class="section-desc">
+            Guidance from experienced educators, subject specialists, rank
+            holders, and exam strategists who understand exactly what it takes
+            to crack competitive exams.
+          </p>
+        </div>
+
+        <div class="faculty-banner-wrapper">
+          <img
+            width="1895"
+            height="585"
+            src="assets/images/optimized/faculty-section-img-landscap.webp"
+            alt="Eduooz Faculty"
+            class="faculty-banner-img faculty-banner-desktop"
+            loading="lazy"
+          />
+          <img
+            width="1454"
+            height="1328"
+            src="assets/images/optimized/faculty-section-img-portrait.webp"
+            alt="Eduooz Faculty"
+            class="faculty-banner-img faculty-banner-mobile"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="fac-banner-cta text-center">
+          <a href="faculties.html" class="btn-liquid-purple"
+            >Meet Our Faculty
+            <i class="fa-solid fa-arrow-right" style="margin-left: 5px"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials-premium-section" id="results">
+      <div class="container relative-z">
+        <div class="test-header text-center">
+          <h2 class="section-title">
+            Don't just take our <br /><span class="text-gradient"
+              >word for it.</span
+            >
+          </h2>
+          <a class="gr-badge" href="https://www.google.com/maps?cid=15114455133583813309" target="_blank" rel="noopener" aria-label="Eduooz Academy on Google: 4.8 out of 5 from 787 reviews">
+            <span class="gr-g"><i class="fa-brands fa-google"></i></span>
+            <span class="gr-score">4.8</span>
+            <span class="gr-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+            <span class="gr-count">787 Google reviews</span>
+          </a>
+          <p class="gr-sub">Real words from our students, taken from our Google Business Profile.</p>
+        </div>
+      </div>
+
+      <div class="tc-carousel g-test-reveal" id="tcCarousel" aria-roledescription="carousel" aria-label="Student reviews" tabindex="0">
+        <button class="tc-arrow tc-prev" type="button" aria-label="Previous review"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="tc-viewport">
+          <div class="tc-track">
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Lakshmy Lachu" loading="lazy" />
+                  <div>
+                    <h4>Lakshmy Lachu</h4>
+                    <span class="test-badge badge-purple">Kuwait Prometric</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Cleared my Kuwait Prometric exam with the help of Eduooz Academy. The live classes were interactive and mock tests were well structured.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Priya Raj" loading="lazy" />
+                  <div>
+                    <h4>Priya Raj</h4>
+                    <span class="test-badge badge-cyan">DHA Exam</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Passed my DHA exam after taking classes from Eduooz Academy. Teaching methods and mock tests were very helpful and easy to understand.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Shintu Saji" loading="lazy" />
+                  <div>
+                    <h4>Shintu Saji</h4>
+                    <span class="test-badge badge-blue">Saudi Prometric</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Completed my Saudi Prometric coaching at Eduooz Academy. Classes were well structured and mock tests were exam focused.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Anjali Preman" loading="lazy" />
+                  <div>
+                    <h4>Anjali Preman</h4>
+                    <span class="test-badge badge-purple">Abroad Student</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Excellent classes and convenient for those living abroad. The support team is always available to clear doubts.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Nitha K R" loading="lazy" />
+                  <div>
+                    <h4>Nitha K R</h4>
+                    <span class="test-badge badge-cyan">DHS Nursing</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Excellent and well structured approach to DHS Nursing exam preparation. I strongly recommend this center.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Athira Athira" loading="lazy" />
+                  <div>
+                    <h4>Athira Athira</h4>
+                    <span class="test-badge badge-blue">Assistant Professor</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Joined for Assistant Professor in Nursing exam coaching. I really appreciate the flexibility of live and recorded classes.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Madhura N M" loading="lazy" />
+                  <div>
+                    <h4>Madhura N M</h4>
+                    <span class="test-badge badge-purple">DHA in 1 Month</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Cleared my DHA exam within just one month of preparation. All credit goes to Eduooz Academy for their excellent guidance.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Anupriya Arun" loading="lazy" />
+                  <div>
+                    <h4>Anupriya Arun</h4>
+                    <span class="test-badge badge-cyan">Marathon Batch</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Joined the Eduooz Marathon Batch. Very effective, informative and helpful, with excellent mentor support and classes.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Anumol Joji" loading="lazy" />
+                  <div>
+                    <h4>Anumol Joji</h4>
+                    <span class="test-badge badge-blue">DME Coaching</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Opted for online DME coaching, and Shine Sir was knowledgeable and interactive. Study materials and mock tests were very useful.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Diny Shanto" loading="lazy" />
+                  <div>
+                    <h4>Diny Shanto</h4>
+                    <span class="test-badge badge-purple">DME Staff Nurse</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Felt confident throughout my DME Staff Nurse exam preparation because of the guidance, mock tests, and interview sessions.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Aleena Antony" loading="lazy" />
+                  <div>
+                    <h4>Aleena Antony</h4>
+                    <span class="test-badge badge-blue">Nursing Competitive</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Excellent coaching, guidance, and mentor support throughout my learning journey. The mentors were approachable and friendly.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Kavya G Nath" loading="lazy" />
+                  <div>
+                    <h4>Kavya G Nath</h4>
+                    <span class="test-badge badge-cyan">DME Interview</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;The free mock interview conducted by a former PSC board member gave me real time interview experience and boosted my confidence.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Jeethu Joseph" loading="lazy" />
+                  <div>
+                    <h4>Jeethu Joseph</h4>
+                    <span class="test-badge badge-purple">DME Batch 4</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;The guidance was excellent. Mock tests, theory classes, and revisions helped me secure a place in the rank list.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Aparna Sajith Akshada" loading="lazy" />
+                  <div>
+                    <h4>Aparna Sajith Akshada</h4>
+                    <span class="test-badge badge-cyan">Systematic Admission</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;The admission procedure is systematic and transparent. The mentor support is professional, responsive, and focused.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Aswani C" loading="lazy" />
+                  <div>
+                    <h4>Aswani C</h4>
+                    <span class="test-badge badge-purple">CRE Rank 41</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Got selected in CRE 4 as a Senior Nursing Officer with Rank 41 because of Eduooz Academy's live and recorded classes.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Haritha Hari" loading="lazy" />
+                  <div>
+                    <h4>Haritha Hari</h4>
+                    <span class="test-badge badge-blue">Mock Interview</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;The recorded sessions are very helpful, and the mock interview sessions were exceptional for building confidence.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Neethu S" loading="lazy" />
+                  <div>
+                    <h4>Neethu S</h4>
+                    <span class="test-badge badge-purple">DME Staff Nurse</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Excellent nursing classes with clear explanations and updated content. The mock interviews boosted my confidence.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Anjana Kumar" loading="lazy" />
+                  <div>
+                    <h4>Anjana Kumar</h4>
+                    <span class="test-badge badge-cyan">DHS Long Term</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;The support from mentor Aarya was excellent, and Shine Sir's classes are outstanding. Thank you to the entire team.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Sini Laly" loading="lazy" />
+                  <div>
+                    <h4>Sini Laly</h4>
+                    <span class="test-badge badge-blue">DME Interview</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;The DME interview classes were extremely useful. They helped us understand our strengths and areas for improvement.&quot;
+                </p>
+              </div>
+<div class="test-card">
+                <div class="test-card-header">
+                  <img src="" alt="Preetha Peethambaran" loading="lazy" />
+                  <div>
+                    <h4>Preetha Peethambaran</h4>
+                    <span class="test-badge badge-cyan">DME Crash Course</span>
+                  </div>
+                </div>
+                <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="test-quote">
+                  &quot;Attended the DME crash course. The notes, sure-shot materials, practice questions, and mock tests were very helpful.&quot;
+                </p>
+              </div>
+          </div>
+        </div>
+        <button class="tc-arrow tc-next" type="button" aria-label="Next review"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+
+      <div class="container relative-z">
+        <div class="gr-cta">
+          <div class="gr-cta-text">
+            <h3>Studied with us? Tell others how it went.</h3>
+            <p>Eduooz International Academy, Chakkai, Thiruvananthapuram, Kerala 695024 &middot; +91 81118 50054</p>
+            <div class="gr-cta-btns">
+              <a class="btn-liquid-purple" href="https://www.google.com/maps?cid=15114455133583813309" target="_blank" rel="noopener">Read all Google reviews <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left: 5px"></i></a>
+              <a class="btn-liquid-purple" href="https://www.google.com/maps?cid=15114455133583813309" target="_blank" rel="noopener">Review us on Google <i class="fa-solid fa-star" style="margin-left: 5px"></i></a>
+            </div>
+          </div>
+          <div class="gr-map">
+            <iframe title="Eduooz Academy on Google Maps" src="https://www.google.com/maps?cid=15114455133583813309&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-elite-section" id="faq">
+      <div class="faq-ambient-glow"></div>
+
+      <div class="container relative-z">
+        <div class="faq-header text-center g-faq-reveal">
+          <div class="section-label">
+            <span class="label-dot"></span> Frequently Asked Questions
+          </div>
+          <h2 class="section-title">
+            Everything you <span class="text-gradient">need to know.</span>
+          </h2>
+
+          <p class="section-desc mx-auto">
+            From curriculum specifics to international placement assistance,
+            find the answers to your most pressing questions.
+          </p>
+        </div>
+
+        <div class="faq-2col-wrapper g-faq-reveal" id="faq-accordion">
+          <div class="faq-column"><div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">01</span>
+                <span class="faq-text">What are the fees for Eduooz courses?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    Fees depend on the course and batch, such as Staff Nurse, NORCET or RRB. Call or WhatsApp +91 81118 50054 for the current fee and any offer.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">02</span>
+                <span class="faq-text">Do you offer RRB Nursing Superintendent coaching, and can I join online?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    Yes. We have a dedicated RRB Nursing Superintendent course with live classes, recorded sessions, syllabus coverage and mock tests, all through our app.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">03</span>
+                <span class="faq-text">Do you have RRB Pharmacist and RRB Lab Technician coaching?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    Yes, both are separate courses. They cover the full syllabus, practice questions and mock exams, taught live and available as recordings.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">04</span>
+                <span class="faq-text">Which Kerala exams for nurses do you train for?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    Kerala DHS and DME Staff Nurse, IMS, Homeo, LSGD, Nursing Tutor, Treatment Organiser and more. Each one has its own batch.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">05</span>
+                <span class="faq-text">Do you offer JPHN (Junior Public Health Nurse) coaching?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    Yes. We have separate JPHN courses for the DHS and DME exams.
+                  </p>
+                </div>
+              </div>
+            </div></div>
+          <div class="faq-column"><div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">06</span>
+                <span class="faq-text">Do you coach for NORCET and other central government nursing exams?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    Yes: AIIMS NORCET, ESIC, JIPMER, DSSSB, MNS, RRB, PGIMER, SSC Staff Nurse and others. Students from Kerala can join online.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">07</span>
+                <span class="faq-text">Do you train for Drug Inspector and other pharmacist exams?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    Yes. We cover Kerala PSC Drug Inspector and Drug Analyst, UPSC Drug Inspector, DHS/DME Pharmacist, LSGD, AIIMS CRE and GPAT.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">08</span>
+                <span class="faq-text">Do you prepare students for GCC exams like DHA, HAAD and Prometric?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    Yes. Nursing: DHA, HAAD, Saudi, Qatar, Kuwait, Oman and Sharjah. Pharmacy: DHA, HAAD, MOH, Qatar, Saudi and Bahrain.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">09</span>
+                <span class="faq-text">Where is Eduooz, and can I study from home?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    We are at Chakkai, Thiruvananthapuram 695024. You can also study fully online through the Eduooz app, with live classes and recordings. If you miss a live class, the recording is on your dashboard.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span class="faq-num">10</span>
+                <span class="faq-text">Are Eduooz's reviews genuine?</span>
+                <div class="faq-toggle">
+                  <div class="horizontal-line"></div>
+                  <div class="vertical-line"></div>
+                </div>
+              </button>
+              <div class="faq-answer-wrapper">
+                <div class="faq-answer-inner">
+                  <p>
+                    Yes. Eduooz has a 4.8 rating on Google with over 780 reviews, and you can read all of them on our Google listing.
+                  </p>
+                </div>
+              </div>
+            </div></div>
+        </div>
+
+        <div class="faq-footer text-center g-faq-reveal">
+          <p class="support-text">Still have questions?</p>
+          <a href="#contact" class="btn-liquid-purple"
+            >Contact Support
+            <i
+              class="fa-solid fa-arrow-up-right-from-square"
+              style="margin-left: 5px; font-size: 0.85em"
+            ></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREMIUM ENQUIRY FORM SECTION -->
+    <div id="enquiry-form-container"></div>
+
+    <!-- FOOTER -->
+    <div id="footer-container"></div>
+
+    <!-- Chat Button -->
+    <div id="chat-container"></div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollTopBtn" aria-label="Scroll to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    12:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$1c"}}]
+1d:T247e,window.__masterClasses={"Nursing":[{"img":"https://img.youtube.com/vi/E1X1RFFt138/maxresdefault.jpg","url":"https://youtu.be/E1X1RFFt138?si=0TrAngTwP8UsTbqw","title":"Super notes for Assistant Professor in Nursing","desc":"Eduooz International Academy | Nursing Exam Guide","stats":"Eduooz - Nurses Learning Hub","duration":"08:53"},{"img":"https://img.youtube.com/vi/4J_sUv_L5f0/maxresdefault.jpg","url":"https://youtu.be/4J_sUv_L5f0?si=eK1eW4HgoQy_c_4v","title":"DHS Staff Nurse Exam Preparation 2025","desc":"How to Crack DHS Exam Fast | Eduooz Results & Strategy","stats":"Eduooz - Nurses Learning Hub","duration":"13:17"},{"img":"https://img.youtube.com/vi/YglY46sa7oA/maxresdefault.jpg","url":"https://youtu.be/YglY46sa7oA?si=9NVPLSGX5_PXlb3f","title":"POWER PLAN for DHA | MOH | DOH/HAAD | Prometric","desc":"Pearson VUE | Study Strategy by Eduooz Academy","stats":"Eduooz - Nurses Learning Hub","duration":"14:49"},{"img":"https://img.youtube.com/vi/w76w1arkX7E/maxresdefault.jpg","url":"https://youtu.be/w76w1arkX7E?si=AkVPt67Hjx39jZ2o","title":"NCLEX-RN Animation Class","desc":"Eduooz Academy | Free Power Pack for Score Boosting","stats":"Eduooz - Nurses Learning Hub","duration":"15:08"},{"img":"https://img.youtube.com/vi/tmP81NRePkA/maxresdefault.jpg","url":"https://youtu.be/tmP81NRePkA?si=6Bvjk8TS63e6Lq0X","title":"Pearson VUE Nursing Prometric Exam","desc":"Important Questions Discussion & Practice Session","stats":"Eduooz - Nurses Learning Hub","duration":"14:46"},{"img":"https://img.youtube.com/vi/dcKOKETcrK4/maxresdefault.jpg","url":"https://youtu.be/dcKOKETcrK4?si=_bCrpIn0Ei5463Lc","title":"Nursing Prometric Exam","desc":"Important Questions Discussion and Practice Session","stats":"Eduooz - Nurses Learning Hub","duration":"15:39"},{"img":"https://img.youtube.com/vi/XjogZEgAA2M/maxresdefault.jpg","url":"https://youtu.be/XjogZEgAA2M?si=CMIgkmReFJ203EEp","title":"Mission NORCET 11 | Eduooz Academy","desc":"Let's Start Today!","stats":"Eduooz - Nurses Learning Hub","duration":"05:26"},{"img":"https://img.youtube.com/vi/_iRggg9Y_UQ/maxresdefault.jpg","url":"https://youtu.be/_iRggg9Y_UQ?si=igzGt6bHNU1yPDE0","title":"Nursing Prometric Exam","desc":"Important Question Discussion & Practice Session","stats":"Eduooz - Nurses Learning Hub","duration":"09:40"},{"img":"https://img.youtube.com/vi/ptIFWQ_cJIQ/maxresdefault.jpg","url":"https://youtu.be/ptIFWQ_cJIQ?si=lUJVrBOF0iteUge-","title":"Nursing Saudi | Complete Career Details","desc":"Eduooz International Academy","stats":"Eduooz - Nurses Learning Hub","duration":"09:53"},{"img":"https://img.youtube.com/vi/ftKaRv5WUmk/maxresdefault.jpg","url":"https://youtu.be/ftKaRv5WUmk?si=4pybFeukOVsPX4UN","title":"Nursing Kuwait Prometric Complete Exam Training","desc":"Eduooz International Academy","stats":"Eduooz - Nurses Learning Hub","duration":"18:24"}],"Pharmacist":[{"img":"https://img.youtube.com/vi/Gab0IJ_-8tQ/maxresdefault.jpg","url":"https://youtu.be/Gab0IJ_-8tQ?si=ly1hZz50CT5Cm1sJ","title":"Paracetamol Pharmacology in 5 Minutes","desc":"Eduooz International Academy","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"07:00"},{"img":"https://img.youtube.com/vi/vcEzTp2HEF4/maxresdefault.jpg","url":"https://youtu.be/vcEzTp2HEF4?si=H_dShvotFAtU6U2-","title":"Phenytoin Pharmacology in 5 Minutes","desc":"Eduooz International Academy","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"07:44"},{"img":"https://img.youtube.com/vi/ugvAoQFZCf8/maxresdefault.jpg","url":"https://youtu.be/ugvAoQFZCf8?si=Xve9l2gbIS4zsc2K","title":"Sulfonamides in Pharmacology — Explained in 5 Min","desc":"Eduooz International Academy","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"17:06"},{"img":"https://img.youtube.com/vi/f47-76tui34/maxresdefault.jpg","url":"https://youtu.be/f47-76tui34?si=1UUWegNs946ZP4t8","title":"Kerala PSC Pharmacist | Diazepam Pharmacology in 5 Min","desc":"Quick Revision","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"15:24"},{"img":"https://img.youtube.com/vi/Hp1yBFQ4e2o/maxresdefault.jpg","url":"https://youtu.be/Hp1yBFQ4e2o?si=Mi8KCpsul_oVHqiT","title":"Kerala PSC Pharmacist | Insulin Pharmacology in 5 Min","desc":"Eduooz Academy","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"15:00"},{"img":"https://img.youtube.com/vi/-GIBgYF63ko/maxresdefault.jpg","url":"https://youtu.be/-GIBgYF63ko?si=GfJ_gzwzcpvDli6J","title":"Pharmacology Quick Revision | Eduooz Academy","desc":"Kerala PSC Pharmacist Exam Preparation","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"48:58"},{"img":"https://img.youtube.com/vi/iElZRUtCE14/maxresdefault.jpg","url":"https://youtu.be/iElZRUtCE14?si=9FDSi7s8xRxsFSQr","title":"Pharmacist Exam Strategy | Eduooz Academy","desc":"Kerala PSC Pharmacist Coaching","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"71:47"},{"img":"https://img.youtube.com/vi/dg9FUWQShk0/maxresdefault.jpg","url":"https://youtu.be/dg9FUWQShk0?si=iWu2KspQkvf3mtT0","title":"RRB Pharmacist 2025 | Online Coaching with Eduooz","desc":"Complete Exam Preparation","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"11:19"},{"img":"https://img.youtube.com/vi/lYvPIHaV4O0/maxresdefault.jpg","url":"https://youtu.be/lYvPIHaV4O0?si=pTA9wdsYlzegwduT","title":"Kerala PSC Pharmacist | Markovnikov’s Rule in 5 Min","desc":"Eduooz Academy","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"12:10"},{"img":"https://img.youtube.com/vi/ChlT_2r96R4/maxresdefault.jpg","url":"https://youtu.be/ChlT_2r96R4?si=KWiv-uVkglAWMq6S","title":"Metformin Pharmacology: A 5-Minute Simplified Explanation","desc":"Eduooz International Academy","stats":"Eduooz Academy - Pharmacist PSC Coaching","duration":"11:55"}],"Lab Technician":[{"img":"https://img.youtube.com/vi/ZqHuz3kBS-4/maxresdefault.jpg","url":"https://youtu.be/ZqHuz3kBS-4?si=8KR8BPVrxqIx5LVT","title":"Lab Technician DHS Long-Term Course","desc":"Simple Learning with Eduooz Academy","stats":"Eduooz MLT Academy","duration":"16:01"},{"img":"https://img.youtube.com/vi/l7QKm6WsqBA/maxresdefault.jpg","url":"https://youtu.be/l7QKm6WsqBA?si=jmsu-g3UkIC-IqZQ","title":"Lab Technician DHS Long Term Course","desc":"Simple & Easy Learning – Eduooz International Academy","stats":"Eduooz MLT Academy","duration":"10:40"},{"img":"https://img.youtube.com/vi/Er5l3ptq6RM/maxresdefault.jpg","url":"https://youtu.be/Er5l3ptq6RM?si=DiKVQ33nqlKuXhex","title":"Kerala PSC Lab Technician: Scientist Nicknames","desc":"Eduooz Academy","stats":"Eduooz MLT Academy","duration":"04:26"},{"img":"https://img.youtube.com/vi/8X8A_tso5Dk/maxresdefault.jpg","url":"https://youtu.be/8X8A_tso5Dk?si=7aX5tb0U5DeAga-2","title":"Lab Technician DHS Long Term – Calendar of Health","desc":"Eduooz International Academy","stats":"Eduooz MLT Academy","duration":"07:21"},{"img":"https://img.youtube.com/vi/ElQf1fTFPCw/maxresdefault.jpg","url":"https://youtu.be/ElQf1fTFPCw?si=TnNxZ7tqCTR7nsXE","title":"Mosquito Vector Chart Explained | PSC MLT Exams","desc":"Lab Technician Long Term | Eduooz","stats":"Eduooz MLT Academy","duration":"06:41"},{"img":"https://img.youtube.com/vi/DXZWVrGW3DI/maxresdefault.jpg","url":"https://youtu.be/DXZWVrGW3DI?si=mpHvYaC3dNYBUhRv","title":"Lab Technician DHS Long Term Program","desc":"Smart & Easy Learning – Eduooz International Academy","stats":"Eduooz MLT Academy","duration":"03:44"},{"img":"https://img.youtube.com/vi/N_aayNO3RmM/maxresdefault.jpg","url":"https://youtu.be/N_aayNO3RmM?si=BT8VPPUEBMK0vQzA","title":"Kerala PSC Junior Lab Assistant","desc":"Easy Preparation Strategy | Eduooz Academy","stats":"Eduooz MLT Academy","duration":"03:00"},{"img":"https://img.youtube.com/vi/Oe5m4qBXJYQ/maxresdefault.jpg","url":"https://youtu.be/Oe5m4qBXJYQ?si=IOlZCURaYBrgGv5W","title":"Kerala PSC Junior Lab Assistant | Level & Exam Details","desc":"Eduooz Academy","stats":"Eduooz MLT Academy","duration":"06:39"},{"img":"https://img.youtube.com/vi/N_aayNO3RmM/maxresdefault.jpg","url":"https://youtu.be/N_aayNO3RmM?si=pgjy3DlrD2sH0Klx","title":"Kerala PSC Junior Lab Assistant","desc":"Easy Preparation Strategy | Eduooz Academy","stats":"Eduooz MLT Academy","duration":"03:00"},{"img":"https://img.youtube.com/vi/z0h8iw7-pfc/maxresdefault.jpg","url":"https://youtu.be/z0h8iw7-pfc?si=fB0eZoo2A-vVvc9L","title":"Lab Technician (DHS Long Term) | Complete Learning Program","desc":"Eduooz Academy","stats":"Eduooz MLT Academy","duration":"02:22"}],"German Language":[{"img":"https://img.youtube.com/vi/yHO54z55JkA/maxresdefault.jpg","url":"https://youtu.be/yHO54z55JkA?si=KRMANjBEh_WBdrRO","title":"German Alphabets A–D | Learn German for Beginners","desc":"Malayalam / English Explanation | Eduooz Academy","stats":"Eduooz - Nurses Learning Hub","duration":"10:38"},{"img":"https://img.youtube.com/vi/s3SfINGk5Bw/maxresdefault.jpg","url":"https://youtu.be/s3SfINGk5Bw?si=b89VxYNgY9UhZtS8","title":"German Alphabets E–H | Learn German for Beginners","desc":"Malayalam / English Explanation | Eduooz Academy","stats":"Eduooz - Nurses Learning Hub","duration":"07:14"},{"img":"https://img.youtube.com/vi/0b8vw2bJ6g8/maxresdefault.jpg","url":"https://youtu.be/0b8vw2bJ6g8?si=ZLmGg8tTIg26ItCw","title":"Learn German Alphabets I–O","desc":"Easy Explanation in Malayalam & English | Eduooz Academy","stats":"Eduooz - Nurses Learning Hub","duration":"11:25"}]};13:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$1d"}}]
+14:["$","script","https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js",{"src":"https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js","defer":true}]
+15:["$","script","/assets/js/components.js",{"src":"/assets/js/components.js","defer":true}]
+16:["$","script","/assets/js/leads-config.js",{"src":"/assets/js/leads-config.js","defer":true}]
+17:["$","script","/assets/js/forms.js",{"src":"/assets/js/forms.js","defer":true}]
+18:["$","script","/assets/js/faq-enquiry.js",{"src":"/assets/js/faq-enquiry.js","defer":true}]
+19:["$","script","/assets/js/parallax.js",{"src":"/assets/js/parallax.js","defer":true}]
+1a:["$","script","/assets/js/index.js",{"src":"/assets/js/index.js","defer":true}]

@@ -1,0 +1,92 @@
+/* "About This Exam" polish: purple/white theme, framed video, cleaner badges and stats.
+   Loaded after course-landing.css so these rules win. */
+.about-exam-section {
+  background:
+    radial-gradient(520px 380px at 4% 8%, rgba(167, 139, 250, .16), transparent 70%),
+    radial-gradient(480px 360px at 98% 92%, rgba(6, 182, 212, .12), transparent 70%),
+    linear-gradient(180deg, #ffffff 0%, #f8f5ff 100%);
+}
+.aev-grid { align-items: start; gap: 56px; }
+
+/* ---- video frame ---- */
+.aev-carousel-col {
+  padding: 18px 18px 22px;
+  border-radius: 30px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, .92), rgba(246, 240, 255, .75));
+  border: 1px solid rgba(255, 255, 255, .95);
+  box-shadow: 0 30px 70px rgba(91, 33, 182, .14), 0 4px 14px rgba(91, 33, 182, .06), inset 0 1px 0 #fff;
+  gap: 14px;
+}
+.aev-track-wrap { padding: 10px 0 26px; }
+.aev-card { border: 0; border-radius: 20px; }
+.aev-card.aev-active {
+  box-shadow: 0 16px 34px rgba(91, 33, 182, .26);
+  border: 0;
+}
+.aev-tag { background: linear-gradient(100deg, #5b21b6, #c026d3); border-radius: 999px; padding: 5px 12px; font-size: .64rem; box-shadow: 0 6px 14px rgba(91, 33, 182, .3); }
+.aev-play { width: 64px; height: 64px; background: rgba(255, 255, 255, .22); border: 1.5px solid rgba(255, 255, 255, .6); font-size: 1.15rem; box-shadow: 0 10px 28px rgba(0, 0, 0, .3); }
+.aev-card.aev-active:hover .aev-play { background: rgba(124, 58, 237, .9); }
+.aev-card-title { font-size: .95rem; }
+
+.aev-nav {
+  top: calc(50% - 8px); width: 42px; height: 42px;
+  background: rgba(255, 255, 255, .78); color: #5b21b6;
+  border: 1px solid rgba(255, 255, 255, .95); box-shadow: 0 8px 20px rgba(91, 33, 182, .2);
+}
+.aev-nav:hover { background: #fff; color: #5b21b6; border-color: #fff; }
+.aev-nav-prev { left: 18px; } .aev-nav-next { right: 18px; }
+.aev-dots { gap: 8px; padding-top: 0; margin-top: -8px; }
+.aev-dot { width: 8px; height: 8px; background: rgba(91, 33, 182, .2); }
+.aev-dot.aev-dot-active { background: linear-gradient(90deg, #5b21b6, #c026d3); width: 26px; }
+
+.aev-yt-link {
+  align-self: center; background: #fff; color: #1b1235; border: 1px solid rgba(91, 33, 182, .12);
+  box-shadow: 0 8px 20px rgba(91, 33, 182, .1); border-radius: 999px;
+}
+.aev-yt-link:hover { box-shadow: 0 12px 26px rgba(91, 33, 182, .18); border-color: rgba(91, 33, 182, .3); }
+
+/* ---- stats ---- */
+.aev-stats { gap: 12px; border-top: 0; padding-top: 6px; }
+.aev-stat {
+  position: relative; overflow: hidden; padding: 18px 8px 16px;
+  background: #fff; border: 1px solid rgba(91, 33, 182, .1); border-radius: 18px;
+  box-shadow: 0 10px 26px rgba(91, 33, 182, .08);
+}
+.aev-stat::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: linear-gradient(90deg, #7c3aed, #c026d3, #22d3ee); }
+.aev-stat:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(91, 33, 182, .16); border-color: rgba(124, 58, 237, .25); }
+.aev-stat-num {
+  font-size: 2rem; background: linear-gradient(120deg, #5b21b6, #c026d3); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+}
+.aev-stat-lbl { color: #6b6585; }
+
+/* ---- right column ---- */
+.aev-content-col { gap: 20px; padding-top: 6px; }
+.aev-heading { font-size: 1.9rem; color: #1b1235; }
+.aev-heading .text-gradient { background: linear-gradient(120deg, #5b21b6, #c026d3); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.aev-desc { font-size: 1.04rem; line-height: 1.75; color: #4b4668; }
+.aev-badges { gap: 12px; }
+.aev-badge {
+  gap: 16px; padding: 14px 18px; background: #fff; border: 1px solid rgba(91, 33, 182, .1); border-radius: 18px;
+  box-shadow: 0 8px 22px rgba(91, 33, 182, .07);
+}
+.aev-badge:hover { transform: translateX(6px); border-color: rgba(124, 58, 237, .3); box-shadow: 0 14px 30px rgba(91, 33, 182, .14); }
+.aev-badge-ic {
+  width: 46px; height: 46px; border-radius: 14px; font-size: 1.15rem; color: #fff; border: 0;
+  background: linear-gradient(135deg, #7c3aed, #c026d3); box-shadow: 0 8px 18px rgba(124, 58, 237, .3);
+}
+.aev-badge > div:last-child strong { font-size: 1.04rem; color: #1b1235; }
+.aev-badge > div:last-child span { font-size: .86rem; color: #6b6585; }
+
+@media (max-width: 900px) {
+  .aev-grid { gap: 30px; }
+  .aev-carousel-col { padding: 12px 12px 16px; border-radius: 24px; }
+  .aev-heading { font-size: 1.55rem; }
+  .aev-stats { grid-template-columns: repeat(2, 1fr); }
+  .aev-nav-prev { left: 10px; } .aev-nav-next { right: 10px; }
+}
+
+/* fix: the grid column was stretching to the width of the whole video track on small screens */
+.aev-grid > * { min-width: 0; }
+@media (max-width: 1024px) { .aev-grid { grid-template-columns: minmax(0, 1fr); } }
+.aev-carousel-col { max-width: 100%; box-sizing: border-box; }

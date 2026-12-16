@@ -1,0 +1,25 @@
+/* How To Prepare – jumping heart mascot */
+.hmc { position: absolute; left: 0; top: 0; width: 0; height: 0; z-index: 6; pointer-events: none; opacity: 0; transition: opacity .25s ease; will-change: transform; }
+.hmc.show { opacity: 1; }
+.hmc-hop { position: absolute; left: -58px; top: -116px; width: 116px; height: 116px; transform-origin: 50% 100%; }
+.hmc-body { position: absolute; inset: 0; transform-origin: 50% 100%; filter: drop-shadow(0 8px 8px rgba(17, 27, 50, .22)); }
+.hmc-body.flip { transform: scaleX(-1); }
+.hmc-body img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+.hmc-body img.on { opacity: 1; }
+.hmc.idle[data-pose="wave"] .hmc-body img.on { transform-origin: 50% 90%; animation: hmcWave 1.1s ease-in-out infinite; }
+.hmc.idle[data-pose="point"] .hmc-body img.on, .hmc.idle[data-pose="wink"] .hmc-body img.on { animation: hmcPoint 1s ease-in-out infinite; }
+.hmc.idle[data-pose="book"] .hmc-body img.on { transform-origin: 50% 100%; animation: hmcBob 1.6s ease-in-out infinite; }
+.hmc.idle[data-pose="trophy"] .hmc-body img.on { transform-origin: 50% 100%; animation: hmcCheer .7s ease-in-out infinite; }
+.hmc-say { position: absolute; left: 62%; bottom: 96%; padding: 6px 11px; border-radius: 14px 14px 14px 4px; white-space: nowrap; font-size: .74rem; font-weight: 800; color: #fff; background: #111b32; box-shadow: 0 8px 18px rgba(17, 27, 50, .25); opacity: 0; transform: translateY(6px) scale(.8); transform-origin: 0 100%; transition: opacity .25s ease, transform .3s cubic-bezier(.3, 1.5, .5, 1); }
+.hmc-say.left { left: auto; right: 62%; border-radius: 14px 14px 4px 14px; transform-origin: 100% 100%; }
+.hmc-say.on { opacity: 1; transform: none; }
+@keyframes hmcWave { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(6deg); } }
+@keyframes hmcPoint { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+@keyframes hmcBob { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.03, .96); } }
+@keyframes hmcCheer { 0%, 100% { transform: translateY(0) scale(1.04, .95); } 50% { transform: translateY(-12px) scale(.98, 1.03); } }
+@media (max-width: 860px) {
+  .hmc-hop { left: -46px; top: -92px; width: 92px; height: 92px; }
+  .hmc-say { font-size: .7rem; }
+}
+@media (prefers-reduced-motion: reduce) { .hmc-body img.on { animation: none !important; } }
+@media (max-width: 860px) { .prep2[data-mascot] .prep2-finish-text { padding-left: 16px; } }
