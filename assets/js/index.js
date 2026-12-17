@@ -1443,7 +1443,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const __mcPick = (k, fb) => (window.__masterClasses ? window.__masterClasses[k] || [] : fb);
   const nursingPlaylist = __mcPick("Nursing", [
     {
-      img: "https://img.youtube.com/vi/E1X1RFFt138/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/E1X1RFFt138/sddefault.jpg",
       url: "https://youtu.be/E1X1RFFt138?si=0TrAngTwP8UsTbqw",
       title: "Super notes for Assistant Professor in Nursing",
       desc: "Eduooz International Academy | Nursing Exam Guide",
@@ -1451,7 +1451,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "08:53",
     },
     {
-      img: "https://img.youtube.com/vi/4J_sUv_L5f0/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/4J_sUv_L5f0/sddefault.jpg",
       url: "https://youtu.be/4J_sUv_L5f0?si=eK1eW4HgoQy_c_4v",
       title: "DHS Staff Nurse Exam Preparation 2025",
       desc: "How to Crack DHS Exam Fast | Eduooz Results & Strategy",
@@ -1459,7 +1459,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "13:17",
     },
     {
-      img: "https://img.youtube.com/vi/YglY46sa7oA/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/YglY46sa7oA/sddefault.jpg",
       url: "https://youtu.be/YglY46sa7oA?si=9NVPLSGX5_PXlb3f",
       title: "POWER PLAN for DHA | MOH | DOH/HAAD | Prometric",
       desc: "Pearson VUE | Study Strategy by Eduooz Academy",
@@ -1467,7 +1467,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "14:49",
     },
     {
-      img: "https://img.youtube.com/vi/w76w1arkX7E/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/w76w1arkX7E/sddefault.jpg",
       url: "https://youtu.be/w76w1arkX7E?si=AkVPt67Hjx39jZ2o",
       title: "NCLEX-RN Animation Class",
       desc: "Eduooz Academy | Free Power Pack for Score Boosting",
@@ -1475,7 +1475,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "15:08",
     },
     {
-      img: "https://img.youtube.com/vi/tmP81NRePkA/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/tmP81NRePkA/sddefault.jpg",
       url: "https://youtu.be/tmP81NRePkA?si=6Bvjk8TS63e6Lq0X",
       title: "Pearson VUE Nursing Prometric Exam",
       desc: "Important Questions Discussion & Practice Session",
@@ -1483,7 +1483,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "14:46",
     },
     {
-      img: "https://img.youtube.com/vi/dcKOKETcrK4/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/dcKOKETcrK4/sddefault.jpg",
       url: "https://youtu.be/dcKOKETcrK4?si=_bCrpIn0Ei5463Lc",
       title: "Nursing Prometric Exam",
       desc: "Important Questions Discussion and Practice Session",
@@ -1491,7 +1491,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "15:39",
     },
     {
-      img: "https://img.youtube.com/vi/XjogZEgAA2M/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/XjogZEgAA2M/sddefault.jpg",
       url: "https://youtu.be/XjogZEgAA2M?si=CMIgkmReFJ203EEp",
       title: "Mission NORCET 11 | Eduooz Academy",
       desc: "Let's Start Today!",
@@ -1499,7 +1499,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "05:26",
     },
     {
-      img: "https://img.youtube.com/vi/_iRggg9Y_UQ/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/_iRggg9Y_UQ/sddefault.jpg",
       url: "https://youtu.be/_iRggg9Y_UQ?si=igzGt6bHNU1yPDE0",
       title: "Nursing Prometric Exam",
       desc: "Important Question Discussion & Practice Session",
@@ -1507,7 +1507,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "09:40",
     },
     {
-      img: "https://img.youtube.com/vi/ptIFWQ_cJIQ/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/ptIFWQ_cJIQ/sddefault.jpg",
       url: "https://youtu.be/ptIFWQ_cJIQ?si=lUJVrBOF0iteUge-",
       title: "Nursing Saudi | Complete Career Details",
       desc: "Eduooz International Academy",
@@ -1515,7 +1515,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "09:53",
     },
     {
-      img: "https://img.youtube.com/vi/ftKaRv5WUmk/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/ftKaRv5WUmk/sddefault.jpg",
       url: "https://youtu.be/ftKaRv5WUmk?si=4pybFeukOVsPX4UN",
       title: "Nursing Kuwait Prometric Complete Exam Training",
       desc: "Eduooz International Academy",
@@ -1526,7 +1526,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const pharmacistPlaylist = __mcPick("Pharmacist", [
     {
-      img: "https://img.youtube.com/vi/Gab0IJ_-8tQ/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/Gab0IJ_-8tQ/sddefault.jpg",
       url: "https://youtu.be/Gab0IJ_-8tQ?si=ly1hZz50CT5Cm1sJ",
       title: "Paracetamol Pharmacology in 5 Minutes",
       desc: "Eduooz International Academy",
@@ -1534,7 +1534,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "07:00",
     },
     {
-      img: "https://img.youtube.com/vi/vcEzTp2HEF4/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/vcEzTp2HEF4/sddefault.jpg",
       url: "https://youtu.be/vcEzTp2HEF4?si=H_dShvotFAtU6U2-",
       title: "Phenytoin Pharmacology in 5 Minutes",
       desc: "Eduooz International Academy",
@@ -1542,7 +1542,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "07:44",
     },
     {
-      img: "https://img.youtube.com/vi/ugvAoQFZCf8/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/ugvAoQFZCf8/sddefault.jpg",
       url: "https://youtu.be/ugvAoQFZCf8?si=Xve9l2gbIS4zsc2K",
       title: "Sulfonamides in Pharmacology \u2014 Explained in 5 Min",
       desc: "Eduooz International Academy",
@@ -1550,7 +1550,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "17:06",
     },
     {
-      img: "https://img.youtube.com/vi/f47-76tui34/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/f47-76tui34/sddefault.jpg",
       url: "https://youtu.be/f47-76tui34?si=1UUWegNs946ZP4t8",
       title: "Kerala PSC Pharmacist | Diazepam Pharmacology in 5 Min",
       desc: "Quick Revision",
@@ -1558,7 +1558,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "15:24",
     },
     {
-      img: "https://img.youtube.com/vi/Hp1yBFQ4e2o/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/Hp1yBFQ4e2o/sddefault.jpg",
       url: "https://youtu.be/Hp1yBFQ4e2o?si=Mi8KCpsul_oVHqiT",
       title: "Kerala PSC Pharmacist | Insulin Pharmacology in 5 Min",
       desc: "Eduooz Academy",
@@ -1566,7 +1566,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "15:00",
     },
     {
-      img: "https://img.youtube.com/vi/-GIBgYF63ko/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/-GIBgYF63ko/sddefault.jpg",
       url: "https://youtu.be/-GIBgYF63ko?si=GfJ_gzwzcpvDli6J",
       title: "Pharmacology Quick Revision | Eduooz Academy",
       desc: "Kerala PSC Pharmacist Exam Preparation",
@@ -1574,7 +1574,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "48:58",
     },
     {
-      img: "https://img.youtube.com/vi/iElZRUtCE14/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/iElZRUtCE14/sddefault.jpg",
       url: "https://youtu.be/iElZRUtCE14?si=9FDSi7s8xRxsFSQr",
       title: "Pharmacist Exam Strategy | Eduooz Academy",
       desc: "Kerala PSC Pharmacist Coaching",
@@ -1582,7 +1582,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "71:47",
     },
     {
-      img: "https://img.youtube.com/vi/dg9FUWQShk0/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/dg9FUWQShk0/sddefault.jpg",
       url: "https://youtu.be/dg9FUWQShk0?si=iWu2KspQkvf3mtT0",
       title: "RRB Pharmacist 2025 | Online Coaching with Eduooz",
       desc: "Complete Exam Preparation",
@@ -1590,7 +1590,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "11:19",
     },
     {
-      img: "https://img.youtube.com/vi/lYvPIHaV4O0/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/lYvPIHaV4O0/sddefault.jpg",
       url: "https://youtu.be/lYvPIHaV4O0?si=pTA9wdsYlzegwduT",
       title: "Kerala PSC Pharmacist | Markovnikov\u2019s Rule in 5 Min",
       desc: "Eduooz Academy",
@@ -1598,7 +1598,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "12:10",
     },
     {
-      img: "https://img.youtube.com/vi/ChlT_2r96R4/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/ChlT_2r96R4/sddefault.jpg",
       url: "https://youtu.be/ChlT_2r96R4?si=KWiv-uVkglAWMq6S",
       title: "Metformin Pharmacology: A 5-Minute Simplified Explanation",
       desc: "Eduooz International Academy",
@@ -1609,7 +1609,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const labTechPlaylist = __mcPick("Lab Technician", [
     {
-      img: "https://img.youtube.com/vi/ZqHuz3kBS-4/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/ZqHuz3kBS-4/sddefault.jpg",
       url: "https://youtu.be/ZqHuz3kBS-4?si=8KR8BPVrxqIx5LVT",
       title: "Lab Technician DHS Long-Term Course",
       desc: "Simple Learning with Eduooz Academy",
@@ -1617,7 +1617,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "16:01",
     },
     {
-      img: "https://img.youtube.com/vi/l7QKm6WsqBA/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/l7QKm6WsqBA/sddefault.jpg",
       url: "https://youtu.be/l7QKm6WsqBA?si=jmsu-g3UkIC-IqZQ",
       title: "Lab Technician DHS Long Term Course",
       desc: "Simple & Easy Learning \u2013 Eduooz International Academy",
@@ -1625,7 +1625,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "10:40",
     },
     {
-      img: "https://img.youtube.com/vi/Er5l3ptq6RM/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/Er5l3ptq6RM/sddefault.jpg",
       url: "https://youtu.be/Er5l3ptq6RM?si=DiKVQ33nqlKuXhex",
       title: "Kerala PSC Lab Technician: Scientist Nicknames",
       desc: "Eduooz Academy",
@@ -1633,7 +1633,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "04:26",
     },
     {
-      img: "https://img.youtube.com/vi/8X8A_tso5Dk/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/8X8A_tso5Dk/sddefault.jpg",
       url: "https://youtu.be/8X8A_tso5Dk?si=7aX5tb0U5DeAga-2",
       title: "Lab Technician DHS Long Term \u2013 Calendar of Health",
       desc: "Eduooz International Academy",
@@ -1641,7 +1641,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "07:21",
     },
     {
-      img: "https://img.youtube.com/vi/ElQf1fTFPCw/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/ElQf1fTFPCw/sddefault.jpg",
       url: "https://youtu.be/ElQf1fTFPCw?si=TnNxZ7tqCTR7nsXE",
       title: "Mosquito Vector Chart Explained | PSC MLT Exams",
       desc: "Lab Technician Long Term | Eduooz",
@@ -1649,7 +1649,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "06:41",
     },
     {
-      img: "https://img.youtube.com/vi/DXZWVrGW3DI/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/DXZWVrGW3DI/sddefault.jpg",
       url: "https://youtu.be/DXZWVrGW3DI?si=mpHvYaC3dNYBUhRv",
       title: "Lab Technician DHS Long Term Program",
       desc: "Smart & Easy Learning \u2013 Eduooz International Academy",
@@ -1657,7 +1657,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "03:44",
     },
     {
-      img: "https://img.youtube.com/vi/N_aayNO3RmM/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/N_aayNO3RmM/sddefault.jpg",
       url: "https://youtu.be/N_aayNO3RmM?si=BT8VPPUEBMK0vQzA",
       title: "Kerala PSC Junior Lab Assistant",
       desc: "Easy Preparation Strategy | Eduooz Academy",
@@ -1665,7 +1665,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "03:00",
     },
     {
-      img: "https://img.youtube.com/vi/Oe5m4qBXJYQ/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/Oe5m4qBXJYQ/sddefault.jpg",
       url: "https://youtu.be/Oe5m4qBXJYQ?si=IOlZCURaYBrgGv5W",
       title: "Kerala PSC Junior Lab Assistant | Level & Exam Details",
       desc: "Eduooz Academy",
@@ -1673,7 +1673,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "06:39",
     },
     {
-      img: "https://img.youtube.com/vi/N_aayNO3RmM/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/N_aayNO3RmM/sddefault.jpg",
       url: "https://youtu.be/N_aayNO3RmM?si=pgjy3DlrD2sH0Klx",
       title: "Kerala PSC Junior Lab Assistant",
       desc: "Easy Preparation Strategy | Eduooz Academy",
@@ -1681,7 +1681,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "03:00",
     },
     {
-      img: "https://img.youtube.com/vi/z0h8iw7-pfc/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/z0h8iw7-pfc/sddefault.jpg",
       url: "https://youtu.be/z0h8iw7-pfc?si=fB0eZoo2A-vVvc9L",
       title: "Lab Technician (DHS Long Term) | Complete Learning Program",
       desc: "Eduooz Academy",
@@ -1692,7 +1692,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const germanPlaylist = __mcPick("German Language", [
     {
-      img: "https://img.youtube.com/vi/yHO54z55JkA/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/yHO54z55JkA/sddefault.jpg",
       url: "https://youtu.be/yHO54z55JkA?si=KRMANjBEh_WBdrRO",
       title: "German Alphabets A\u2013D | Learn German for Beginners",
       desc: "Malayalam / English Explanation | Eduooz Academy",
@@ -1700,7 +1700,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "10:38",
     },
     {
-      img: "https://img.youtube.com/vi/s3SfINGk5Bw/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/s3SfINGk5Bw/sddefault.jpg",
       url: "https://youtu.be/s3SfINGk5Bw?si=b89VxYNgY9UhZtS8",
       title: "German Alphabets E\u2013H | Learn German for Beginners",
       desc: "Malayalam / English Explanation | Eduooz Academy",
@@ -1708,7 +1708,7 @@ document.addEventListener("DOMContentLoaded", () => {
       duration: "07:14",
     },
     {
-      img: "https://img.youtube.com/vi/0b8vw2bJ6g8/maxresdefault.jpg",
+      img: "https://img.youtube.com/vi/0b8vw2bJ6g8/sddefault.jpg",
       url: "https://youtu.be/0b8vw2bJ6g8?si=ZLmGg8tTIg26ItCw",
       title: "Learn German Alphabets I\u2013O",
       desc: "Easy Explanation in Malayalam & English | Eduooz Academy",
@@ -1760,7 +1760,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       card.innerHTML = `
                 <div class="playlist-duration">${item.duration}</div>
-                <img src="${item.img}" alt="${item.title}">
+                <img src="${item.img}" alt="${item.title}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=this.src.replace('sddefault','hqdefault')">
                 <div class="play-icon-sm"><i class="fa-solid fa-play"></i></div>
             `;
 
@@ -4066,7 +4066,7 @@ document.addEventListener("DOMContentLoaded", () => {
       c.style.transform = "translate(-50%,-50%) translateX(" + (off * gap) + "px) scale(" + s + ")";
       c.style.opacity = op; c.style.zIndex = 10 - a; c.style.pointerEvents = a > 1 ? "none" : "auto";
       c.classList.toggle("is-center", a === 0); c._off = off;
-      if (a <= 2) { var im = c.querySelector("img"); if (im && !im.getAttribute("src")) { im.onerror = function () { this.onerror = null; this.src = this.src.replace("maxresdefault", "hqdefault"); }; im.src = im.getAttribute("data-src"); } }
+      if (a <= 2) { var im = c.querySelector("img"); if (im && !im.getAttribute("src")) { im.onerror = function () { this.onerror = null; this.src = this.src.replace("sddefault", "hqdefault"); }; im.src = im.getAttribute("data-src"); } }
     });
   }
   function go(step) { var n = cards.length; if (!n) return; unplay(); cur = ((cur + step) % n + n) % n; layout(); }

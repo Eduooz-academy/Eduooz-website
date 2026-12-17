@@ -181,6 +181,13 @@
     const container = document.getElementById(containerId);
     if (!container) return;
 
+    // Header and footer are already built into the page (SEO step): use them as they are,
+    // so the page does not download and redraw them a second time.
+    if ((containerId === "header-container" || containerId === "footer-container") && container.firstElementChild) {
+      Promise.resolve(null).then(afterLoad);
+      return;
+    }
+
     fetch(componentPath)
       .then((response) => {
         if (!response.ok)
@@ -200,7 +207,14 @@
 
         ensureFontAwesome();
         container.innerHTML = html;
+        afterLoad();
+      })
+      .catch((error) => {
+        console.error("Error loading component:", error);
+      });
 
+    function afterLoad() {
+        ensureFontAwesome();
         if (containerId === "header-container") {
           highlightActiveNav();
           // initMobileAccordion must run first: it wraps the course-section
@@ -230,10 +244,7 @@
         if (containerId === "enquiry-form-container") {
           window.dispatchEvent(new Event("enquiryFormLoaded"));
         }
-      })
-      .catch((error) => {
-        console.error("Error loading component:", error);
-      });
+    }
   }
 
   /**
