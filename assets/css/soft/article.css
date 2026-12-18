@@ -1,0 +1,26 @@
+/* Guide articles (blog): builds on pages.css legal layout */
+.ar-sum{background:linear-gradient(135deg,#e6f7f2,#f4fbff);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow)}
+.ar-sum h2{margin:0 0 10px;font-size:1.1rem;font-weight:800}
+.ar-sum ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.ar-sum li{position:relative;padding-left:24px;line-height:1.6;color:#2f4442}
+.ar-sum li::before{content:"\f00c";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;left:0;top:1px;color:var(--acc);font-size:.85rem}
+.ar-tbl{width:100%;border-collapse:collapse;margin:6px 0 12px;font-size:.92rem;display:block;overflow-x:auto}
+.ar-tbl th,.ar-tbl td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+.ar-tbl thead th{background:#e6f7f2;color:var(--ink);font-weight:800}
+.ar-tbl tbody th{background:#f7fbfa;font-weight:700;color:var(--ink);white-space:nowrap}
+.ar-note{background:#fff7e6;border-left:4px solid #f0b429;border-radius:12px;padding:12px 14px;margin:10px 0;font-size:.93rem}
+.ar-video{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0e1633;margin:10px 0;cursor:pointer;border:0;padding:0;width:100%;display:block}
+.ar-video img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}
+.ar-video .ar-play{position:absolute;inset:0;margin:auto;width:68px;height:68px;border-radius:50%;background:rgba(255,0,0,.9);display:grid;place-items:center;color:#fff;font-size:1.5rem}
+.ar-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ar-faq details{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 8px;background:#fff}
+.ar-faq summary{cursor:pointer;font-weight:800;color:var(--ink);list-style:none}
+.ar-faq summary::-webkit-details-marker{display:none}
+.ar-faq summary::after{content:"+";float:right;color:var(--acc);font-weight:800}
+.ar-faq details[open] summary::after{content:"−"}
+.ar-faq details p{margin:8px 0 0}
+.ar-by{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.86rem;color:var(--mut)}
+.ar-crumb{font-size:.82rem;color:var(--mut);margin:0 0 12px}.ar-crumb a{color:var(--acc);font-weight:700}
+.lg-main>*{min-width:0;max-width:100%}
+.ar-tbl{max-width:100%;-webkit-overflow-scrolling:touch}
+@media(max-width:600px){.ar-tbl{font-size:.86rem}.ar-tbl th,.ar-tbl td{padding:8px 9px}.ar-tbl td{min-width:150px}}
