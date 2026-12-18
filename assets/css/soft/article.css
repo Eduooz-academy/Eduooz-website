@@ -24,3 +24,5 @@
 .lg-main>*{min-width:0;max-width:100%}
 .ar-tbl{max-width:100%;-webkit-overflow-scrolling:touch}
 @media(max-width:600px){.ar-tbl{font-size:.86rem}.ar-tbl th,.ar-tbl td{padding:8px 9px}.ar-tbl td{min-width:150px}}
+@media(max-width:600px){.ar-tbl{display:table;table-layout:fixed;width:100%}.ar-tbl td{min-width:0}.ar-tbl tbody th{white-space:normal;width:34%}.ar-tbl th,.ar-tbl td{word-wrap:break-word}}
+@media(max-width:600px){.ar-tbl:has(thead th:nth-child(3)) tbody th{width:20%}.ar-tbl:has(thead th:nth-child(3)) th,.ar-tbl:has(thead th:nth-child(3)) td{padding:8px 7px}}
