@@ -12,8 +12,8 @@
     --text-muted: #334155;
     --text-muted-2: #64748b;
     --glass-border: #e2e8f0;
-    --font-main: 'Plus Jakarta Sans', sans-serif;
-    --font-serif: 'Cormorant Garamond', serif;
+    --font-main: 'Plus Jakarta Sans', 'Plus Jakarta Fallback', sans-serif;
+    --font-serif: 'Cormorant Garamond', 'Cormorant Fallback', serif;
 }
 
 body {

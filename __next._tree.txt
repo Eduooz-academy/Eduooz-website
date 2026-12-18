@@ -1,9 +1,8 @@
-:HL["https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap","style"]
-:HL["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap","style"]
+:HL["/assets/css/fonts.css","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css","style"]
 :HL["/assets/css/global-heading-system.css","style"]
 :HL["/assets/css/faq-enquiry.css","style"]
 :HL["/assets/css/index.css","style"]
 :HL["/assets/css/header-footer.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"thCBdSDUQm8vwz45u11U-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BOthCoKtNMDWdGQhlZdPm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

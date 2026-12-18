@@ -10,9 +10,9 @@
   --bg-light: #f8fafc;
   --text-light-theme: #0f172a;
   --text-muted-light: #475569;
-  --font-main: "Plus Jakarta Sans", sans-serif;
-  --font-serif: "Cormorant Garamond", serif;
-  --font-primary: "Plus Jakarta Sans", sans-serif;
+  --font-main: "Plus Jakarta Sans", 'Plus Jakarta Fallback', sans-serif;
+  --font-serif: "Cormorant Garamond", 'Cormorant Fallback', serif;
+  --font-primary: "Plus Jakarta Sans", 'Plus Jakarta Fallback', sans-serif;
 }
 
 * {
@@ -9778,7 +9778,7 @@ a.pex-paper-card {
 
 .mts-wrapper {
   width: 100%;
-  font-family: var(--font-main, "Plus Jakarta Sans", sans-serif);
+  font-family: var(--font-main, "Plus Jakarta Sans", 'Plus Jakarta Fallback', sans-serif);
 }
 
 .mts-screen {
@@ -16127,7 +16127,7 @@ body.qp-modal-open {
   border-radius: 45px;
   background: transparent;
   color: #64748b;
-  font-family: var(--font-main, "Plus Jakarta Sans", sans-serif);
+  font-family: var(--font-main, "Plus Jakarta Sans", 'Plus Jakarta Fallback', sans-serif);
   font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
@@ -16226,7 +16226,7 @@ body.qp-modal-open {
   border: 0;
   background: transparent;
   color: #475569;
-  font-family: var(--font-main, "Plus Jakarta Sans", sans-serif);
+  font-family: var(--font-main, "Plus Jakarta Sans", 'Plus Jakarta Fallback', sans-serif);
   font-size: 1.05rem;
   font-weight: 700;
   text-align: left;
