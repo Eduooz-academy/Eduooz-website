@@ -508,3 +508,18 @@
     justify-content: center;
   }
 }
+
+/* Enquiry form: clearer fields and a visible button on every page (18 Dec 2026) */
+.glass-form input, .glass-form select, .glass-form textarea { border-bottom-color: #cbd5e1; }
+.glass-form input::placeholder, .glass-form textarea::placeholder { color: #475569; font-weight: 600; opacity: 1; }
+.glass-form select, .select-icon { color: #475569; }
+.glass-form select:valid { color: #0f172a; }
+.btn-form-submit {
+  background: linear-gradient(135deg, #ffd96a, #ffc93d);
+  color: #0e1633;
+  box-shadow: 0 10px 24px rgba(255, 193, 61, .35);
+}
+.btn-form-submit:hover {
+  background: linear-gradient(135deg, #ffd96a, #ffc93d);
+  box-shadow: 0 14px 30px rgba(255, 193, 61, .45);
+}
