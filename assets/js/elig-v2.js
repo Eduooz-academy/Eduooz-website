@@ -76,8 +76,12 @@
     var out = form.querySelector(".elig2-out"), err = form.querySelector(".elig2-form-err"), btn = form.querySelector(".elig2-submit");
     var title = ((document.querySelector("h1") || {}).textContent || document.title).replace(/\s+/g, " ").trim();
 
+    // Kerala PSC: age is counted as on 1 January of the year of notification, so the limits are birth dates:
+    // born between 02.01.(Y - upper) and 01.01.(Y - minimum), both included.
+    var KPSC = !!cfg.kpsc, Y = new Date().getFullYear();
+    function dmy(y, m, d) { return (d < 10 ? "0" : "") + d + "." + (m < 10 ? "0" : "") + m + "." + y; }
     function ageOn(d) {
-      var b = new Date(d + "T00:00:00"), n = new Date(), a = n.getFullYear() - b.getFullYear();
+      var b = new Date(d + "T00:00:00"), n = KPSC ? new Date(Y, 0, 1) : new Date(), a = n.getFullYear() - b.getFullYear();
       if (n.getMonth() < b.getMonth() || (n.getMonth() === b.getMonth() && n.getDate() < b.getDate())) a--;
       return a;
     }
@@ -111,11 +115,19 @@
       var reasons = [], status = "ok";
       if (/^Other/i.test(f.qualification)) { status = "no"; reasons.push("Required qualification: " + quals.join(", ") + "."); }
       if (f.registration === "No") { status = "no"; reasons.push("A valid Nursing Council (RN/RM) registration is required."); }
-      if (age < MIN) { status = "no"; reasons.push("Minimum age is " + MIN + " years. You are " + age + "."); }
+      if (KPSC) {
+        var lastOk = (Y - MIN) + "-01-01", firstOk = isNaN(maxAge) ? "" : (Y - maxAge) + "-01-02";
+        var win = isNaN(maxAge) ? "" : "born between " + dmy(Y - maxAge, 1, 2) + " and " + dmy(Y - MIN, 1, 1);
+        if (f.dob > lastOk) { status = "no"; reasons.push("For a " + Y + " notification you must be born on or before " + dmy(Y - MIN, 1, 1) + " (minimum age " + MIN + " as on 1 January " + Y + ")."); }
+        else if (firstOk && f.dob < firstOk) { status = "no"; reasons.push("For " + f.category + " in a " + Y + " notification, candidates " + win + " can apply (upper age limit " + maxAge + ", counted as on 1 January " + Y + ")."); }
+        else if (isNaN(maxAge)) { if (status === "ok") status = "info"; reasons.push("The age limit for " + f.category + " varies. Please check the official notification."); }
+        if (status === "ok" && win) reasons.unshift("Your date of birth fits: for " + f.category + " in a " + Y + " notification, candidates " + win + " can apply.");
+      }
+      else if (age < MIN) { status = "no"; reasons.push("Minimum age is " + MIN + " years. You are " + age + "."); }
       else if (!isNaN(maxAge) && age > maxAge) { status = "no"; reasons.push("The upper age limit for " + f.category + " is " + maxAge + " years. You are " + age + "."); }
       else if (isNaN(maxAge)) { if (status === "ok") status = "info"; reasons.push("The age limit for " + f.category + " varies. Please check the official notification."); }
       if (status !== "no") {
-        if (!isNaN(maxAge)) reasons.unshift("Age " + age + " is within the " + MIN + "–" + maxAge + " year limit for " + f.category + ".");
+        if (!isNaN(maxAge) && !KPSC) reasons.unshift("Age " + age + " is within the " + MIN + "–" + maxAge + " year limit for " + f.category + ".");
         if (/^GNM/i.test(f.qualification)) reasons.push("GNM holders also need at least 2 years of clinical experience in a 50+ bed hospital.");
       }
       var first = f.name.split(" ")[0];
